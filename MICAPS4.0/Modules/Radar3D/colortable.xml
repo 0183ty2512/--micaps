@@ -1,0 +1,23 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<colors>
+  <color value="0"   rgba="179,172,92,0"/>
+  <color value="1.0" rgba="205,82,53,255"/>
+  <color value="1.5" rgba="181,93,40,255"/>
+  <color value="5.0" rgba="202,122,49,255"/>
+  <color value="10.0" rgba="190,136,36,255"/>
+  <color value="20.0" rgba="191,151,31,255"/>
+  <color value="30.0" rgba="180,165,47,255"/>
+  <color value="40.0" rgba="185,194,41,255"/>
+  <color value="50.0" rgba="145,181,31,255"/>
+  <color value="60.0" rgba="67,166,57,255"/>
+  <color value="70.0"  rgba="85,102,109,255"/>
+  <color value="80.0"  rgba="58,188,172,255"/>
+  <color value="90.0"  rgba="50,156,174,255"/>
+  <color value="100.0"  rgba="35,140,194,255"/>
+  <color value="110.0"  rgba="32,142,197,255"/>
+  <color value="120.0"  rgba="40,122,208,255"/>
+  <color value="130.0"  rgba="47,102,215,255"/>
+  <color value="140.0"  rgba="58, 74, 250, 255"/>
+  <color value="150.0"  rgba="110,186,62,255"/>
+  <color value="160.0"  rgba="15, 25, 173, 255"/>
+</colors>

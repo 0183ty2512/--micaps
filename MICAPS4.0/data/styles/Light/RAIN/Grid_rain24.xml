@@ -1,0 +1,37 @@
+<GridStyle minvisible="" maxvisible="">
+  <Band value="0"/>
+  <!--Bitmap MultiPoints FillMesh Contour ContourShade GridLabels-->
+  <RenderStyle value="GridLabels"/>
+   <AnalysisValues value = "0,10,25,50,100,250,500"/> 
+ <!--  <Interval value="4"/> -->
+  <BackColor value="180,220,240,255"/>
+  <PaletteShadingKey value="rain24_M3"/>
+  <StartEndValues value="0,1000"/>
+  <OnePart value="False"/>
+  <DashLineValueRange value="-9999,0"/>
+  <PaletteValueUpdate value="False"/>
+  <BoldLineWidth  value="4"/>
+  <BoldLineValue  value="588"/>
+  <EnableLineBold  value="true"/>
+  <SegmentLabel value="false"/>  
+  <!--Solid,Dash,Dot,DashDot,DashDotDot-->
+  <LineType value="Solid"/>
+  <LineWidth value="2"/>
+  <Label minvisible="3">
+    <FontSize value="12.0"/>
+    <FontColor value="255,255,255,255"/>
+    <ForeColor value="0,0,0,255"/>
+    <BackColor value="128,30,180,255"/>
+    <FontFamily value="arial.ttf"/>
+    <Rotation value="0"/>
+    <FieldHint value="0"/>
+    <Offset value="0,0"/>
+	<InvalidValue value="9999,0,-1"/>
+	<DecimalPlace value="0"/>
+    <PaletteShadingKey value="rain24_M3"/>
+    <Enable value="true"/>
+  </Label>
+  <LabelLod>
+  </LabelLod>  
+</GridStyle>
+

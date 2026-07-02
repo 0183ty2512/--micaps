@@ -1,0 +1,2 @@
+diamond 10 1
+\satellite\Image\MOS\IR2\ *.AWX 13

@@ -1,0 +1,3 @@
+diamond 10  2
+/surface/t24-p/ .000 3
+

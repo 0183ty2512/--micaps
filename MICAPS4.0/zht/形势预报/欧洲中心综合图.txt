@@ -1,0 +1,4 @@
+micaps3 10 3
+/ecmwf/h500/ .024 4
+/ecmwf/t850/ .024 4
+/ecmwf/w851/ .024 11

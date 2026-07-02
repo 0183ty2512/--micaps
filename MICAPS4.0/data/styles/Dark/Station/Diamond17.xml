@@ -1,0 +1,91 @@
+﻿<FeatureStyle>
+  <!--relationship defines whether geometry, labels or symbols are required to render?-->
+  <!--Geometry, Labels, Symbol>-->
+  <Relationship value="Labels|Geometry"/>
+  <!--minvisible and maxvisible are optional,  if style either don't have minvisible and maxvisible,
+or their value are emtpy, minvisible's default value=0.0 maxvisible's default value=positive infinite-->
+ <LabelOffsetCorrection value="true"/>
+  <LabelLevelHint value="4"/>
+  <LabelLevelFilter value="1,2,4,6,8,16,32,64"/>
+  <LabelLevelDisplay value="false"/>
+  <LabelParallelRender value="false"/>
+  <Geometry minvisible="2.0">
+    <!--Format in BGRA-->
+    <FillColor value="255,255,255,255"/>
+    <PointSize value="4.0"/>
+    <LineColor value="255,255,255,255"/>
+    <LineWidth value="1.0"/>
+    <!--Solid,Dash,Dot,DashDot,DashDotDot-->
+    <LineType value="Solid"/>
+    <LoopFill value="false"/>
+    <!--used for filling polygons looply-->
+    <LoopColor>
+      <Color value="240,243,244,255"/>
+      <Color value="231,243,244,255"/>
+      <Color value="214,222,244,255"/>
+    </LoopColor>
+  </Geometry>
+  <!--A feature style can have only one symbol, multi-symbols can be defined here,
+  but only first one will be used-->
+  <Symbol minvisible="10" maxvisible="10">
+    <File value="images\cross.png"/>
+    <!--width and height in world units, default value is 16 * 16 if value are empty-->
+    <Width value="10"/>
+    <Height value="10"/>
+    <!--Rotation angle in degree-->
+    <Rotation value="0"/>
+  </Symbol>
+   <!--ID,区站号-->
+   <Label minvisible="" maxvisible="">
+    <FontSize value="12.0"/>
+    <FontColor value="255,255,255,255"/>
+    <ForeColor value="255,255,255,255"/>
+    <BackColor value="0,0,0,160"/>
+    <FontFamily value="Helvetica Bold.ttf"/>
+    <Rotation value="0"/>
+    <FieldHint value="0"/>
+    <Offset value="10,25"/>
+    <InvalidValue value="9999"/>
+	<Enable value="False"/>
+	<DecimalPlace value="0"/>
+  </Label> 
+   <Label minvisible="" maxvisible="">
+    <FontSize value="12.0"/>
+    <FontColor value="255,255,255,255"/>
+    <ForeColor value="255,255,255,255"/>
+    <BackColor value="60,20,220,160"/>
+    <FontFamily value="simsun.ttc"/>
+    <Rotation value="0"/>
+    <FieldHint value="1"/>
+    <Offset value="10,-5"/>
+    <InvalidValue value="9999"/>
+	<Enable value="true"/>
+	<DecimalPlace value="-1"/>
+  </Label>
+   <Label minvisible="" maxvisible="">
+    <FontSize value="12.0"/>
+    <FontColor value="255,255,255,255"/>
+    <ForeColor value="255,255,255,255"/>
+    <BackColor value="60,20,220,160"/>
+    <FontFamily value="Helvetica Bold.ttf"/>
+    <Rotation value="0"/>
+    <FieldHint value="2"/>
+    <Offset value="10,10"/>
+    <InvalidValue value="9999"/>
+	<Enable value="False"/>
+	<DecimalPlace value="-1"/>
+  </Label> 
+     <Label minvisible="" maxvisible="">
+    <FontSize value="12.0"/>
+    <FontColor value="255,255,255,255"/>
+    <ForeColor value="255,255,255,255"/>
+    <BackColor value="60,20,220,160"/>
+    <FontFamily value="simhei.ttf"/>
+    <Rotation value="0"/>
+    <FieldHint value="3"/>
+    <SymbolCode value="3" dynamic="true"/>
+    <Offset value="10,10"/>
+    <InvalidValue value="9999"/>
+	<Enable value="False"/>
+  </Label> 
+</FeatureStyle>

@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<RoseStyle>
+	<PaletteShadingKey value="windspeed"/>
+	<!--value=rgba-->
+	<TitleColor value="255,255,224,255"/>
+        <LegendBorderColor value="0,128,0,255"/>
+        <RoseTimeColor value="255,255,0,255"/>
+        <DirectionColor value="255,255,0,255"/>
+        <StatisticUnitDescriptionColor value="255,255,0,255"/>
+        <StatisticFillColor value="255,255,255,255"/>
+        <LineColor value="255,255,255,255"/>
+	<StatisticDescriptionColor value="255,255,255,255"/>
+	<StatisticLabelColor value="255,255,255,255"/>
+	<RoseLabelColor value="255,255,255,255"/>
+</RoseStyle>

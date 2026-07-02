@@ -1,0 +1,4 @@
+diamond 10  2
+\meso\grapes\rain\999\ .012 4
+\meso\grapes\height\500\ .012 4
+

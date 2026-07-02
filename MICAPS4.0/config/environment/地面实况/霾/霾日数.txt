@@ -1,0 +1,3 @@
+diamond 10  2
+Z:/diamond/em/month/ hz{$time:yyyyMM} 0
+Z:/diamond/em/month/ hz{$time:yyMM}.001 3

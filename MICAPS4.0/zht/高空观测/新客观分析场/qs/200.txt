@@ -1,0 +1,5 @@
+diamond 10  1
+/physic/QS/200/  .000 3
+        
+
+

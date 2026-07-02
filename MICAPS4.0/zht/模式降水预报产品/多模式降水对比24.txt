@@ -1,0 +1,4 @@
+micaps3 10 3
+\t213\rain24 *.024 4
+\t639\RAIN24_4 *.024 4
+\grapes\rain24  *.024 4

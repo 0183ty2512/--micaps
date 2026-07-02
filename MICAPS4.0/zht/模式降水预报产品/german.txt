@@ -1,0 +1,3 @@
+micaps3 10 3
+\germany\rain-p\999  *.018 3
+\germany\rain\999  *.018 4

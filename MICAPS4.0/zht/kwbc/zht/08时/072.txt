@@ -1,0 +1,6 @@
+diamond 10 5
+\kwbc\uv\500\ *08.072 2
+\kwbc\uv\700\ *08.072 2
+\kwbc\uv\850\ *08.072 2
+\kwbc\sp\0\ *08.072 4
+\kwbc\height\500\ *08.072   4

@@ -1,0 +1,3 @@
+diamond 10  1
+\cloud\tzc\1000/ .000 4
+

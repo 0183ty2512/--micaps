@@ -1,0 +1,7 @@
+micaps3 10 5
+z:\data\t213\rain12 *.012 4
+z:\data\t639\rain12 *.012 4
+z:\data\edzwrr\edzw122 *.012 4
+z:\data\japan\rain\rain122 *.012 4
+Z:\data\chdp\chd\rain_12 *.012 3
+

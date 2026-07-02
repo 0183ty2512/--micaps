@@ -1,0 +1,99 @@
+2026-07-02 Debug ------------Booting start!--------------------
+2026-07-02 Debug configure container.
+2026-07-02 Debug Initialize shell...
+2026-07-02 Debug Initialize modules...
+2026-07-02 Debug Loading module GISMap...
+2026-07-02 Debug Module GISMap loaded, elapsed 343 ms
+2026-07-02 Debug Loading module ToolBox...
+2026-07-02 Debug Module ToolBox loaded, elapsed 20 ms
+2026-07-02 Debug Loading module RadarS...
+2026-07-02 Debug Module RadarS loaded, elapsed 10 ms
+2026-07-02 Debug Loading module EnsembleForecast...
+2026-07-02 Debug Module EnsembleForecast loaded, elapsed 1650 ms
+2026-07-02 Debug Loading module DataProperty...
+2026-07-02 Debug Module DataProperty loaded, elapsed 7 ms
+2026-07-02 Debug Loading module EarthDistance...
+2026-07-02 Debug Module EarthDistance loaded, elapsed 9 ms
+2026-07-02 Debug Loading module ModeSection...
+2026-07-02 Debug Module ModeSection loaded, elapsed 9 ms
+2026-07-02 Debug Loading module Tlogp...
+2026-07-02 Debug Module Tlogp loaded, elapsed 17 ms
+2026-07-02 Debug Loading module MICAPSDataChart...
+2026-07-02 Debug Module MICAPSDataChart loaded, elapsed 126 ms
+2026-07-02 Debug Loading module ModeDataProcessor...
+2026-07-02 Debug Module ModeDataProcessor loaded, elapsed 13 ms
+2026-07-02 Debug Loading module CumulativeRainfall...
+2026-07-02 Debug Module CumulativeRainfall loaded, elapsed 9 ms
+2026-07-02 Debug Loading module Diamond8ToolBox...
+2026-07-02 Debug Module Diamond8ToolBox loaded, elapsed 7 ms
+2026-07-02 Debug Loading module ImageGenerator...
+2026-07-02 Debug Module ImageGenerator loaded, elapsed 11 ms
+2026-07-02 Debug Loading module DataRetrieval...
+2026-07-02 Debug Module DataRetrieval loaded, elapsed 11 ms
+2026-07-02 Debug Loading module Timeline...
+2026-07-02 Debug Module Timeline loaded, elapsed 10 ms
+2026-07-02 Debug Loading module WeatherBriefing...
+2026-07-02 Debug Module WeatherBriefing loaded, elapsed 7 ms
+2026-07-02 Debug ------------Booting finished!--------------------
+2026-07-02 Debug loading map layers...
+2026-07-02 Debug Begin loading file and rendering layer 大陆边界
+2026-07-02 Debug End loading and rendering layer 大陆边界, elapsed 8 ms
+2026-07-02 Debug Begin loading file and rendering layer 省界
+2026-07-02 Debug End loading and rendering layer 省界, elapsed 11 ms
+2026-07-02 Debug Begin loading file and rendering layer 亚洲
+2026-07-02 Debug End loading and rendering layer 亚洲, elapsed 1 ms
+2026-07-02 Debug Begin loading file and rendering layer 国际湖泊
+2026-07-02 Debug End loading and rendering layer 国际湖泊, elapsed 0 ms
+2026-07-02 Debug Begin loading file and rendering layer 湖泊
+2026-07-02 Debug End loading and rendering layer 湖泊, elapsed 0 ms
+2026-07-02 Debug Begin loading file and rendering layer 黄河
+2026-07-02 Debug End loading and rendering layer 黄河, elapsed 0 ms
+2026-07-02 Debug Begin loading file and rendering layer 长江
+2026-07-02 Debug End loading and rendering layer 长江, elapsed 0 ms
+2026-07-02 Debug Begin loading file and rendering layer 金沙江
+2026-07-02 Debug End loading and rendering layer 金沙江, elapsed 0 ms
+2026-07-02 Debug Begin loading file and rendering layer 通天河沱沱河(玛曲)
+2026-07-02 Debug End loading and rendering layer 通天河沱沱河(玛曲), elapsed 0 ms
+2026-07-02 Debug Begin loading file and rendering layer 淮河
+2026-07-02 Debug End loading and rendering layer 淮河, elapsed 0 ms
+2026-07-02 Debug Begin loading file and rendering layer 中国国界
+2026-07-02 Debug End loading and rendering layer 中国国界, elapsed 1 ms
+2026-07-02 Debug load map layers completed!
+2026-07-02 Error Exception occurs, Exception occurs while raising map created events
+2026-07-02 Info  all shaders compiled successfully!
+2026-07-02 Info  shader program linked successfully!
+2026-07-02 Debug Loading module MicapsDataBinding...
+2026-07-02 Debug Module MicapsDataBinding loaded, elapsed 5 ms
+2026-07-02 Debug Loading module Typhoon...
+2026-07-02 Debug Module Typhoon loaded, elapsed 5 ms
+2026-07-02 Debug Start test file format D:/桌面文件存放/天气学分析/MICAPS4.0/micaps分析/raw_data/by_source/ouc_gts_backup/wyoming_surface/2026/202606/0606/26060605.000, Diamond14DataBinding
+2026-07-02 Debug End test file format D:/桌面文件存放/天气学分析/MICAPS4.0/micaps分析/raw_data/by_source/ouc_gts_backup/wyoming_surface/2026/202606/0606/26060605.000, elapsed 3 ms
+2026-07-02 Debug Start test file format D:/桌面文件存放/天气学分析/MICAPS4.0/micaps分析/raw_data/by_source/ouc_gts_backup/wyoming_surface/2026/202606/0606/26060605.000, RadarDataBinding
+2026-07-02 Debug End test file format D:/桌面文件存放/天气学分析/MICAPS4.0/micaps分析/raw_data/by_source/ouc_gts_backup/wyoming_surface/2026/202606/0606/26060605.000, elapsed 0 ms
+2026-07-02 Debug Start test file format D:/桌面文件存放/天气学分析/MICAPS4.0/micaps分析/raw_data/by_source/ouc_gts_backup/wyoming_surface/2026/202606/0606/26060605.000, EnsembleForecastDataBinding
+2026-07-02 Debug End test file format D:/桌面文件存放/天气学分析/MICAPS4.0/micaps分析/raw_data/by_source/ouc_gts_backup/wyoming_surface/2026/202606/0606/26060605.000, elapsed 0 ms
+2026-07-02 Debug Start test file format D:/桌面文件存放/天气学分析/MICAPS4.0/micaps分析/raw_data/by_source/ouc_gts_backup/wyoming_surface/2026/202606/0606/26060605.000, MicapsDataBinding
+2026-07-02 Debug End test file format D:/桌面文件存放/天气学分析/MICAPS4.0/micaps分析/raw_data/by_source/ouc_gts_backup/wyoming_surface/2026/202606/0606/26060605.000, elapsed 4 ms
+2026-07-02 Debug Start create layer for file D:/桌面文件存放/天气学分析/MICAPS4.0/micaps分析/raw_data/by_source/ouc_gts_backup/wyoming_surface/2026/202606/0606/26060605.000
+2026-07-02 Debug Open layer 26060605.000, with style key Station/Diamond1
+2026-07-02 Debug End create layer for file D:/桌面文件存放/天气学分析/MICAPS4.0/micaps分析/raw_data/by_source/ouc_gts_backup/wyoming_surface/2026/202606/0606/26060605.000, elapsed 11 ms
+2026-07-02 Debug Begin loading file and rendering layer 26060605.000
+2026-07-02 Debug End loading and rendering layer 26年06月06日05时地面填图, elapsed 67 ms
+2026-07-02 Error Exception occurs, Render layer failed! 26年06月06日05时地面填图
+2026-07-02 Error Error occurs while layer added to map, layer name:26年06月06日05时地面填图, message:255,255,0,0 不是 Int32 的有效值。
+2026-07-02 Debug Start test file format D:/桌面文件存放/天气学分析/MICAPS4.0/micaps分析/raw_data/by_source/cds_era5/pressure_levels/era5_pressure_500-700-850hPa_20260602-20260608_105-135E_35-55N.grib, Diamond14DataBinding
+2026-07-02 Debug End test file format D:/桌面文件存放/天气学分析/MICAPS4.0/micaps分析/raw_data/by_source/cds_era5/pressure_levels/era5_pressure_500-700-850hPa_20260602-20260608_105-135E_35-55N.grib, elapsed 23 ms
+2026-07-02 Debug Start test file format D:/桌面文件存放/天气学分析/MICAPS4.0/micaps分析/raw_data/by_source/cds_era5/pressure_levels/era5_pressure_500-700-850hPa_20260602-20260608_105-135E_35-55N.grib, RadarDataBinding
+2026-07-02 Debug End test file format D:/桌面文件存放/天气学分析/MICAPS4.0/micaps分析/raw_data/by_source/cds_era5/pressure_levels/era5_pressure_500-700-850hPa_20260602-20260608_105-135E_35-55N.grib, elapsed 0 ms
+2026-07-02 Debug Start test file format D:/桌面文件存放/天气学分析/MICAPS4.0/micaps分析/raw_data/by_source/cds_era5/pressure_levels/era5_pressure_500-700-850hPa_20260602-20260608_105-135E_35-55N.grib, EnsembleForecastDataBinding
+2026-07-02 Debug End test file format D:/桌面文件存放/天气学分析/MICAPS4.0/micaps分析/raw_data/by_source/cds_era5/pressure_levels/era5_pressure_500-700-850hPa_20260602-20260608_105-135E_35-55N.grib, elapsed 0 ms
+2026-07-02 Debug Start test file format D:/桌面文件存放/天气学分析/MICAPS4.0/micaps分析/raw_data/by_source/cds_era5/pressure_levels/era5_pressure_500-700-850hPa_20260602-20260608_105-135E_35-55N.grib, MicapsDataBinding
+2026-07-02 Debug End test file format D:/桌面文件存放/天气学分析/MICAPS4.0/micaps分析/raw_data/by_source/cds_era5/pressure_levels/era5_pressure_500-700-850hPa_20260602-20260608_105-135E_35-55N.grib, elapsed 37 ms
+2026-07-02 Debug Start create layer for file D:/桌面文件存放/天气学分析/MICAPS4.0/micaps分析/raw_data/by_source/cds_era5/pressure_levels/era5_pressure_500-700-850hPa_20260602-20260608_105-135E_35-55N.grib
+2026-07-02 Debug Open layer era5_pressure_500-700-850hPa_20260602-20260608_105-135E_35-55N.grib, with style key Cloud/Diamond6
+2026-07-02 Debug End create layer for file D:/桌面文件存放/天气学分析/MICAPS4.0/micaps分析/raw_data/by_source/cds_era5/pressure_levels/era5_pressure_500-700-850hPa_20260602-20260608_105-135E_35-55N.grib, elapsed 6 ms
+2026-07-02 Debug Begin loading file and rendering layer era5_pressure_500-700-850hPa_20260602-20260608_105-135E_35-55N.grib
+2026-07-02 Debug End loading and rendering layer era5_pressure_500-700-850hPa_20260602-20260608_105-135E_35-55N.grib, elapsed 48 ms
+2026-07-02 Debug D:\桌面文件存放\天气学分析\MICAPS4.0\micaps分析\raw_data\by_source\ouc_gts_backup\wyoming_surface\2026\202606\0606\26060605.000 is not included in data sources, using temporary repository!
+2026-07-02 Debug D:\桌面文件存放\天气学分析\MICAPS4.0\micaps分析\raw_data\by_source\cds_era5\pressure_levels\era5_pressure_500-700-850hPa_20260602-20260608_105-135E_35-55N.grib is not included in data sources, using temporary repository!
+2026-07-02 Debug map 地图0 closed

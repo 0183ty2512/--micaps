@@ -1,0 +1,6 @@
+diamond 10  5
+Z:/data/surface/atmos/AQI/pm25/ .000 1 
+Z:/data/surface/atmos/AQI/pm10/ .000 1
+Z:/data/surface/atmos/AQI/aqi/ .000 1
+Z:/data/surface/atmos/AQI/Level/ .000 1
+Z:/data/surface/atmos/AQ/ .000 1

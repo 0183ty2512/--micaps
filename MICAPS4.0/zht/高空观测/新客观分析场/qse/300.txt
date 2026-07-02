@@ -1,0 +1,5 @@
+diamond 10  1
+/physic/QSE/300/  .000 3
+        
+
+

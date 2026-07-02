@@ -1,0 +1,461 @@
+﻿<FeatureStyle>
+  <!--relationship defines whether geometry, labels or symbols are required to render?-->
+  <!--Geometry, Labels, Symbol>-->
+  <Relationship value="Labels|Geometry"/>
+  <!--minvisible and maxvisible are optional,  if style either don't have minvisible and maxvisible,
+or their value are emtpy, minvisible's default value=0.0 maxvisible's default value=positive infinite-->
+  <Geometry minvisible="2.0">
+    <!--Format in BGRA-->
+    <FillColor value="240,0,0,255"/>
+    <PointSize value="5.0"/>
+    <LineColor value="187,0,0,255"/>
+    <LineWidth value="1.0"/>
+    <!--Solid,Dash,Dot,DashDot,DashDotDot-->
+    <LineType value="Solid"/>
+  </Geometry>
+  <!--A feature style can have only one symbol, multi-symbols can be defined here,
+  but only first one will be used-->
+  <Symbol minvisible="" maxvisible="">
+    <File value="images\star.png"/>
+    <!--width and height in world units, default value is 16 * 16 if value are empty-->
+    <Width value=""/>
+    <Height value=""/>
+    <!--Rotation angle in degree-->
+    <Rotation value="0"/>
+  </Symbol>
+   <!--ID,区站号-->
+   <Label minvisible="" maxvisible="">
+    <FontSize value="10.0"/>
+    <FontColor value="0,0,0,255"/>
+    <ForeColor value="0,0,0,255"/>
+    <BackColor value="0,0,0,160"/>
+    <FontFamily value="Helvetica Bold.ttf"/>
+    <Rotation value="0"/>
+    <FieldHint value="0"/>
+    <Offset value="40,45"/>
+    <InvalidValue value="9999,9999.0"/>
+	<Enable value="true"/>
+	<DecimalPlace value="0"/>
+  </Label>  
+   <!--船向船速-->
+   <Label minvisible="" maxvisible="">
+    <FontSize value="24.0"/>
+    <FontColor value="0,128,200,255"/>
+    <ForeColor value="0,0,0,255"/>
+    <BackColor value="0,0,0,160"/>
+    <FontFamily value="res:surface.ttf"/>
+    <Rotation value="2" dynamic="true"/>
+    <FieldHint value="3"/>
+	<SymbolCode value="3" dynamic="true"/>
+    <Offset value="5,-10"/>
+    <InvalidValue value="9999.0"/>
+	<Enable value="true"/>
+	<DecimalPlace value="1"/>
+  </Label>   
+	<!--本站气压-->
+   <Label minvisible="" maxvisible="">
+    <FontSize value="10.0"/>
+    <FontColor value="0,0,0,255"/>
+    <ForeColor value="0,0,0,255"/>
+    <BackColor value="0,0,0,160"/>
+    <FontFamily value="Helvetica Bold.ttf"/>
+    <Rotation value="0"/>
+    <FieldHint value="5"/>
+    <Offset value="20,-15"/>
+    <InvalidValue value="9999,9999.0"/>
+	<Enable value="true"/>
+	<DecimalPlace value="0"/>
+  </Label>       
+	<!--海平面气压气压-->
+   <Label minvisible="" maxvisible="">
+    <FontSize value="10.0"/>
+    <FontColor value="0,0,0,255"/>
+    <ForeColor value="0,0,0,255"/>
+    <BackColor value="0,0,0,160"/>
+    <FontFamily value="Helvetica Bold.ttf"/>
+    <Rotation value="0"/>
+    <FieldHint value="4"/>
+    <Offset value="20,-30"/>
+    <InvalidValue value="9999,9999.0"/>
+	<Enable value="true"/>
+	<DecimalPlace value="0"/>
+  </Label>     
+	<!--3小时变压-->
+   <Label minvisible="" maxvisible="">
+    <FontSize value="10.0"/>
+    <FontColor value="0,0,0,255"/>
+    <ForeColor value="0,0,0,255"/>
+    <BackColor value="0,0,0,160"/>
+    <FontFamily value="Helvetica Bold.ttf"/>
+    <Rotation value="0"/>
+    <FieldHint value="7"/>
+    <Offset value="20,0"/>
+    <InvalidValue value="9999"/>
+	<Enable value="true"/>
+	<DecimalPlace value="-1"/>
+  </Label>     
+	<!--气压倾向-->
+   <Label minvisible="" maxvisible="">
+    <FontSize value="10.0"/>
+    <FontColor value="0,0,0,255"/>
+    <ForeColor value="0,0,0,255"/>
+    <BackColor value="0,0,0,160"/>
+    <FontFamily value="Helvetica Bold.ttf"/>
+    <Rotation value="0"/>
+    <FieldHint value="8"/>
+    <Offset value="20,45"/>
+    <InvalidValue value="9999,9999.0"/>
+	<Enable value="true"/>
+	<DecimalPlace value="0"/>
+  </Label>     
+  <!--Wind,风-->
+  <Label minvisible="" maxvisible="">
+    <FontSize value="24.0"/>
+    <FontColor value="0,0,0,255"/>
+    <ForeColor value="0,0,0,255"/>
+    <BackColor value="60,20,220,160"/>
+    <FontFamily value="res:wind.ttf"/>
+    <Rotation value="9" dynamic="true"/>
+    <FieldHint value="10"/>
+	<SymbolCode value="10" dynamic="true"/>
+    <Offset value="5,-10"/>
+    <InvalidValue value="9999,9999.0"/>
+	<Enable value="true"/>
+  </Label>
+	<!--温度-->
+   <Label minvisible="" maxvisible="">
+    <FontSize value="10.0"/>
+    <FontColor value="0,0,0,255"/>
+    <ForeColor value="0,0,0,255"/>
+    <BackColor value="0,0,0,160"/>
+    <FontFamily value="Helvetica Bold.ttf"/>
+    <Rotation value="0"/>
+    <FieldHint value="11"/>
+    <Offset value="-20,-15"/>
+    <InvalidValue value="9999,9999.0"/>
+	<Enable value="true"/>
+	<DecimalPlace value="0"/>
+	<HorizontalAlignment value="Right"/>
+  </Label>   
+	<!--露点温度-->
+   <Label minvisible="" maxvisible="">
+    <FontSize value="10.0"/>
+    <FontColor value="0,0,0,255"/>
+    <ForeColor value="0,0,0,255"/>
+    <BackColor value="0,0,0,160"/>
+    <FontFamily value="Helvetica Bold.ttf"/>
+    <Rotation value="0"/>
+    <FieldHint value="12"/>
+    <Offset value="-20,30"/>
+    <InvalidValue value="9999,9999.0"/>
+	<Enable value="true"/>
+	<DecimalPlace value="0"/>
+	<HorizontalAlignment value="Right"/>
+  </Label>  
+	<!--相对湿度-->
+   <Label minvisible="" maxvisible="">
+    <FontSize value="10.0"/>
+    <FontColor value="0,0,0,255"/>
+    <ForeColor value="0,0,0,255"/>
+    <BackColor value="0,0,0,160"/>
+    <FontFamily value="Helvetica Bold.ttf"/>
+    <Rotation value="0"/>
+    <FieldHint value="13"/>
+    <Offset value="40,30"/>
+    <InvalidValue value="9999,9999.0"/>
+	<Enable value="true"/>
+	<DecimalPlace value="0"/>
+  </Label>  
+	<!--能见度-->
+   <Label minvisible="" maxvisible="">
+    <FontSize value="10.0"/>
+    <FontColor value="0,0,0,255"/>
+    <ForeColor value="0,0,0,255"/>
+    <BackColor value="0,0,0,160"/>
+    <FontFamily value="Helvetica Bold.ttf"/>
+    <Rotation value="0"/>
+    <FieldHint value="14"/>
+    <Offset value="-20,15"/>
+    <InvalidValue value="9999"/>
+	<Enable value="true"/>
+	<DecimalPlace value="0"/>
+	<HorizontalAlignment value="Right"/>
+  </Label>    
+  <!--ww,现在天气-->
+   <Label minvisible="" maxvisible="">
+    <FontSize value="12.0"/>
+    <FontColor value="0,0,0,255"/>
+    <ForeColor value="0,0,0,255"/>
+    <BackColor value="60,20,220,160"/>
+    <FontFamily value="res:surface.ttf"/>
+    <Rotation value="0"/>
+    <FieldHint value="15"/>
+	<SymbolCode value="15" dynamic="true"/>
+    <Offset value="-20,0"/>
+    <InvalidValue value="9999,9999.0"/>
+	<Enable value="True"/>
+	<HorizontalAlignment value="Right"/>
+  </Label>
+  <!--W1,过去天气1-->
+   <Label minvisible="" maxvisible="">
+    <FontSize value="12.0"/>
+    <FontColor value="0,0,0,255"/>
+    <ForeColor value="0,0,0,255"/>
+    <BackColor value="60,20,220,160"/>
+    <FontFamily value="res:surface.ttf"/>
+    <Rotation value="0"/>
+    <FieldHint value="16"/>
+	<SymbolCode value="16" dynamic="true"/>
+    <Offset value="20,15"/>
+    <InvalidValue value="9999,9999.0"/>
+	<Enable value="true"/>
+  </Label>
+  <!--W2,过去天气2-->
+   <Label minvisible="" maxvisible="">
+    <FontSize value="12.0"/>
+    <FontColor value="0,0,0,255"/>
+    <ForeColor value="0,0,0,255"/>
+    <BackColor value="60,20,220,160"/>
+    <FontFamily value="res:surface.ttf"/>
+    <Rotation value="0"/>
+    <FieldHint value="17"/>
+	<SymbolCode value="17" dynamic="true"/>
+    <Offset value="30,15"/>
+    <InvalidValue value="9999"/>
+	<Enable value="true"/>
+	<DecimalPlace value="0"/>
+  </Label> 
+  <!--N,总云量-->
+  <Label minvisible="" maxvisible="">
+    <FontSize value="10.0"/>
+    <FontColor value="200,200,200,255"/>
+    <ForeColor value="0,0,0,255"/>
+    <BackColor value="255,255,255,255"/>
+    <FontFamily value="res:surface.ttf"/>
+    <Rotation value="0"/>
+    <FieldHint value="18"/>
+	<SymbolCode value="18" dynamic="true"/>
+    <Offset value="0,0"/>
+    <InvalidValue value="9999"/>
+	<Enable value="True"/>
+	<DecimalPlace value="0"/>
+  </Label>
+	<!--低云量-->
+   <Label minvisible="" maxvisible="">
+    <FontSize value="10.0"/>
+    <FontColor value="0,0,0,255"/>
+    <ForeColor value="0,0,0,255"/>
+    <BackColor value="0,0,0,160"/>
+    <FontFamily value="Helvetica Bold.ttf"/>
+    <Rotation value="0"/>
+    <FieldHint value="19"/>
+    <Offset value="20,30"/>
+    <InvalidValue value="9999"/>
+	<Enable value="true"/>
+	<DecimalPlace value="0"/>
+  </Label>  
+	<!--h,低云高-->
+   <Label minvisible="" maxvisible="">
+    <FontSize value="10.0"/>
+    <FontColor value="0,0,0,255"/>
+    <ForeColor value="0,0,0,255"/>
+    <BackColor value="0,0,0,160"/>
+    <FontFamily value="Helvetica Bold.ttf"/>
+    <Rotation value="0"/>
+    <FieldHint value="20"/>
+    <Offset value="0,30"/>
+    <InvalidValue value="9999"/>
+	<Enable value="true"/>
+	<DecimalPlace value="0"/>
+	<HorizontalAlignment value="Center"/>
+  </Label>  
+  <!--CL,低云状-->
+   <Label minvisible="" maxvisible="">
+    <FontSize value="10.0"/>
+    <FontColor value="0,0,0,255"/>
+    <ForeColor value="0,0,0,255"/>
+    <BackColor value="60,20,220,160"/>
+    <FontFamily value="res:surface.ttf"/>
+    <Rotation value="0"/>
+    <FieldHint value="21"/>
+	<SymbolCode value="21" dynamic="true"/>
+    <Offset value="0,15"/>
+    <InvalidValue value="9999"/>
+	<Enable value="true"/>
+	<DecimalPlace value="0"/>
+  </Label>
+  <!--CM,中云状-->
+   <Label minvisible="" maxvisible="">
+    <FontSize value="10.0"/>
+    <FontColor value="0,0,0,255"/>
+    <ForeColor value="0,0,0,255"/>
+    <BackColor value="60,20,220,160"/>
+    <FontFamily value="res:surface.ttf"/>
+    <Rotation value="0"/>
+    <FieldHint value="22"/>
+	<SymbolCode value="22" dynamic="true"/>
+    <Offset value="0,-15"/>
+    <InvalidValue value="9999"/>
+	<Enable value="true"/>
+	<DecimalPlace value="0"/>
+  </Label>
+  <!--CH,高云状-->
+   <Label minvisible="" maxvisible="">
+    <FontSize value="10.0"/>
+    <FontColor value="0,0,0,255"/>
+    <ForeColor value="0,0,0,255"/>
+    <BackColor value="60,20,220,160"/>
+    <FontFamily value="res:surface.ttf"/>
+    <Rotation value="0"/>
+    <FieldHint value="23"/>
+	<SymbolCode value="23" dynamic="true"/>
+    <Offset value="0,-30"/>
+    <InvalidValue value="9999"/>
+	<Enable value="true"/>
+	<DecimalPlace value="0"/>
+  </Label>
+  <!--海表温度-->
+   <Label minvisible="" maxvisible="">
+    <FontSize value="10.0"/>
+    <FontColor value="0,0,0,255"/>
+    <ForeColor value="0,0,0,255"/>
+    <BackColor value="60,20,220,160"/>
+    <FontFamily value="Helvetica Bold.ttf"/>
+    <Rotation value="0"/>
+    <FieldHint value="24"/>
+    <Offset value="-20,-30"/>
+    <InvalidValue value="9999.0"/>
+	<Enable value="true"/>
+	<HorizontalAlignment value="Right"/>
+	<DecimalPlace value="1"/>
+  </Label>
+  <!--Wave-->
+   <Label minvisible="" maxvisible="">
+    <FontSize value="24.0"/>
+    <FontColor value="0,128,200,255"/>
+    <ForeColor value="0,0,0,255"/>
+    <BackColor value="60,20,220,160"/>
+    <FontFamily value="res:surface.ttf"/>
+    <Rotation value="25" dynamic="true"/>
+    <FieldHint value="26"/>
+	<SymbolCode value="26" dynamic="true"/>
+    <Offset value="60,0"/>
+    <InvalidValue value="9999"/>
+	<Enable value="true"/>
+	<DecimalPlace value="0"/>
+  </Label>
+  <!--WaveT-->
+   <Label minvisible="" maxvisible="">
+    <FontSize value="10.0"/>
+    <FontColor value="0,128,200,255"/>
+    <ForeColor value="0,0,0,255"/>
+    <BackColor value="60,20,220,160"/>
+    <FontFamily value="Helvetica Bold.ttf"/>
+    <Rotation value="0"/>
+    <FieldHint value="27"/>
+    <Offset value="65,0"/>
+    <InvalidValue value="9999"/>
+	<Enable value="true"/>
+	<DecimalPlace value="0"/>
+  </Label>
+  <!--WaveH-->
+   <Label minvisible="" maxvisible="">
+    <FontSize value="10.0"/>
+    <FontColor value="0,128,200,255"/>
+    <ForeColor value="0,0,0,255"/>
+    <BackColor value="60,20,220,160"/>
+    <FontFamily value="Helvetica Bold.ttf"/>
+    <Rotation value="0"/>
+    <FieldHint value="28"/>
+    <Offset value="65,10"/>
+    <InvalidValue value="9999"/>
+	<Enable value="true"/>
+	<DecimalPlace value="0"/>
+  </Label>
+  <!--Wave1-->
+   <Label minvisible="" maxvisible="">
+    <FontSize value="24.0"/>
+    <FontColor value="0,128,200,255"/>
+    <ForeColor value="0,0,0,255"/>
+    <BackColor value="60,20,220,160"/>
+    <FontFamily value="res:surface.ttf"/>
+    <Rotation value="29" dynamic="true"/>
+    <FieldHint value="30"/>
+	<SymbolCode value="30" dynamic="true"/>
+    <Offset value="75,0"/>
+    <InvalidValue value="9999"/>
+	<Enable value="true"/>
+	<DecimalPlace value="0"/>
+  </Label>
+  <!--Wave1T-->
+   <Label minvisible="" maxvisible="">
+    <FontSize value="10.0"/>
+    <FontColor value="0,128,200,255"/>
+    <ForeColor value="0,0,0,255"/>
+    <BackColor value="60,20,220,160"/>
+    <FontFamily value="Helvetica Bold.ttf"/>
+    <Rotation value="0"/>
+    <FieldHint value="31"/>
+    <Offset value="80,0"/>
+    <InvalidValue value="9999"/>
+	<Enable value="true"/>
+	<DecimalPlace value="0"/>
+  </Label>
+  <!--Wave1H-->
+   <Label minvisible="" maxvisible="">
+    <FontSize value="10.0"/>
+    <FontColor value="0,128,200,255"/>
+    <ForeColor value="0,0,0,255"/>
+    <BackColor value="60,20,220,160"/>
+    <FontFamily value="Helvetica Bold.ttf"/>
+    <Rotation value="0"/>
+    <FieldHint value="32"/>
+    <Offset value="80,10"/>
+    <InvalidValue value="9999"/>
+	<Enable value="true"/>
+	<DecimalPlace value="0"/>
+  </Label>
+  <!--Wave2-->
+   <Label minvisible="" maxvisible="">
+    <FontSize value="24.0"/>
+    <FontColor value="200,0,0,255"/>
+    <ForeColor value="0,0,0,255"/>
+    <BackColor value="60,20,220,160"/>
+    <FontFamily value="res:surface.ttf"/>
+    <Rotation value="33" dynamic="true"/>
+    <FieldHint value="34"/>
+	<SymbolCode value="34" dynamic="true"/>
+    <Offset value="90,0"/>
+    <InvalidValue value="9999"/>
+	<Enable value="true"/>
+	<DecimalPlace value="0"/>
+  </Label>
+  <!--Wave2T-->
+   <Label minvisible="" maxvisible="">
+    <FontSize value="10.0"/>
+    <FontColor value="0,128,200,255"/>
+    <ForeColor value="0,0,0,255"/>
+    <BackColor value="60,20,220,160"/>
+    <FontFamily value="Helvetica Bold.ttf"/>
+    <Rotation value="0"/>
+    <FieldHint value="35"/>
+    <Offset value="95,0"/>
+    <InvalidValue value="9999"/>
+	<Enable value="true"/>
+	<DecimalPlace value="0"/>
+  </Label>
+  <!--Wave2H-->
+   <Label minvisible="" maxvisible="">
+    <FontSize value="10.0"/>
+    <FontColor value="0,128,200,255"/>
+    <ForeColor value="0,0,0,255"/>
+    <BackColor value="60,20,220,160"/>
+    <FontFamily value="Helvetica Bold.ttf"/>
+    <Rotation value="0"/>
+    <FieldHint value="36"/>
+    <Offset value="95,10"/>
+    <InvalidValue value="9999"/>
+	<Enable value="true"/>
+	<DecimalPlace value="0"/>
+  </Label>
+</FeatureStyle>

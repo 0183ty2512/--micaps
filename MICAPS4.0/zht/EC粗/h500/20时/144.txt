@@ -1,0 +1,2 @@
+diamond 10 1
+\ecmwf\height\500\ *20.144 4

@@ -1,0 +1,2 @@
+diamond 10 1
+\satellite\Image\Mecator\IR4\ *.AWX 13

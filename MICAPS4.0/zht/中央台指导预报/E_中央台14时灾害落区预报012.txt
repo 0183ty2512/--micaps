@@ -1,0 +1,2 @@
+diamond  10      1
+C:\micaps\zyzdb\GW1424  *.024  14

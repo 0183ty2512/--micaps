@@ -1,0 +1,2 @@
+micaps 10 1
+\Satellite\Numerical\UTH *.AWX 13

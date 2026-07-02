@@ -1,0 +1,3 @@
+micaps3 10 2
+Z:\data\chdp\chd\rain_24 *.024 3
+Z:\data\chdp\chd\rain_24_4 *.024 4

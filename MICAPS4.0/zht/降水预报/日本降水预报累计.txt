@@ -1,0 +1,2 @@
+micaps3 10 1
+z:\data\japan\rain\rain192 *.006 3

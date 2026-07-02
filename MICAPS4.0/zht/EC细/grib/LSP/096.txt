@@ -1,0 +1,3 @@
+diamond 10 2
+\ecmwf_thin\LSP\999\  *.096 3 RAIN\Grid_rain24
+

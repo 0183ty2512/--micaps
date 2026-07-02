@@ -1,0 +1,6 @@
+diamond 10  1
+z:/data/grapes/rain24/ .012 4
+         
+
+
+

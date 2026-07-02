@@ -1,0 +1,5 @@
+diamond 10  1
+/physic/qflux/700/  .000 3
+        
+
+

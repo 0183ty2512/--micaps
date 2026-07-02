@@ -1,0 +1,2 @@
+diamond 10  1
+\Satellite\Image\Mercator\VIS *.* 13 AwxProduct-V

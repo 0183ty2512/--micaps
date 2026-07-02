@@ -1,0 +1,4 @@
+micaps3 10 3
+/GRAPES/rain24/ .024 4
+/GRAPES/height/500/ .024 4
+/GRAPES/temper/850/ .024 4

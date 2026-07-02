@@ -1,0 +1,2 @@
+micaps3 10 2
+z:\data\t639\rain03 *.003 4

@@ -1,0 +1,4 @@
+diamond 10 2
+\japan\rain-p\999\  *08.120 3
+\japan\rain-p\999\  *08.120 4
+

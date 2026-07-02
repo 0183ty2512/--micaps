@@ -1,0 +1,4 @@
+diamond 10  2
+/surface/tmax-p/ .000 3
+/surface/tmin-p/ .000 3
+

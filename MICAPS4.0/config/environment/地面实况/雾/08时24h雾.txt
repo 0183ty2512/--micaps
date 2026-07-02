@@ -1,0 +1,2 @@
+diamond 10  1
+Z:/diamond/em/fog/ fg{$time:yyMMdd}08.024 3

@@ -1,0 +1,5 @@
+diamond 10  3
+/high/dh-p/500/ .000 3
+/high/dh-p/700/ .000 3
+/high/dh-p/850/ .000 3
+

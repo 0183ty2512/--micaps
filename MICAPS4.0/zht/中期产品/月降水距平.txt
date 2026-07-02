@@ -1,0 +1,2 @@
+diamond 10 5
+Z:\data\zqk\xunybao\30_r_ano\ *.* 3

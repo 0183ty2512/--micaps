@@ -1,0 +1,4 @@
+diamond 10  2
+Z:/diamond/em/month/ fg{$time:yyyyMM} 0
+Z:/diamond/em/month/ fg{$time:yyyyMM}.001 3
+ 

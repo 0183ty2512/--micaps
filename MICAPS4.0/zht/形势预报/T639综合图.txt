@@ -1,0 +1,5 @@
+micaps3 10 4
+/t639/pressure/ .012 4
+/t639/height/500/ .012 4
+/t639/stream/850/ .012 2
+/t639/stream/700/ .012 2

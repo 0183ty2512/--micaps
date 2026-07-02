@@ -1,0 +1,29 @@
+<FeatureStyle>
+  <!--relationship defines whether geometry, labels or symbols are required to render?-->
+    <!--Geometry, Labels, Symbol, you can combine these flags with |-->
+  <Relationship value="Labels|Geometry"/>
+  <!--minvisible and maxvisible are optional,  if style either don't have minvisible and maxvisible,
+or their value are emtpy, minvisible's default value=0.0 maxvisible's default value=positive infinite-->
+  <Geometry minvisible="" maxvisible="">
+    <!--Format in RGBA-->
+    <FillColor value="135,206,235,255"/>
+    <PointSize value="4.0"/>
+    <LineColor value="0,0,0,255"/>
+    <LineWidth value="1.0"/>
+    <!--Solid,Dash,Dot,DashDot,DashDotDot-->
+    <LineType value="Solid"/>
+  </Geometry>
+  <Label minvisible="" maxvisible="">
+    <FontSize value="12.0"/>
+    <FontColor value="0,0,255,255"/>
+    <ForeColor value="255,255,255,255"/>
+    <BackColor value="60,20,220,160"/>
+    <FontFamily value="simsun.ttc"/>
+    <Rotation value="0"/>
+    <FieldHint value="0"/>
+    <!--offset x, offset y-->
+    <Offset value="0,0"/>
+    <DrawBorder value="False"/>
+    <DrawShading value="False"/>
+  </Label>
+</FeatureStyle>

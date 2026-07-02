@@ -1,0 +1,3 @@
+diamond 10  1
+/radar/radar_zpl/ .ZPL 13
+

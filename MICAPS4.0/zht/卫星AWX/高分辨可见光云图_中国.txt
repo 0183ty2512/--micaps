@@ -1,0 +1,2 @@
+diamond 10 1
+\satellite\Image\Lambert\VIS125 *.AWX 13

@@ -1,0 +1,2 @@
+diamond 10 1
+\satellite\Image\Mercator\MLSIR2\MST\ *.AWX 13

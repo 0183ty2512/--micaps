@@ -1,0 +1,40 @@
+<GridStyle minvisible="" maxvisible="">
+  <Band value="0"/>
+  <!--Bitmap MultiPoints FillMesh Contour ContourShade GridLabels-->
+  <RenderStyle value="Bitmap"/>
+ <!--  <AnalysisValues value = "144"/> -->
+ <!--  <Interval value="4"/> -->
+  <ForeColor value="180,220,240,255"/>
+  <BackColor value="180,220,240,255"/>
+  <PaletteShadingKey value="rain"/>
+  <OnePart value="False"/>
+  <DashLineValueRange value="-9999,0"/>
+  <BoldLineWidth  value="3"/>
+  <BoldLineValue  value="588"/>
+  <EnableLineBold  value="true"/>
+  <SegmentLabel value="false"/>  
+  <!--Solid,Dash,Dot,DashDot,DashDotDot-->
+  <LineType value="Solid"/>
+  <LineWidth value="2"/>
+  <Label minvisible="3">
+    <FontSize value="12.0"/>
+    <FontColor value="255,255,255,255"/>
+    <ForeColor value="0,0,0,255"/>
+    <BackColor value="128,30,180,255"/>
+    <FontFamily value="Helvetica Oblique.ttf"/>
+    <Rotation value="0"/>
+    <FieldHint value="0"/>
+    <Offset value="0,0"/>
+	<InvalidValue value="9999"/>
+	<DecimalPlace value="0"/>
+    <Enable value="true"/>
+  </Label>
+  <LabelLod>
+  <LodEntry min="0" max="20" interval="8"/>
+  <LodEntry min="20" max="50" interval="6"/>
+  <LodEntry min="50" max="100" interval="4"/>
+  <LodEntry min="100" max="200" interval="2"/>
+  <LodEntry min="500" max="" interval="1"/>
+  </LabelLod>  
+</GridStyle>
+

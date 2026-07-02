@@ -1,0 +1,6 @@
+diamond 10  3
+z:/data/japan/rain02/ .024 4
+z:/data/japan/height/ .024 4
+z:/data/japan/pressure/ .024 4
+
+

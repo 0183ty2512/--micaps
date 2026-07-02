@@ -1,0 +1,5 @@
+diamond 10  1
+/physic/QSE/925/  .000 3
+        
+
+

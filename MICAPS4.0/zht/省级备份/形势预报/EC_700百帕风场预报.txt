@@ -1,0 +1,6 @@
+diamond 10  1
+/ecmwf/wind/700/ .000 4
+
+
+
+

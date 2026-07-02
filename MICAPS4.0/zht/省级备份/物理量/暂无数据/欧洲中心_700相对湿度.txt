@@ -1,0 +1,4 @@
+diamond 10  2
+z:/ecmwf/rh/700/ .024 4
+
+

@@ -1,0 +1,2 @@
+diamond 10 1
+\ecmwf_thin\2D\999\ *20.144 2

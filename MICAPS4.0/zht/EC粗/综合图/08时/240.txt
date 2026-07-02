@@ -1,0 +1,6 @@
+diamond 10 5
+\ecmwf\wind\500\ *08.240 2
+\ecmwf\wind\700\ *08.240 2
+\ecmwf\wind\850\ *08.240 2
+\ecmwf\pressure\999\ *08.240  4
+\ecmwf\height\500\ *08.240   4

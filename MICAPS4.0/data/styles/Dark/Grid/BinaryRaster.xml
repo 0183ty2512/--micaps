@@ -1,0 +1,10 @@
+﻿<GridStyle minvisible="" maxvisible="">
+  <Band value="0"/>
+  <!--Bitmap MultiPoints TriangleMesh Contour-->
+  <RenderStyle value="Bitmap"/>
+  <Interval value=""/>
+  <ForeColor value="180,220,240,255"/>
+  <BackColor value="255,255,255,255"/>
+  <PaletteShadingKey value="r-38"/>
+  <ValueUsage value="Index"/>
+</GridStyle>

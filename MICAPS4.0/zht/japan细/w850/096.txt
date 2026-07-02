@@ -1,0 +1,4 @@
+diamond 10 2
+\japan_thin\uv\850  *.096 2
+
+

@@ -1,0 +1,2 @@
+diamond 10  2
+\guidefcst\rain\24  *.024  14

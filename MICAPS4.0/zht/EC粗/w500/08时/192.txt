@@ -1,0 +1,2 @@
+diamond 10 5
+\ecmwf\wind\500\ *08.192 2

@@ -1,0 +1,2 @@
+diamond 10  1
+Z:\diamond\em\aqi\diamond_120\ aqi{$time:yyyyMMdd}08.024.120 3

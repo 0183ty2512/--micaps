@@ -1,0 +1,2 @@
+diamond 10 1
+Z:\diamond\em\visib\ min_vis{$time:yyMMdd}05.024 3

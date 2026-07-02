@@ -1,0 +1,2 @@
+diamond  10     1
+\guidefcst\disater\gw  *.024  14

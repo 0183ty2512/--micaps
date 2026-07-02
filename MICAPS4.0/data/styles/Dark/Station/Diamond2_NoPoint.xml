@@ -1,0 +1,142 @@
+﻿<FeatureStyle>
+  <!--relationship defines whether geometry, labels or symbols are required to render?-->
+  <!--Geometry, Labels, Symbol>-->
+  <Relationship value="Labels"/>
+  <LabelParallelRender value="true"/>
+  <LabelLevelHint value="13"/>
+  <LabelLevelFilter value="1,2,4,8,16,32"/>
+  <LabelLevelDisplay value="true"/>
+  <!--minvisible and maxvisible are optional,  if style either don't have minvisible and maxvisible,
+or their value are emtpy, minvisible's default value=0.0 maxvisible's default value=positive infinite-->
+  <Geometry minvisible="2.0">
+    <!--Format in BGRA-->
+    <FillColor value="240,243,244,255"/>
+    <PointSize value="4.0"/>
+    <LineColor value="187,213,229,255"/>
+    <LineWidth value="1.0"/>
+    <!--Solid,Dash,Dot,DashDot,DashDotDot-->
+    <LineType value="Solid"/>
+    <LoopFill value="false"/>
+    <!--used for filling polygons looply-->
+    <LoopColor>
+      <Color value="240,243,244,255"/>
+      <Color value="231,243,244,255"/>
+      <Color value="214,222,244,255"/>
+    </LoopColor>
+  </Geometry>
+  <!--A feature style can have only one symbol, multi-symbols can be defined here,
+  but only first one will be used-->
+  <Symbol minvisible="" maxvisible="">
+    <File value="images\star.png"/>
+    <!--width and height in world units, default value is 16 * 16 if value are empty-->
+    <Width value=""/>
+    <Height value=""/>
+    <!--Rotation angle in degree-->
+    <Rotation value="0"/>
+  </Symbol>
+   <!--ID,区站号-->
+   <Label minvisible="" maxvisible="">
+    <FontSize value="12.0"/>
+    <FontColor value="255,255,255,255"/>
+    <ForeColor value="255,255,255,255"/>
+    <BackColor value="60,20,220,160"/>
+    <FontFamily value="Simsun.ttc"/>
+    <Rotation value="0"/>
+    <FieldHint value="0"/>
+    <!--offset x, offset y-->
+    <Offset value="10,20"/>
+    <InvalidValue value="9999"/>
+	<DecimalPlace value="0"/>
+	<Enable value="False"/>
+  </Label>
+   <!--高度-->
+   <Label minvisible="" maxvisible="">
+    <FontSize value="12.0"/>
+    <FontColor value="255,0,255,255"/>
+    <ForeColor value="255,255,255,255"/>
+    <BackColor value="60,20,220,160"/>
+    <FontFamily value="Simsun.ttc"/>
+    <Rotation value="0"/>
+    <FieldHint value="5"/>
+    <!--offset x, offset y-->
+    <Offset value="10,-10"/>
+    <InvalidValue value="9999"/>
+	<DecimalPlace value="0"/>
+  </Label>
+   <!--温度-->
+   <Label minvisible="" maxvisible="">
+    <FontSize value="12.0"/>
+    <FontColor value="255,50,30,255"/>
+    <ForeColor value="255,255,255,255"/>
+    <BackColor value="60,20,220,160"/>
+    <FontFamily value="Simsun.ttc"/>
+    <Rotation value="0"/>
+    <FieldHint value="6"/>
+    <!--offset x, offset y-->
+    <Offset value="-10,-10"/>
+    <InvalidValue value="9999"/>
+	<DecimalPlace value="0"/>
+	<HorizontalAlignment value="Right"/>
+  </Label>
+   <!--温度露点差-->
+   <Label minvisible="" maxvisible="">
+    <FontSize value="12.0"/>
+    <FontColor value="200,200,200,255"/>
+    <ForeColor value="255,255,255,255"/>
+    <BackColor value="60,20,220,160"/>
+    <FontFamily value="Simsun.ttc"/>
+    <Rotation value="0"/>
+    <FieldHint value="7"/>
+    <!--offset x, offset y-->
+    <Offset value="-10,5"/>
+    <InvalidValue value="9999"/>
+	<DecimalPlace value="0"/>
+	<Enable value="False"/>
+	<HorizontalAlignment value="Right"/>
+  </Label>
+   <!--风-->
+   <Label minvisible="" maxvisible="">
+    <FontSize value="24.0"/>
+    <FontColor value="255,255,0,255"/>
+    <ForeColor value="255,255,255,255"/>
+    <BackColor value="60,20,220,160"/>
+    <FontFamily value="res:wind.ttf"/>
+    <Rotation value="8" dynamic="true"/>
+    <FieldHint value="9"/>
+	<SymbolCode value="9" dynamic="true"/>
+    <!--offset x, offset y-->
+    <Offset value="0,0"/>
+	<AngleAnchor value="Latitude"/>
+    <InvalidValue value="9999"/>
+  </Label>
+   <!--露点-->
+   <Label minvisible="" maxvisible="">
+    <FontSize value="12.0"/>
+    <FontColor value="255,255,255,255"/>
+    <ForeColor value="255,255,255,255"/>
+    <BackColor value="60,20,220,160"/>
+    <FontFamily value="Simsun.ttc"/>
+    <Rotation value="0"/>
+    <FieldHint value="10"/>
+    <!--offset x, offset y-->
+    <Offset value="-10,20"/>
+    <InvalidValue value="9999"/>
+	<DecimalPlace value="0"/>
+	<HorizontalAlignment value="Right"/>
+  </Label>
+   <!--比湿-->
+   <Label minvisible="" maxvisible="">
+    <FontSize value="12.0"/>
+    <FontColor value="255,255,255,255"/>
+    <ForeColor value="255,255,255,255"/>
+    <BackColor value="60,20,220,160"/>
+    <FontFamily value="Simsun.ttc"/>
+    <Rotation value="0"/>
+    <FieldHint value="11"/>
+    <!--offset x, offset y-->
+    <Offset value="10,5"/>
+    <InvalidValue value="9999"/>
+	<DecimalPlace value="0"/>
+	<Enable value="False"/>
+  </Label>
+</FeatureStyle>

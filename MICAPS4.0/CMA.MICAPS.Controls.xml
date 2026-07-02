@@ -1,0 +1,491 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>CMA.MICAPS.Controls</name>
+    </assembly>
+    <members>
+        <member name="T:CMA.MICAPS.Controls.PaletteContentChangedEventArgs">
+            <summary>
+            调色板变化事件参数
+            </summary>
+        </member>
+        <member name="M:CMA.MICAPS.Controls.PaletteContentChangedEventArgs.#ctor(CMA.MICAPS.Styles.ColorPalette,System.Boolean)">
+            <summary>
+            构造函数
+            </summary>
+            <param name="palette"></param>
+        </member>
+        <member name="P:CMA.MICAPS.Controls.PaletteContentChangedEventArgs.Palette">
+            <summary>
+            调色板对象
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Controls.PaletteContentChangedEventArgs.ApplyFile">
+            <summary>
+            是否应用到文件
+            </summary>
+        </member>
+        <member name="T:CMA.MICAPS.Controls.ColorEntryChangedEventArgs">
+            <summary>
+            调色板内容变化事件参数
+            </summary>
+        </member>
+        <member name="M:CMA.MICAPS.Controls.ColorEntryChangedEventArgs.#ctor(CMA.MICAPS.Styles.ColorEntry[])">
+            <summary>
+            构造函数
+            </summary>
+            <param name="colorEntrys"></param>
+        </member>
+        <member name="P:CMA.MICAPS.Controls.ColorEntryChangedEventArgs.Entrys">
+            <summary>
+            调色板数据源
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Controls.ColorItem.Description">
+            <summary>
+            颜色分量描述
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Controls.ColorItem.Value">
+            <summary>
+            颜色分量值
+            </summary>
+        </member>
+        <member name="F:CMA.MICAPS.Controls.ColorItem.components">
+            <summary> 
+            必需的设计器变量。
+            </summary>
+        </member>
+        <member name="M:CMA.MICAPS.Controls.ColorItem.Dispose(System.Boolean)">
+            <summary> 
+            清理所有正在使用的资源。
+            </summary>
+            <param name="disposing">如果应释放托管资源，为 true；否则为 false。</param>
+        </member>
+        <member name="M:CMA.MICAPS.Controls.ColorItem.InitializeComponent">
+            <summary> 
+            设计器支持所需的方法 - 不要
+            使用代码编辑器修改此方法的内容。
+            </summary>
+        </member>
+        <member name="F:CMA.MICAPS.Controls.ColorSetView.components">
+            <summary> 
+            必需的设计器变量。
+            </summary>
+        </member>
+        <member name="M:CMA.MICAPS.Controls.ColorSetView.Dispose(System.Boolean)">
+            <summary> 
+            清理所有正在使用的资源。
+            </summary>
+            <param name="disposing">如果应释放托管资源，为 true；否则为 false。</param>
+        </member>
+        <member name="M:CMA.MICAPS.Controls.ColorSetView.InitializeComponent">
+            <summary> 
+            设计器支持所需的方法 - 不要
+            使用代码编辑器修改此方法的内容。
+            </summary>
+        </member>
+        <member name="F:CMA.MICAPS.Controls.ColorShowView.components">
+            <summary> 
+            必需的设计器变量。
+            </summary>
+        </member>
+        <member name="M:CMA.MICAPS.Controls.ColorShowView.Dispose(System.Boolean)">
+            <summary> 
+            清理所有正在使用的资源。
+            </summary>
+            <param name="disposing">如果应释放托管资源，为 true；否则为 false。</param>
+        </member>
+        <member name="M:CMA.MICAPS.Controls.ColorShowView.InitializeComponent">
+            <summary> 
+            设计器支持所需的方法 - 不要
+            使用代码编辑器修改此方法的内容。
+            </summary>
+        </member>
+        <member name="F:CMA.MICAPS.Controls.GradientColorBlendView.components">
+            <summary> 
+            必需的设计器变量。
+            </summary>
+        </member>
+        <member name="M:CMA.MICAPS.Controls.GradientColorBlendView.Dispose(System.Boolean)">
+            <summary> 
+            清理所有正在使用的资源。
+            </summary>
+            <param name="disposing">如果应释放托管资源，为 true；否则为 false。</param>
+        </member>
+        <member name="M:CMA.MICAPS.Controls.GradientColorBlendView.InitializeComponent">
+            <summary> 
+            设计器支持所需的方法 - 不要
+            使用代码编辑器修改此方法的内容。
+            </summary>
+        </member>
+        <member name="F:CMA.MICAPS.Controls.HSVHelper.HSV.H">
+            <summary>
+            色调0-360
+            </summary>
+        </member>
+        <member name="F:CMA.MICAPS.Controls.HSVHelper.HSV.S">
+            <summary>
+            饱和度0-1
+            </summary>
+        </member>
+        <member name="F:CMA.MICAPS.Controls.HSVHelper.HSV.V">
+            <summary>
+            亮度0-255
+            </summary>
+        </member>
+        <member name="M:CMA.MICAPS.Controls.PageInfo.Reset">
+            <summary>
+            reset to default values.
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Controls.PageInfo.PageIndex">
+            <summary>
+            当前页面
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Controls.PageInfo.PageSize">
+            <summary>
+            每页记录数
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Controls.PageInfo.RecordCount">
+            <summary>
+            总记录数
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Controls.PageInfo.PageCount">
+            <summary>
+            总页数
+            </summary>
+        </member>
+        <member name="M:CMA.MICAPS.Controls.PageInfo.CalculateIndex">
+            <summary>
+            calculate start index and end index.
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:CMA.MICAPS.Controls.PageInfo.GetPageCount">
+            <summary>
+            计算总页数
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:CMA.MICAPS.Controls.PaletteEditView.#ctor">
+            <summary>
+            构造函数，默认使用内存调色板来源
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Controls.PaletteEditView.Text">
+            <summary>
+            get current view text
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Controls.PaletteEditView.SourceStyle">
+            <summary>
+            调色板资源方式
+            </summary>
+        </member>
+        <member name="M:CMA.MICAPS.Controls.PaletteEditView.SetPalette(CMA.MICAPS.Styles.ColorPalette)">
+            <summary>
+            
+            </summary>
+            <param name="palette"></param>
+        </member>
+        <member name="E:CMA.MICAPS.Controls.PaletteEditView.PaletteContentChanged">
+            <summary>
+            PaletteContentChanged event
+            </summary>
+        </member>
+        <member name="F:CMA.MICAPS.Controls.PaletteEditView.components">
+            <summary> 
+            必需的设计器变量。
+            </summary>
+        </member>
+        <member name="M:CMA.MICAPS.Controls.PaletteEditView.Dispose(System.Boolean)">
+            <summary> 
+            清理所有正在使用的资源。
+            </summary>
+            <param name="disposing">如果应释放托管资源，为 true；否则为 false。</param>
+        </member>
+        <member name="M:CMA.MICAPS.Controls.PaletteEditView.InitializeComponent">
+            <summary> 
+            设计器支持所需的方法 - 不要
+            使用代码编辑器修改此方法的内容。
+            </summary>
+        </member>
+        <member name="T:CMA.MICAPS.Controls.PaletteSourceStyle">
+            <summary>
+            调色板文件来源方式
+            </summary>
+        </member>
+        <member name="F:CMA.MICAPS.Controls.PaletteSourceStyle.Cache">
+            <summary>
+            内存
+            </summary>
+        </member>
+        <member name="F:CMA.MICAPS.Controls.PaletteSourceStyle.File">
+            <summary>
+            文件
+            </summary>
+        </member>
+        <member name="M:CMA.MICAPS.Controls.PaletteShowView.RenderTextCenter(System.Drawing.Graphics,System.Drawing.PointF,System.String,System.Drawing.Color,System.Boolean,System.Int32)">
+            <summary>
+            
+            </summary>
+            <param name="g"></param>
+            <param name="pt">text bottom center</param>
+            <param name="text"></param>
+        </member>
+        <member name="F:CMA.MICAPS.Controls.PaletteShowView.components">
+            <summary> 
+            必需的设计器变量。
+            </summary>
+        </member>
+        <member name="M:CMA.MICAPS.Controls.PaletteShowView.Dispose(System.Boolean)">
+            <summary> 
+            清理所有正在使用的资源。
+            </summary>
+            <param name="disposing">如果应释放托管资源，为 true；否则为 false。</param>
+        </member>
+        <member name="M:CMA.MICAPS.Controls.PaletteShowView.InitializeComponent">
+            <summary> 
+            设计器支持所需的方法 - 不要
+            使用代码编辑器修改此方法的内容。
+            </summary>
+        </member>
+        <member name="T:CMA.MICAPS.Controls.Properties.Resources">
+            <summary>
+              一个强类型的资源类，用于查找本地化的字符串等。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Controls.Properties.Resources.ResourceManager">
+            <summary>
+              返回此类使用的缓存的 ResourceManager 实例。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Controls.Properties.Resources.Culture">
+            <summary>
+              使用此强类型资源类，为所有资源查找
+              重写当前线程的 CurrentUICulture 属性。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Controls.Properties.Resources._1444636736_ic_arrow_drop_down_48px">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Controls.Properties.Resources._1445259496_DeleteRed">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Controls.Properties.Resources._16_arrow_left_01">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Controls.Properties.Resources._16_arrow_right_01">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Controls.Properties.Resources.Palette_Title">
+            <summary>
+              查找类似 调色板编辑 的本地化字符串。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Controls.Properties.Resources.PaletteView_ActiveSetColor">
+            <summary>
+              查找类似 激活设置颜色 的本地化字符串。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Controls.Properties.Resources.PaletteView_Apply">
+            <summary>
+              查找类似 应用 的本地化字符串。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Controls.Properties.Resources.PaletteView_ApplyFile">
+            <summary>
+              查找类似 应用到文件 的本地化字符串。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Controls.Properties.Resources.PaletteView_Cancel">
+            <summary>
+              查找类似 关闭 的本地化字符串。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Controls.Properties.Resources.PaletteView_Color">
+            <summary>
+              查找类似 颜色数 的本地化字符串。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Controls.Properties.Resources.PaletteView_Colortable">
+            <summary>
+              查找类似 调色板: 的本地化字符串。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Controls.Properties.Resources.PaletteView_Fill">
+            <summary>
+              查找类似 填充 的本地化字符串。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Controls.Properties.Resources.PaletteView_History">
+            <summary>
+              查找类似 历  史: 的本地化字符串。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Controls.Properties.Resources.PaletteView_Interpolate">
+            <summary>
+              查找类似 插值 的本地化字符串。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Controls.Properties.Resources.PaletteView_Ok">
+            <summary>
+              查找类似 确定 的本地化字符串。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Controls.Properties.Resources.PaletteView_Range">
+            <summary>
+              查找类似 范围: 的本地化字符串。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Controls.Properties.Resources.PalettView_PaintMode">
+            <summary>
+              查找类似 绘图模式: 的本地化字符串。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Controls.Properties.Resources.Tip_InvalidNumber">
+            <summary>
+              查找类似 无效的数字 的本地化字符串。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Controls.Properties.Resources.ToolTip_Redo">
+            <summary>
+              查找类似 重做 的本地化字符串。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Controls.Properties.Resources.ToolTip_Undo">
+            <summary>
+              查找类似 撤销 的本地化字符串。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Controls.Properties.Resources.Value_Special">
+            <summary>
+              查找类似 9999 的本地化字符串。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Controls.QueryInfo.SearchType">
+            <summary>
+            查询类型（模糊查询、按前缀查询）
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Controls.DgvLookuper.LookupStr">
+            
+            设置要查找的字符串（只写）。
+            
+        </member>
+        <member name="M:CMA.MICAPS.Controls.DgvLookuper.Lookup">
+            
+            在 DataGridView 中查找，将匹配的单元格设置为当前单元格。
+            
+        </member>
+        <member name="M:CMA.MICAPS.Controls.MICAPSDataGridView.SetColumnsIntervalColor(System.Drawing.Color,System.Drawing.Color)">
+            <summary>
+            设置列的间隔颜色
+            </summary>
+            <param name="col1">颜色1</param>
+            <param name="col2">颜色2</param>
+        </member>
+        <member name="M:CMA.MICAPS.Controls.MICAPSDataGridView.SetAllCellForeColor(System.Drawing.Color)">
+            <summary>
+            设置所有单元格前景色
+            </summary>
+            <param name="color"></param>
+        </member>
+        <member name="P:CMA.MICAPS.Controls.MICAPSDataGridView.CurrentTable">
+            <summary>
+            当前数据
+            </summary>
+        </member>
+        <member name="M:CMA.MICAPS.Controls.MICAPSDataGridView.SetColumnVisible(System.Int32,System.Boolean)">
+            <summary>
+            设置列是否可见
+            </summary>
+            <param name="columnIdx">列索引</param>
+            <param name="isVisible">是否显示</param>
+            
+        </member>
+        <member name="P:CMA.MICAPS.Controls.MICAPSDataGridView.ColumnHeadersForeColor">
+            <summary>
+            否决的
+            </summary>
+        </member>
+        <member name="M:CMA.MICAPS.Controls.MICAPSDataGridView.DrawPageControl">
+            <summary>
+            页面控件呈现
+            </summary>
+        </member>
+        <member name="F:CMA.MICAPS.Controls.MICAPSDataGridView.components">
+            <summary>
+            Required designer variable.
+            </summary>
+        </member>
+        <member name="M:CMA.MICAPS.Controls.MICAPSDataGridView.Dispose(System.Boolean)">
+            <summary>
+            Clean up any resources being used.
+            </summary>
+            <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
+        </member>
+        <member name="M:CMA.MICAPS.Controls.MICAPSDataGridView.InitializeComponent">
+            <summary>
+            Required method for Designer support - do not modify
+            the contents of this method with the code editor.
+            </summary>
+        </member>
+        <member name="M:CMA.MICAPS.Controls.TriangleRenderer.RenderTriangle(System.Drawing.Graphics,System.Drawing.RectangleF,System.Drawing.Color,System.Drawing.Color,CMA.MICAPS.Controls.TriangleAlign)">
+            <summary>
+            
+            </summary>
+            <param name="g"></param>
+            <param name="rect"></param>
+            <param name="fillColor"></param>
+            <param name="borderColor"></param>
+            <param name="align"></param>
+        </member>
+        <member name="F:CMA.MICAPS.Controls.UserDataPaletteView.components">
+            <summary> 
+            必需的设计器变量。
+            </summary>
+        </member>
+        <member name="M:CMA.MICAPS.Controls.UserDataPaletteView.Dispose(System.Boolean)">
+            <summary> 
+            清理所有正在使用的资源。
+            </summary>
+            <param name="disposing">如果应释放托管资源，为 true；否则为 false。</param>
+        </member>
+        <member name="M:CMA.MICAPS.Controls.UserDataPaletteView.InitializeComponent">
+            <summary> 
+            设计器支持所需的方法 - 不要修改
+            使用代码编辑器修改此方法的内容。
+            </summary>
+        </member>
+        <member name="F:CMA.MICAPS.Controls.UserSettingPaletteView.components">
+            <summary> 
+            必需的设计器变量。
+            </summary>
+        </member>
+        <member name="M:CMA.MICAPS.Controls.UserSettingPaletteView.Dispose(System.Boolean)">
+            <summary> 
+            清理所有正在使用的资源。
+            </summary>
+            <param name="disposing">如果应释放托管资源，为 true；否则为 false。</param>
+        </member>
+        <member name="M:CMA.MICAPS.Controls.UserSettingPaletteView.InitializeComponent">
+            <summary> 
+            设计器支持所需的方法 - 不要修改
+            使用代码编辑器修改此方法的内容。
+            </summary>
+        </member>
+    </members>
+</doc>

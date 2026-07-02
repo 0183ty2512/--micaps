@@ -1,0 +1,5 @@
+diamond 10  1
+/physic/K/  .000 3
+        
+
+

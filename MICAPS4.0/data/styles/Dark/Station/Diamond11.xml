@@ -1,0 +1,46 @@
+﻿<FeatureStyle>
+  <!--relationship defines whether geometry, labels or symbols are required to render?-->
+  <!--Geometry, Labels, Symbol-->
+  <Relationship value="Labels"/>
+  <LabelParallelRender value="true"/>
+  <!--minvisible and maxvisible are optional,  if style either don't have minvisible and maxvisible,
+or their value are emtpy, minvisible's default value=0.0 maxvisible's default value=positive infinite-->
+   <Geometry minvisible="" maxvisible="">
+    <!--Format in RGBA-->
+    <FillColor value="240,0,0,255"/>
+    <PointSize value="1.0"/>
+    <LineColor value="187,0,0,255"/>
+    <LineWidth value="1.0"/>
+    <!--Solid,Dash,Dot,DashDot,DashDotDot-->
+    <LineType value="Solid"/>
+  </Geometry>
+  <!--A feature style can have only one symbol, multi-symbols can be defined here,
+  but only first one will be used-->
+  <Symbol minvisible="" maxvisible="">
+    <File value="data\symbols\goldstart-32.png"/>
+    <!--width and height in world units, default value is 16 * 16 if value are empty-->
+    <Width value="32"/>
+    <Height value="32"/>
+    <!--offset in screen units-->
+    <Offset value="0,8"/>
+    <!--Rotation angle in degree-->
+    <Rotation value="0"/>
+    <Opacity value="1.0"/>
+  </Symbol>
+  
+<!--    <LabelLevelHint value="3"/> -->
+   <Label minvisible="" maxvisible="">
+    <FontSize value="24.0"/>
+    <FontColor value="255,255,0,255"/>
+    <ForeColor value="255,255,255,255"/>
+    <BackColor value="60,20,220,160"/>
+    <FontFamily value="res:wind.ttf"/>
+    <Rotation value="0" dynamic="true"/>
+    <FieldHint value="2"/>
+	<SymbolCode value="1" dynamic="true"/>
+    <!--offset x, offset y-->
+    <Offset value="0,0"/>
+	<AngleAnchor value="Latitude"/>
+    <InvalidValue value="9999"/>
+  </Label>
+</FeatureStyle>

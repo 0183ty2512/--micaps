@@ -1,0 +1,5 @@
+diamond 10  1
+/surface/p3/ .000 3
+        
+
+

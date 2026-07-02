@@ -1,0 +1,6 @@
+diamond 10  4
+z:/data/t213/pressure/ .012 4
+z:/data/t213/height/500/ .012 4
+z:/data/t213/temper/500/ .012 4
+z:/data/t213/wind/500/ .012 2
+

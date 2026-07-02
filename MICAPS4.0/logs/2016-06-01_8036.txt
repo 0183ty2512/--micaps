@@ -1,0 +1,167 @@
+2016-06-01 Debug ------------Booting start!--------------------
+2016-06-01 Debug configure container.
+2016-06-01 Debug Initialize shell...
+2016-06-01 Debug Initialize modules...
+2016-06-01 Debug Loading module GISMap...
+2016-06-01 Debug Module GISMap loaded, elapsed 374 ms
+2016-06-01 Debug Loading module ToolBox...
+2016-06-01 Debug Module ToolBox loaded, elapsed 14 ms
+2016-06-01 Debug Loading module RadarS...
+2016-06-01 Debug Module RadarS loaded, elapsed 7 ms
+2016-06-01 Debug Loading module EnsembleForecast...
+2016-06-01 Debug Module EnsembleForecast loaded, elapsed 827 ms
+2016-06-01 Debug Loading module DataProperty...
+2016-06-01 Debug Module DataProperty loaded, elapsed 4 ms
+2016-06-01 Debug Loading module EarthDistance...
+2016-06-01 Debug Module EarthDistance loaded, elapsed 6 ms
+2016-06-01 Debug Loading module ModeSection...
+2016-06-01 Debug Module ModeSection loaded, elapsed 7 ms
+2016-06-01 Debug Loading module Tlogp...
+2016-06-01 Debug Module Tlogp loaded, elapsed 11 ms
+2016-06-01 Debug Loading module MICAPSDataChart...
+2016-06-01 Debug Module MICAPSDataChart loaded, elapsed 54 ms
+2016-06-01 Debug Loading module ModeDataProcessor...
+2016-06-01 Debug Module ModeDataProcessor loaded, elapsed 7 ms
+2016-06-01 Debug Loading module CumulativeRainfall...
+2016-06-01 Debug Module CumulativeRainfall loaded, elapsed 7 ms
+2016-06-01 Debug Loading module Diamond8ToolBox...
+2016-06-01 Debug Module Diamond8ToolBox loaded, elapsed 2 ms
+2016-06-01 Debug Loading module ImageGenerator...
+2016-06-01 Debug Module ImageGenerator loaded, elapsed 6 ms
+2016-06-01 Debug Loading module DataRetrieval...
+2016-06-01 Debug Module DataRetrieval loaded, elapsed 7 ms
+2016-06-01 Debug Loading module Timeline...
+2016-06-01 Debug Module Timeline loaded, elapsed 7 ms
+2016-06-01 Debug Loading module WeatherBriefing...
+2016-06-01 Debug Module WeatherBriefing loaded, elapsed 4 ms
+2016-06-01 Debug ------------Booting finished!--------------------
+2016-06-01 Debug loading map layers...
+2016-06-01 Debug Begin loading file and rendering layer 大陆边界
+2016-06-01 Debug End loading and rendering layer 大陆边界, elapsed 50 ms
+2016-06-01 Debug Begin loading file and rendering layer 省界
+2016-06-01 Debug End loading and rendering layer 省界, elapsed 80 ms
+2016-06-01 Debug Begin loading file and rendering layer 亚洲
+2016-06-01 Debug End loading and rendering layer 亚洲, elapsed 18 ms
+2016-06-01 Debug Begin loading file and rendering layer 国际湖泊
+2016-06-01 Debug End loading and rendering layer 国际湖泊, elapsed 5 ms
+2016-06-01 Debug Begin loading file and rendering layer 湖泊
+2016-06-01 Debug End loading and rendering layer 湖泊, elapsed 9 ms
+2016-06-01 Debug Begin loading file and rendering layer 黄河
+2016-06-01 Debug End loading and rendering layer 黄河, elapsed 8 ms
+2016-06-01 Debug Begin loading file and rendering layer 长江
+2016-06-01 Debug End loading and rendering layer 长江, elapsed 6 ms
+2016-06-01 Debug Begin loading file and rendering layer 金沙江
+2016-06-01 Debug End loading and rendering layer 金沙江, elapsed 3 ms
+2016-06-01 Debug Begin loading file and rendering layer 通天河沱沱河(玛曲)
+2016-06-01 Debug End loading and rendering layer 通天河沱沱河(玛曲), elapsed 10 ms
+2016-06-01 Debug Begin loading file and rendering layer 淮河
+2016-06-01 Debug End loading and rendering layer 淮河, elapsed 6 ms
+2016-06-01 Debug Begin loading file and rendering layer 中国国界
+2016-06-01 Debug End loading and rendering layer 中国国界, elapsed 30 ms
+2016-06-01 Debug load map layers completed!
+2016-06-01 Debug Begin loading file and rendering layer 交互图层
+2016-06-01 Debug End loading and rendering layer 交互图层, elapsed 9 ms
+2016-06-01 Debug Begin loading file and rendering layer 交互图层
+2016-06-01 Debug End loading and rendering layer 交互图层, elapsed 0 ms
+2016-06-01 Info  all shaders compiled successfully!
+2016-06-01 Info  shader program linked successfully!
+2016-06-01 Debug Loading module MicapsDataBinding...
+2016-06-01 Debug Module MicapsDataBinding loaded, elapsed 3 ms
+2016-06-01 Debug Loading module Typhoon...
+2016-06-01 Debug Module Typhoon loaded, elapsed 3 ms
+2016-06-01 Debug Start test file format D:/MICAPS4.0/zht/地面观测/温度实况/最高最低温度-全国.txt, Diamond14DataBinding
+2016-06-01 Debug End test file format D:/MICAPS4.0/zht/地面观测/温度实况/最高最低温度-全国.txt, elapsed 10 ms
+2016-06-01 Debug Start test file format D:/MICAPS4.0/zht/地面观测/温度实况/最高最低温度-全国.txt, RadarDataBinding
+2016-06-01 Debug End test file format D:/MICAPS4.0/zht/地面观测/温度实况/最高最低温度-全国.txt, elapsed 1 ms
+2016-06-01 Debug Start test file format D:/MICAPS4.0/zht/地面观测/温度实况/最高最低温度-全国.txt, EnsembleForecastDataBinding
+2016-06-01 Debug End test file format D:/MICAPS4.0/zht/地面观测/温度实况/最高最低温度-全国.txt, elapsed 0 ms
+2016-06-01 Debug Start test file format D:/MICAPS4.0/zht/地面观测/温度实况/最高最低温度-全国.txt, MicapsDataBinding
+2016-06-01 Debug End test file format D:/MICAPS4.0/zht/地面观测/温度实况/最高最低温度-全国.txt, elapsed 1 ms
+2016-06-01 Debug Start create layer for file D:/MICAPS4.0/zht/地面观测/温度实况/最高最低温度-全国.txt
+2016-06-01 Debug Find configuration node surface/tmax-p/ failed, rollback using raw file system api
+2016-06-01 Debug Start test file format g:/micaps/surface/tmax-p/16060108.000, Diamond14DataBinding
+2016-06-01 Debug End test file format g:/micaps/surface/tmax-p/16060108.000, elapsed 9 ms
+2016-06-01 Debug Start test file format g:/micaps/surface/tmax-p/16060108.000, RadarDataBinding
+2016-06-01 Debug End test file format g:/micaps/surface/tmax-p/16060108.000, elapsed 0 ms
+2016-06-01 Debug Start test file format g:/micaps/surface/tmax-p/16060108.000, EnsembleForecastDataBinding
+2016-06-01 Debug End test file format g:/micaps/surface/tmax-p/16060108.000, elapsed 0 ms
+2016-06-01 Debug Start test file format g:/micaps/surface/tmax-p/16060108.000, MicapsDataBinding
+2016-06-01 Debug End test file format g:/micaps/surface/tmax-p/16060108.000, elapsed 2 ms
+2016-06-01 Debug Start create layer for file g:/micaps/surface/tmax-p/16060108.000
+2016-06-01 Debug Find configuration node surface/tmax-p failed, rollback using raw file system api
+2016-06-01 Debug Open layer 16年06月01日08时地面最高温度, with style key Station/Diamond3
+2016-06-01 Debug End create layer for file g:/micaps/surface/tmax-p/16060108.000, elapsed 47 ms
+2016-06-01 Debug User opened file:g:/micaps/surface/tmax-p/16060108.000, through zht file: D:/MICAPS4.0/zht/地面观测/温度实况/最高最低温度-全国.txt
+2016-06-01 Debug Find configuration node surface/tmin-p/ failed, rollback using raw file system api
+2016-06-01 Debug Start test file format g:/micaps/surface/tmin-p/16060108.000, Diamond14DataBinding
+2016-06-01 Debug End test file format g:/micaps/surface/tmin-p/16060108.000, elapsed 8 ms
+2016-06-01 Debug Start test file format g:/micaps/surface/tmin-p/16060108.000, RadarDataBinding
+2016-06-01 Debug End test file format g:/micaps/surface/tmin-p/16060108.000, elapsed 0 ms
+2016-06-01 Debug Start test file format g:/micaps/surface/tmin-p/16060108.000, EnsembleForecastDataBinding
+2016-06-01 Debug End test file format g:/micaps/surface/tmin-p/16060108.000, elapsed 0 ms
+2016-06-01 Debug Start test file format g:/micaps/surface/tmin-p/16060108.000, MicapsDataBinding
+2016-06-01 Debug End test file format g:/micaps/surface/tmin-p/16060108.000, elapsed 0 ms
+2016-06-01 Debug Start create layer for file g:/micaps/surface/tmin-p/16060108.000
+2016-06-01 Debug Find configuration node surface/tmin-p failed, rollback using raw file system api
+2016-06-01 Debug Open layer 16年06月01日08时地面最低温度, with style key Station/Diamond3
+2016-06-01 Debug End create layer for file g:/micaps/surface/tmin-p/16060108.000, elapsed 10 ms
+2016-06-01 Debug User opened file:g:/micaps/surface/tmin-p/16060108.000, through zht file: D:/MICAPS4.0/zht/地面观测/温度实况/最高最低温度-全国.txt
+2016-06-01 Debug End create layer for file D:/MICAPS4.0/zht/地面观测/温度实况/最高最低温度-全国.txt, elapsed 1694 ms
+2016-06-01 Debug Begin loading file and rendering layer 16年06月01日08时地面最高温度
+2016-06-01 Debug End loading and rendering layer 16年06月01日08时地面最高温度, elapsed 29 ms
+2016-06-01 Debug Begin loading file and rendering layer 16年06月01日08时地面最低温度
+2016-06-01 Debug End loading and rendering layer 16年06月01日08时地面最低温度, elapsed 31 ms
+2016-06-01 Debug Begin loading file and rendering layer 16年06月01日08时地面最高温度_客观分析
+2016-06-01 Debug End loading and rendering layer 16年06月01日08时地面最高温度_客观分析, elapsed 156 ms
+2016-06-01 Debug Begin loading file and rendering layer 16年06月01日08时地面最高温度
+2016-06-01 Debug End loading and rendering layer 16年06月01日08时地面最高温度, elapsed 17 ms
+2016-06-01 Debug Begin loading file and rendering layer 16年06月01日08时地面最高温度_客观分析
+2016-06-01 Debug End loading and rendering layer 16年06月01日08时地面最高温度_客观分析, elapsed 52 ms
+2016-06-01 Debug Begin loading file and rendering layer 16年06月01日08时地面最高温度_客观分析
+2016-06-01 Debug End loading and rendering layer 16年06月01日08时地面最高温度_客观分析, elapsed 60 ms
+2016-06-01 Debug Begin loading file and rendering layer tlnp_stations
+2016-06-01 Debug End loading and rendering layer 模式探空基础站点图层, elapsed 811 ms
+2016-06-01 Debug Start test file format D:/MICAPS4.0/zht/高空观测/tlogp.txt, Diamond14DataBinding
+2016-06-01 Debug End test file format D:/MICAPS4.0/zht/高空观测/tlogp.txt, elapsed 19 ms
+2016-06-01 Debug Start test file format D:/MICAPS4.0/zht/高空观测/tlogp.txt, RadarDataBinding
+2016-06-01 Debug End test file format D:/MICAPS4.0/zht/高空观测/tlogp.txt, elapsed 0 ms
+2016-06-01 Debug Start test file format D:/MICAPS4.0/zht/高空观测/tlogp.txt, EnsembleForecastDataBinding
+2016-06-01 Debug End test file format D:/MICAPS4.0/zht/高空观测/tlogp.txt, elapsed 0 ms
+2016-06-01 Debug Start test file format D:/MICAPS4.0/zht/高空观测/tlogp.txt, MicapsDataBinding
+2016-06-01 Debug End test file format D:/MICAPS4.0/zht/高空观测/tlogp.txt, elapsed 0 ms
+2016-06-01 Debug Start create layer for file D:/MICAPS4.0/zht/高空观测/tlogp.txt
+2016-06-01 Debug Find configuration node high/tlogp failed, rollback using raw file system api
+2016-06-01 Debug Start test file format g:/micaps/high/tlogp/16060108.000, Diamond14DataBinding
+2016-06-01 Debug End test file format g:/micaps/high/tlogp/16060108.000, elapsed 28 ms
+2016-06-01 Debug Start test file format g:/micaps/high/tlogp/16060108.000, RadarDataBinding
+2016-06-01 Debug End test file format g:/micaps/high/tlogp/16060108.000, elapsed 0 ms
+2016-06-01 Debug Start test file format g:/micaps/high/tlogp/16060108.000, EnsembleForecastDataBinding
+2016-06-01 Debug End test file format g:/micaps/high/tlogp/16060108.000, elapsed 0 ms
+2016-06-01 Debug Start test file format g:/micaps/high/tlogp/16060108.000, MicapsDataBinding
+2016-06-01 Debug End test file format g:/micaps/high/tlogp/16060108.000, elapsed 2 ms
+2016-06-01 Debug Start create layer for file g:/micaps/high/tlogp/16060108.000
+2016-06-01 Debug Find configuration node high/tlogp failed, rollback using raw file system api
+2016-06-01 Debug Open layer 16060108.000, with style key Station/Diamond5
+2016-06-01 Debug End create layer for file g:/micaps/high/tlogp/16060108.000, elapsed 3 ms
+2016-06-01 Debug User opened file:g:/micaps/high/tlogp/16060108.000, through zht file: D:/MICAPS4.0/zht/高空观测/tlogp.txt
+2016-06-01 Debug End create layer for file D:/MICAPS4.0/zht/高空观测/tlogp.txt, elapsed 133 ms
+2016-06-01 Debug Begin loading file and rendering layer 16060108.000
+2016-06-01 Debug End loading and rendering layer 16年06月01日08时温度对数压力图, elapsed 14 ms
+2016-06-01 Debug Begin loading file and rendering layer 16年06月01日08时温度对数压力图
+2016-06-01 Debug End loading and rendering layer 16年06月01日08时温度对数压力图, elapsed 10 ms
+2016-06-01 Debug Begin loading file and rendering layer 16年06月01日08时温度对数压力图
+2016-06-01 Debug End loading and rendering layer 16年06月01日08时温度对数压力图, elapsed 5 ms
+2016-06-01 Debug Begin loading file and rendering layer 16年06月01日08时温度对数压力图
+2016-06-01 Debug End loading and rendering layer 16年06月01日08时温度对数压力图, elapsed 6 ms
+2016-06-01 Debug Begin loading file and rendering layer 16年06月01日08时温度对数压力图
+2016-06-01 Debug End loading and rendering layer 16年06月01日08时温度对数压力图, elapsed 6 ms
+2016-06-01 Debug Begin loading file and rendering layer 16年06月01日08时温度对数压力图
+2016-06-01 Debug End loading and rendering layer 16年06月01日08时温度对数压力图, elapsed 5 ms
+2016-06-01 Debug Begin loading file and rendering layer 16年06月01日08时温度对数压力图
+2016-06-01 Debug End loading and rendering layer 16年06月01日08时温度对数压力图, elapsed 7 ms
+2016-06-01 Debug Begin loading file and rendering layer 16年06月01日08时温度对数压力图
+2016-06-01 Debug End loading and rendering layer 16年06月01日08时温度对数压力图, elapsed 6 ms
+2016-06-01 Debug Begin loading file and rendering layer 16年06月01日08时温度对数压力图
+2016-06-01 Debug End loading and rendering layer 16年06月01日08时温度对数压力图, elapsed 6 ms
+2016-06-01 Debug Begin loading file and rendering layer stations
+2016-06-01 Debug End loading and rendering layer 站点图层, elapsed 189 ms

@@ -1,0 +1,41 @@
+﻿<RasterStyle>
+  <Location value="0,0"/>
+  <Width value="1024"/>
+  <Height value="800"/>
+   <!--Bitmap MultiPoints FillMesh Contour ContourShade GridLabels-->
+  <RenderStyle value="Bitmap"/>
+  <OnePart value="false"/>
+  <StartEndValues value="0,1"/>
+  <ContourBand value="1"/>
+  <DashLineValueRange value="-9999,0"/>
+  <BoldLineWidth  value="4"/>
+  <EnableLineBold  value="true"/>
+  <SegmentLabel value="false"/>   
+  <ForeColor value="180,220,240,255"/>
+  <BackColor value="180,220,240,255"/>
+  <!--Solid,Dash,Dot,DashDot,DashDotDot-->
+  <LineType value="Solid"/>
+  <LineWidth value="2"/>
+  <Interval value="0.2"/>
+  <!--Screen, World, Geographic-->
+  <CoordinateSpace value="Geographic"/>
+  <PaletteShadingKey value="AWX-PRE"/>
+  <PaletteValueUpdate value="false"/>
+  <CalculateBounds value="true"/>
+  <SegmentLabel value="false"/>  
+  <Label minvisible="">
+    <FontSize value="12.0"/>
+    <FontColor value="255,0,0,255"/>
+    <ForeColor value="0,0,0,255"/>
+    <BackColor value="128,30,180,255"/>
+    <FontFamily value="arial.ttf"/>
+    <Rotation value="0"/>
+    <FieldHint value="0"/>
+    <Offset value="0,0"/>
+	<InvalidValue value="9999"/>
+	<DecimalPlace value="0"/>
+    <PaletteShadingKey value="grid"/>
+    <Enable value="false"/>
+  </Label>
+</RasterStyle>
+

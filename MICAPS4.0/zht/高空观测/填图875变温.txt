@@ -1,0 +1,5 @@
+diamond 10  3
+z:/data/high/dt/500/ .000 3
+z:/data/high/dt/700/ .000 3
+z:/data/high/dt/850/ .000 3
+

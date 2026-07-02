@@ -1,0 +1,26 @@
+﻿<FeatureStyle>
+  <!--relationship defines whether geometry, labels or symbols are required to render?-->
+  <!--Geometry, Labels, Symbol>-->
+  <Relationship value="Geometry"/>
+  <!--minvisible and maxvisible are optional,  if style either don't have minvisible and maxvisible,
+or their value are emtpy, minvisible's default value=0.0 maxvisible's default value=positive infinite-->
+  <Geometry minvisible="">
+    <!--Format in BGRA-->
+    <FillColor value="255,255,255,255"/>
+    <PointSize value="3.0"/>
+    <LineColor value="255,100,200,255"/>
+    <LineWidth value="1.0"/>
+    <!--Solid,Dash,Dot,DashDot,DashDotDot-->
+    <LineType value="Solid"/>
+  </Geometry>
+  <!--A feature style can have only one symbol, multi-symbols can be defined here,
+  but only first one will be used-->
+  <Symbol minvisible="" maxvisible="">
+    <File value="images\star.png"/>
+    <!--width and height in world units, default value is 16 * 16 if value are empty-->
+    <Width value=""/>
+    <Height value=""/>
+    <!--Rotation angle in degree-->
+    <Rotation value="0"/>
+  </Symbol>  
+</FeatureStyle>

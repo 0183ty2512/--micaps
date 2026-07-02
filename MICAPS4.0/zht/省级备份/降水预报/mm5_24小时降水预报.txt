@@ -1,0 +1,2 @@
+micaps3 10 1
+/meso/mm5/rain24/999/ *.024 3 

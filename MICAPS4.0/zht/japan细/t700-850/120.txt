@@ -1,0 +1,4 @@
+diamond 10 2
+\japan_thin\TMP\850 *.120 4
+\japan_thin\TMP\700 *.120 4
+

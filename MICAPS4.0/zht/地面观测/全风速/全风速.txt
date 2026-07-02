@@ -1,0 +1,4 @@
+diamond 10  1
+/surface/vv-p/ .000 3
+         
+

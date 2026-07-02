@@ -1,0 +1,6 @@
+diamond 10  1
+/meso/grapes/rain/999/ .024 4
+         
+
+
+

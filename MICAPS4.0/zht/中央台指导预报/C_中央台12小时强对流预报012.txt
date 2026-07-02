@@ -1,0 +1,2 @@
+diamond  10     1
+C:\micaps\zyzdb\DL0212  *.012  14

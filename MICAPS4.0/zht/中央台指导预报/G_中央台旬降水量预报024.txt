@@ -1,0 +1,2 @@
+diamond  10      1
+C:\micaps\zyzdb\XJSLYB  *.240  14

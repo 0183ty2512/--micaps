@@ -1,0 +1,3 @@
+micaps3 10 2
+z:\data\japan\rain\rain121 *.012 3
+z:\data\japan\rain\rain122 *.012 4

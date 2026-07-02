@@ -1,0 +1,5 @@
+micaps3 10  1
+/japan/rain/999/ .006 4 
+      
+
+

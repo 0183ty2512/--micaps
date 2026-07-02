@@ -1,0 +1,2 @@
+diamond 10 2
+\t639_thin\ACPCP\999\ *.168 4 RAIN\Grid_rain24

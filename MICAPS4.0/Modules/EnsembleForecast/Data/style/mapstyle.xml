@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<MapStyle>
+	<PaletteShadingKey value="MainColor"/>
+	<Frame>
+		<PaletteShadingKey value="product"/>
+	</Frame>
+	<Secondary>
+		<PaletteShadingKey value="secondary"/>
+	</Secondary>
+	<Percent90>
+		<PaletteShadingKey value="percent90"/>
+	</Percent90>
+	<Percent75>
+		<PaletteShadingKey value="percent75"/>
+	</Percent75>
+</MapStyle>

@@ -1,0 +1,5 @@
+diamond 10  3
+/meso/grapes/height/500/ .024 4
+/meso/grapes/temper/500/ .024 4
+/meso/grapes/wind/500/ .024 2
+

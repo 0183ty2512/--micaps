@@ -1,0 +1,4 @@
+diamond 10 4
+Z:\data\ecnbq\h500\  *.000 4
+Z:\data\ecnbq\h1000\  *.000 4
+Z:\data\ecnbq\w850\  *.000 4

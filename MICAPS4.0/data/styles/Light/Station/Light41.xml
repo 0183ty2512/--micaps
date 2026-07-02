@@ -1,0 +1,116 @@
+﻿<FeatureStyle>
+  <!--relationship defines whether geometry, labels or symbols are required to render?-->
+  <!--Geometry, Labels, Symbol>-->
+  <Relationship value="Labels"/>
+  <!--minvisible and maxvisible are optional,  if style either don't have minvisible and maxvisible,
+or their value are emtpy, minvisible's default value=0.0 maxvisible's default value=positive infinite-->
+  <Geometry minvisible="2.0">
+    <!--Format in BGRA-->
+    <FillColor value="255,255,255,255"/>
+    <PointSize value="4.0"/>
+    <LineColor value="255,255,255,255"/>
+    <LineWidth value="1.0"/>
+    <!--Solid,Dash,Dot,DashDot,DashDotDot-->
+    <LineType value="Solid"/>
+    <LoopFill value="false"/>
+    <!--used for filling polygons looply-->
+    <LoopColor>
+      <Color value="240,243,244,255"/>
+      <Color value="231,243,244,255"/>
+      <Color value="214,222,244,255"/>
+    </LoopColor>
+  </Geometry>
+  <!--A feature style can have only one symbol, multi-symbols can be defined here,
+  but only first one will be used-->
+  <Symbol minvisible="" maxvisible="">
+    <File value="images\star.png"/>
+    <!--width and height in world units, default value is 16 * 16 if value are empty-->
+    <Width value=""/>
+    <Height value=""/>
+    <!--Rotation angle in degree-->
+    <Rotation value="0"/>
+  </Symbol> 
+    <!--● ● + - Z Z-->
+   <Label minvisible="" maxvisible="">
+    <FontSize value="10.0"/>
+    <FontColor value="255,0,0,255"/>
+    <ForeColor value="255,255,255,255"/>
+    <BackColor value="60,20,220,160"/>
+    <FontFamily value="simsun.ttc"/>
+    <Rotation value="0"/>
+    <FieldHint value="15"/>
+    <!--offset x, offset y-->
+    <Offset value="0,0"/>
+    <InvalidValue value="9999"/>
+	<Enable value="false"/>
+  </Label>
+   <Label minvisible="" maxvisible="">
+    <FontSize value="10.0"/>
+    <FontColor value="0,100,255,255"/>
+    <ForeColor value="255,255,255,255"/>
+    <BackColor value="60,20,220,160"/>
+    <FontFamily value="simsun.ttc"/>
+    <Rotation value="0"/>
+    <FieldHint value="16"/>
+    <!--offset x, offset y-->
+    <Offset value="0,0"/>
+    <InvalidValue value="9999"/>
+	<Enable value="false"/>
+  </Label>
+   <Label minvisible="" maxvisible="">
+    <FontSize value="30.0"/>
+    <FontColor value="255,0,0,255"/>
+    <ForeColor value="255,255,255,255"/>
+    <BackColor value="60,20,220,160"/>
+    <FontFamily value="Helvetica Bold.ttf"/>
+    <Rotation value="0"/>
+    <FieldHint value="17"/>
+    <!--offset x, offset y-->
+    <Offset value="0,0"/>
+    <InvalidValue value="9999"/>
+	<Enable value="true"/>
+	<HorizontalAlignment value="Center"/>
+	<VerticalAlignment value="Middle"/>
+  </Label>
+   <Label minvisible="" maxvisible="">
+    <FontSize value="30.0"/>
+    <FontColor value="0,100,255,255"/>
+    <ForeColor value="255,255,255,255"/>
+    <BackColor value="60,20,220,160"/>
+    <FontFamily value="Helvetica Bold.ttf"/>
+    <Rotation value="0"/>
+    <FieldHint value="18"/>
+    <!--offset x, offset y-->
+    <Offset value="0,0"/>
+    <InvalidValue value="9999"/>
+	<Enable value="true"/>
+	<HorizontalAlignment value="Center"/>
+	<VerticalAlignment value="Middle"/>
+  </Label>
+   <Label minvisible="" maxvisible="">
+    <FontSize value="30.0"/>
+    <FontColor value="255,0,0,255"/>
+    <ForeColor value="255,255,255,255"/>
+    <BackColor value="60,20,220,160"/>
+    <FontFamily value="Helvetica Bold.ttf"/>
+    <Rotation value="45"/>
+    <FieldHint value="19"/>
+    <!--offset x, offset y-->
+    <Offset value="0,0"/>
+    <InvalidValue value="9999"/>
+	<Enable value="false"/>
+  </Label>
+   <Label minvisible="" maxvisible="">
+    <FontSize value="30.0"/>
+    <FontColor value="0,100,255,255"/>
+    <ForeColor value="255,255,255,255"/>
+    <BackColor value="60,20,220,160"/>
+    <FontFamily value="Helvetica Bold.ttf"/>
+    <Rotation value="45"/>
+    <FieldHint value="20"/>
+    <!--offset x, offset y-->
+    <Offset value="0,0"/>
+    <InvalidValue value="9999"/>
+	<Enable value="false"/>
+  </Label>
+</FeatureStyle>

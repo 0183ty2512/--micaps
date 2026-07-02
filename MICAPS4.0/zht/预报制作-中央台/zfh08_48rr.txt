@@ -1,0 +1,9 @@
+diamond 10  9
+z:/data/newecmwf/h1000/ .048 4
+z:/data/newecmwf/h500/ .048 4
+z:/data/edzwrr/edzw01/ .072 4
+z:/data/japan/rain/rain02/ .060 4
+z:/data/t213/rain24/ .060 4
+z:/data/newecmwf/w850/ .048 2
+z:/data/edzwrr/edzw00/ .072 3
+z:/data/japan/rain/rain01/ .060 3

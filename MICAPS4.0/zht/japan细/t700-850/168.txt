@@ -1,0 +1,3 @@
+diamond 10 2
+\japan_thin\TMP\850 *.168 4
+\japan_thin\TMP\700 *.168 4

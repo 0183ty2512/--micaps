@@ -1,0 +1,2 @@
+micaps3 10 2
+z:\data\t213\rain12 *.012 4

@@ -1,0 +1,3 @@
+diamond 10 2
+\japan\rain-p\999\ *20.000 3
+\japan\rain\999\ *20.000 4

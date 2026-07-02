@@ -1,0 +1,3 @@
+diamond 10 2
+\japan_thin\PRES\0 *.000 2
+

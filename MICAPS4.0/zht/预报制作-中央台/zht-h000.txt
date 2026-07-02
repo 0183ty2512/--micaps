@@ -1,0 +1,10 @@
+diamond 10  10
+z:/diamond/update/h000/ .000 14
+z:/data/update/frame/ NoSuffix 14
+z:/data/surface/plot/ .000 1
+z:/data/surface/plot-sy/ .000 1
+z:/data/high/plot/925/ .000 2
+z:/diamond/cloud/ir/l/ .000 13
+z:/data/surface/p24/ .000 3
+z:/data/surface/t24/ .000 3
+z:/data/surface/p0-p/ .000 3

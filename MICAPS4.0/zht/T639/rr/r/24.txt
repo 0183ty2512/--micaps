@@ -1,0 +1,2 @@
+micaps3 10 2
+\T639\RAIN24_4 *.* 4 RAIN\Grid_rain24

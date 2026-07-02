@@ -1,0 +1,229 @@
+﻿<FeatureStyle>
+  <!--relationship defines whether geometry, labels or symbols are required to render?-->
+  <!--Geometry, Labels, Symbol>-->
+  <Relationship value="Labels|Geometry"/>
+  <!--minvisible and maxvisible are optional,  if style either don't have minvisible and maxvisible,
+or their value are emtpy, minvisible's default value=0.0 maxvisible's default value=positive infinite-->
+  <Geometry minvisible="2.0">
+    <!--Format in BGRA-->
+    <FillColor value="240,243,244,255"/>
+    <PointSize value="5.0"/>
+    <LineColor value="187,213,229,255"/>
+    <LineWidth value="1.0"/>
+    <!--Solid,Dash,Dot,DashDot,DashDotDot-->
+    <LineType value="Solid"/>
+    <LoopFill value="false"/>
+    <!--used for filling polygons looply-->
+    <LoopColor>
+      <Color value="240,243,244,255"/>
+      <Color value="231,243,244,255"/>
+      <Color value="214,222,244,255"/>
+    </LoopColor>
+  <PaletteShadingHint value="5"/>
+  <PaletteShadingKey value="diamond120_pm"/>
+  <QualityHint value="Nicest"/>
+  </Geometry>
+  <!--A feature style can have only one symbol, multi-symbols can be defined here,
+  but only first one will be used-->
+  <Symbol minvisible="" maxvisible="">
+    <File value="images\star.png"/>
+    <!--width and height in world units, default value is 16 * 16 if value are empty-->
+    <Width value="5"/>
+    <Height value="5"/>
+    <!--Rotation angle in degree-->
+    <Rotation value="0"/>
+  </Symbol>
+   <!--ID,区站号-->
+   <Label minvisible="" maxvisible="">
+   	<!--Station number-->      
+    <FontSize value="10.0"/>
+    <FontColor value="147,65,147,255"/>
+    <ForeColor value="255,255,255,255"/>
+    <BackColor value="0,0,0,160"/>
+    <FontFamily value="arial.ttf"/>
+    <Rotation value="0"/>
+    <FieldHint value="0"/>
+    <Offset value="5,0"/>
+	<!-- <FontStyle value="Shading"/> -->
+    <InvalidValue value="9999"/>
+	<Enable value="false"/>
+	<DecimalPlace value="0"/>
+  </Label> 
+     <Label minvisible="" maxvisible="">
+    <FontSize value="10.0"/>
+    <FontColor value="255,20,147,255"/>
+    <ForeColor value="255,255,255,255"/>
+    <BackColor value="60,20,220,160"/>
+    <FontFamily value="Simsun.ttc"/>
+    <Rotation value="0"/>
+    <FieldHint value="1"/>
+    <!--offset x, offset y-->
+    <Offset value="2,0"/>
+    <InvalidValue value="9999,9999.0"/>
+	<Enable value="false"/>
+	<DecimalPlace value="1"/>
+	<HorizontalAlignment value="Right"/>
+  </Label> 
+     <Label minvisible="" maxvisible="">
+    <FontSize value="10.0"/>
+    <FontColor value="255,20,147,255"/>
+    <ForeColor value="255,255,255,255"/>
+    <BackColor value="60,20,220,160"/>
+    <FontFamily value="Simsun.ttc"/>
+    <Rotation value="0"/>
+    <FieldHint value="2"/>
+    <!--offset x, offset y-->
+    <Offset value="0,0"/>
+    <InvalidValue value="9999,9999.0"/>
+	<Enable value="false"/>
+	<DecimalPlace value="1"/>
+	<HorizontalAlignment value="Right"/>
+  </Label>
+  <!--The air quality index-->    
+   <Label minvisible="" maxvisible="">
+    <FontSize value="9.0"/>
+    <FontColor value="34 ,139 ,34,255"/>
+    <ForeColor value="255,255,255,255"/>
+    <BackColor value="60,20,220,160"/>
+    <FontFamily value="arial.ttf"/>
+    <Rotation value="0"/>
+    <FieldHint value="3"/>
+	<PaletteShadingKey value="diamond120_AQI"/>
+    <!--offset x, offset y-->
+    <Offset value="5,-15"/>
+    <InvalidValue value="9999,9999.0,9999.00"/>
+	<Enable value="false"/>
+	<DecimalPlace value="1"/>
+  </Label>
+  <!--The level of air quality--> 
+   <Label minvisible="" maxvisible="">
+    <FontSize value="10.0"/>
+    <FontColor value="50,205,50,255"/>
+    <ForeColor value="255,255,255,255"/>
+    <BackColor value="60,20,220,160"/>
+    <FontFamily value="Simsun.ttc"/>
+    <Rotation value="0"/>
+    <FieldHint value="4"/>
+    <PaletteShadingKey value="diamond120_index"/>
+    <!--offset x, offset y-->
+    <Offset value="30,15"/>
+    <InvalidValue value="9999"/>
+	<Enable value="false"/>
+	<DecimalPlace value="1"/>
+	<HorizontalAlignment value="Right"/>
+  </Label> 
+   <!--The hourly concentration of PM2.5-->
+   <Label minvisible="" maxvisible="">
+    <FontSize value="10.0"/>
+    <FontColor value="128,138,135,255"/>
+    <ForeColor value="255,255,255,255"/>
+    <BackColor value="60,20,220,160"/>
+    <FontFamily value="Simsun.ttc"/>
+    <Rotation value="0"/>
+    <FieldHint value="5"/>
+    <PaletteShadingKey value="diamond120_pm"/>
+    <!--offset x, offset y-->
+    <Offset value="0,15"/>
+    <InvalidValue value="9999,9999.0"/>
+	<Enable value="True"/>
+	<DecimalPlace value="1"/>
+	<HorizontalAlignment value="Right"/>
+  </Label>
+    <!--The hourly concentration of PM10--> 
+   <Label minvisible="" maxvisible="">
+    <FontSize value="10.0"/>
+    <FontColor value="0,255,0,255"/>
+    <ForeColor value="255,255,255,255"/>
+    <BackColor value="60,20,220,160"/>
+    <FontFamily value="Simsun.ttc"/>
+    <Rotation value="0"/>
+    <FieldHint value="6"/>
+    <!--offset x, offset y-->
+    <Offset value="-30,-15"/>
+    <InvalidValue value="9999,9999.0"/>
+	<Enable value="false"/>
+	<DecimalPlace value="1"/>
+	<HorizontalAlignment value="Right"/>
+  </Label>
+  <!--The hourly concentration of CO-->
+   <Label minvisible="" maxvisible="">
+    <FontSize value="10.0"/>
+    <FontColor value="240,255,240,255"/>
+    <ForeColor value="255,255,255,255"/>
+    <BackColor value="60,20,220,160"/>
+    <FontFamily value="Simsun.ttc"/>
+    <Rotation value="0"/>
+    <FieldHint value="7"/>
+    <!--offset x, offset y-->
+    <Offset value="-35,0"/>
+    <InvalidValue value="9999,9999.0"/>
+	<Enable value="false"/>
+	<DecimalPlace value="1"/>
+	<HorizontalAlignment value="Right"/>
+  </Label>
+  <!--The hourly concentration of NO2-->
+   <Label minvisible="" maxvisible="">
+    <FontSize value="10.0"/>
+    <FontColor value="255,0,0,255"/>
+    <ForeColor value="255,255,255,255"/>
+    <BackColor value="60,20,220,160"/>
+    <FontFamily value="Simsun.ttc"/>
+    <Rotation value="0"/>
+    <FieldHint value="8"/>
+    <!--offset x, offset y-->
+    <Offset value="0,-15"/>
+    <InvalidValue value="9999,9999.0"/>
+	<Enable value="false"/>
+	<DecimalPlace value="1"/>
+	<HorizontalAlignment value="Right"/>
+  </Label>
+  <!--The hourly average concentration of O3-->
+   <Label minvisible="" maxvisible="">
+    <FontSize value="10.0"/>
+    <FontColor value="51,161,201,255"/>
+    <ForeColor value="255,255,255,255"/>
+    <BackColor value="60,20,220,160"/>
+    <FontFamily value="Simsun.ttc"/>
+    <Rotation value="0"/>
+    <FieldHint value="9"/>
+    <!--offset x, offset y-->
+    <Offset value="-35,15"/>
+    <InvalidValue value="9999,9999.0"/>
+	<Enable value="false"/>
+	<DecimalPlace value="1"/>
+	<HorizontalAlignment value="Right"/>
+  </Label>
+    <!--O38 hour average concentration-->
+   <Label minvisible="" maxvisible="">
+    <FontSize value="10.0"/>
+    <FontColor value="61,89,17,255"/>
+    <ForeColor value="255,255,255,255"/>
+    <BackColor value="60,20,220,160"/>
+    <FontFamily value="Simsun.ttc"/>
+    <Rotation value="0"/>
+    <FieldHint value="10"/>
+    <!--offset x, offset y-->
+    <Offset value="-15,0"/>
+    <InvalidValue value="9999,9999.0"/>
+	<Enable value="false"/>
+	<DecimalPlace value="1"/>
+	<HorizontalAlignment value="Right"/>
+  </Label>
+      <!--SO2Visible-->
+   <Label minvisible="" maxvisible="">
+    <FontSize value="10.0"/>
+    <FontColor value="255,20,147,255"/>
+    <ForeColor value="255,255,255,255"/>
+    <BackColor value="60,20,220,160"/>
+    <FontFamily value="Simsun.ttc"/>
+    <Rotation value="0"/>
+    <FieldHint value="11"/>
+    <!--offset x, offset y-->
+    <Offset value="-4,0"/>
+    <InvalidValue value="9999,9999.0"/>
+	<Enable value="false"/>
+	<DecimalPlace value="1"/>
+	<HorizontalAlignment value="Right"/>
+  </Label> 
+</FeatureStyle>
+    <!--Lable信息与白背景相同-->

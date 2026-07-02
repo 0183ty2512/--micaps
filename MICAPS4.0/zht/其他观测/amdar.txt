@@ -1,0 +1,2 @@
+micaps 10 1
+\airline\ *.000 2

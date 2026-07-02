@@ -1,0 +1,432 @@
+2016-06-01 Debug ------------Booting start!--------------------
+2016-06-01 Debug configure container.
+2016-06-01 Debug Initialize shell...
+2016-06-01 Debug Initialize modules...
+2016-06-01 Debug Loading module GISMap...
+2016-06-01 Debug Module GISMap loaded, elapsed 356 ms
+2016-06-01 Debug Loading module ToolBox...
+2016-06-01 Debug Module ToolBox loaded, elapsed 15 ms
+2016-06-01 Debug Loading module RadarS...
+2016-06-01 Debug Module RadarS loaded, elapsed 8 ms
+2016-06-01 Debug Loading module EnsembleForecast...
+2016-06-01 Debug Module EnsembleForecast loaded, elapsed 861 ms
+2016-06-01 Debug Loading module DataProperty...
+2016-06-01 Debug Module DataProperty loaded, elapsed 4 ms
+2016-06-01 Debug Loading module EarthDistance...
+2016-06-01 Debug Module EarthDistance loaded, elapsed 7 ms
+2016-06-01 Debug Loading module ModeSection...
+2016-06-01 Debug Module ModeSection loaded, elapsed 7 ms
+2016-06-01 Debug Loading module Tlogp...
+2016-06-01 Debug Module Tlogp loaded, elapsed 12 ms
+2016-06-01 Debug Loading module MICAPSDataChart...
+2016-06-01 Debug Module MICAPSDataChart loaded, elapsed 55 ms
+2016-06-01 Debug Loading module ModeDataProcessor...
+2016-06-01 Debug Module ModeDataProcessor loaded, elapsed 8 ms
+2016-06-01 Debug Loading module CumulativeRainfall...
+2016-06-01 Debug Module CumulativeRainfall loaded, elapsed 7 ms
+2016-06-01 Debug Loading module Diamond8ToolBox...
+2016-06-01 Debug Module Diamond8ToolBox loaded, elapsed 2 ms
+2016-06-01 Debug Loading module ImageGenerator...
+2016-06-01 Debug Module ImageGenerator loaded, elapsed 7 ms
+2016-06-01 Debug Loading module DataRetrieval...
+2016-06-01 Debug Module DataRetrieval loaded, elapsed 7 ms
+2016-06-01 Debug Loading module Timeline...
+2016-06-01 Debug Module Timeline loaded, elapsed 7 ms
+2016-06-01 Debug Loading module WeatherBriefing...
+2016-06-01 Debug Module WeatherBriefing loaded, elapsed 4 ms
+2016-06-01 Debug ------------Booting finished!--------------------
+2016-06-01 Debug loading map layers...
+2016-06-01 Debug Begin loading file and rendering layer 大陆边界
+2016-06-01 Debug End loading and rendering layer 大陆边界, elapsed 10 ms
+2016-06-01 Debug Begin loading file and rendering layer 省界
+2016-06-01 Debug End loading and rendering layer 省界, elapsed 30 ms
+2016-06-01 Debug Begin loading file and rendering layer 亚洲
+2016-06-01 Debug End loading and rendering layer 亚洲, elapsed 3 ms
+2016-06-01 Debug Begin loading file and rendering layer 国际湖泊
+2016-06-01 Debug End loading and rendering layer 国际湖泊, elapsed 0 ms
+2016-06-01 Debug Begin loading file and rendering layer 湖泊
+2016-06-01 Debug End loading and rendering layer 湖泊, elapsed 1 ms
+2016-06-01 Debug Begin loading file and rendering layer 黄河
+2016-06-01 Debug End loading and rendering layer 黄河, elapsed 1 ms
+2016-06-01 Debug Begin loading file and rendering layer 长江
+2016-06-01 Debug End loading and rendering layer 长江, elapsed 0 ms
+2016-06-01 Debug Begin loading file and rendering layer 金沙江
+2016-06-01 Debug End loading and rendering layer 金沙江, elapsed 0 ms
+2016-06-01 Debug Begin loading file and rendering layer 通天河沱沱河(玛曲)
+2016-06-01 Debug End loading and rendering layer 通天河沱沱河(玛曲), elapsed 0 ms
+2016-06-01 Debug Begin loading file and rendering layer 淮河
+2016-06-01 Debug End loading and rendering layer 淮河, elapsed 1 ms
+2016-06-01 Debug Begin loading file and rendering layer 中国国界
+2016-06-01 Debug End loading and rendering layer 中国国界, elapsed 4 ms
+2016-06-01 Debug load map layers completed!
+2016-06-01 Debug Begin loading file and rendering layer 交互图层
+2016-06-01 Debug End loading and rendering layer 交互图层, elapsed 8 ms
+2016-06-01 Debug Begin loading file and rendering layer 交互图层
+2016-06-01 Debug End loading and rendering layer 交互图层, elapsed 0 ms
+2016-06-01 Info  all shaders compiled successfully!
+2016-06-01 Info  shader program linked successfully!
+2016-06-01 Debug Loading module MicapsDataBinding...
+2016-06-01 Debug Module MicapsDataBinding loaded, elapsed 6 ms
+2016-06-01 Debug Loading module Typhoon...
+2016-06-01 Debug Module Typhoon loaded, elapsed 6 ms
+2016-06-01 Debug Start test file format g:/micaps/combine2/分析过的天气图/01_分析过的500hPa08时天气图.ZHT, Diamond14DataBinding
+2016-06-01 Debug End test file format g:/micaps/combine2/分析过的天气图/01_分析过的500hPa08时天气图.ZHT, elapsed 84 ms
+2016-06-01 Debug Start test file format g:/micaps/combine2/分析过的天气图/01_分析过的500hPa08时天气图.ZHT, RadarDataBinding
+2016-06-01 Debug End test file format g:/micaps/combine2/分析过的天气图/01_分析过的500hPa08时天气图.ZHT, elapsed 5 ms
+2016-06-01 Debug Start test file format g:/micaps/combine2/分析过的天气图/01_分析过的500hPa08时天气图.ZHT, EnsembleForecastDataBinding
+2016-06-01 Debug End test file format g:/micaps/combine2/分析过的天气图/01_分析过的500hPa08时天气图.ZHT, elapsed 2 ms
+2016-06-01 Debug Start test file format g:/micaps/combine2/分析过的天气图/01_分析过的500hPa08时天气图.ZHT, MicapsDataBinding
+2016-06-01 Debug End test file format g:/micaps/combine2/分析过的天气图/01_分析过的500hPa08时天气图.ZHT, elapsed 6 ms
+2016-06-01 Debug Start create layer for file g:/micaps/combine2/分析过的天气图/01_分析过的500hPa08时天气图.ZHT
+2016-06-01 Debug Start test file format g:/micaps/high/plot/500/16060108.000, Diamond14DataBinding
+2016-06-01 Debug End test file format g:/micaps/high/plot/500/16060108.000, elapsed 6 ms
+2016-06-01 Debug Start test file format g:/micaps/high/plot/500/16060108.000, RadarDataBinding
+2016-06-01 Debug End test file format g:/micaps/high/plot/500/16060108.000, elapsed 0 ms
+2016-06-01 Debug Start test file format g:/micaps/high/plot/500/16060108.000, EnsembleForecastDataBinding
+2016-06-01 Debug End test file format g:/micaps/high/plot/500/16060108.000, elapsed 0 ms
+2016-06-01 Debug Start test file format g:/micaps/high/plot/500/16060108.000, MicapsDataBinding
+2016-06-01 Debug End test file format g:/micaps/high/plot/500/16060108.000, elapsed 2 ms
+2016-06-01 Debug Start create layer for file g:/micaps/high/plot/500/16060108.000
+2016-06-01 Debug Open layer 16年06月01日08时500百帕高空观测, with style key Station/Diamond2
+2016-06-01 Debug End create layer for file g:/micaps/high/plot/500/16060108.000, elapsed 38 ms
+2016-06-01 Debug User opened file:g:/micaps/high/plot/500/16060108.000, through zht file: g:/micaps/combine2/分析过的天气图/01_分析过的500hPa08时天气图.ZHT
+2016-06-01 Debug Find configuration node UPDATE/500/高度场 failed, rollback using raw file system api
+2016-06-01 Debug Start test file format g:/micaps/UPDATE/500/高度场/16060108.000, Diamond14DataBinding
+2016-06-01 Debug End test file format g:/micaps/UPDATE/500/高度场/16060108.000, elapsed 415 ms
+2016-06-01 Debug Start create layer for file g:/micaps/UPDATE/500/高度场/16060108.000
+2016-06-01 Debug End create layer for file g:/micaps/UPDATE/500/高度场/16060108.000, elapsed 54 ms
+2016-06-01 Debug User opened file:g:/micaps/UPDATE/500/高度场/16060108.000, through zht file: g:/micaps/combine2/分析过的天气图/01_分析过的500hPa08时天气图.ZHT
+2016-06-01 Debug Find configuration node UPDATE/500/温度场 failed, rollback using raw file system api
+2016-06-01 Debug Start test file format g:/micaps/UPDATE/500/温度场/16060108.000, Diamond14DataBinding
+2016-06-01 Debug End test file format g:/micaps/UPDATE/500/温度场/16060108.000, elapsed 779 ms
+2016-06-01 Debug Start create layer for file g:/micaps/UPDATE/500/温度场/16060108.000
+2016-06-01 Debug End create layer for file g:/micaps/UPDATE/500/温度场/16060108.000, elapsed 49 ms
+2016-06-01 Debug User opened file:g:/micaps/UPDATE/500/温度场/16060108.000, through zht file: g:/micaps/combine2/分析过的天气图/01_分析过的500hPa08时天气图.ZHT
+2016-06-01 Debug End create layer for file g:/micaps/combine2/分析过的天气图/01_分析过的500hPa08时天气图.ZHT, elapsed 1630 ms
+2016-06-01 Debug Begin loading file and rendering layer 16年06月01日08时500百帕高空观测
+2016-06-01 Debug End loading and rendering layer 16年06月01日08时500百帕高空观测, elapsed 56 ms
+2016-06-01 Debug Begin loading file and rendering layer 
+2016-06-01 Debug End loading and rendering layer z:\diamond\update\h500\16060108.000, elapsed 32 ms
+2016-06-01 Debug Begin loading file and rendering layer 
+2016-06-01 Debug End loading and rendering layer z:\diamond\update\t500\16060108.000, elapsed 10 ms
+2016-06-01 Debug Start test file format D:/MICAPS4.0/zht/t639细/chdp/w850/048.txt, Diamond14DataBinding
+2016-06-01 Debug End test file format D:/MICAPS4.0/zht/t639细/chdp/w850/048.txt, elapsed 15 ms
+2016-06-01 Debug Start test file format D:/MICAPS4.0/zht/t639细/chdp/w850/048.txt, RadarDataBinding
+2016-06-01 Debug End test file format D:/MICAPS4.0/zht/t639细/chdp/w850/048.txt, elapsed 0 ms
+2016-06-01 Debug Start test file format D:/MICAPS4.0/zht/t639细/chdp/w850/048.txt, EnsembleForecastDataBinding
+2016-06-01 Debug End test file format D:/MICAPS4.0/zht/t639细/chdp/w850/048.txt, elapsed 0 ms
+2016-06-01 Debug Start test file format D:/MICAPS4.0/zht/t639细/chdp/w850/048.txt, MicapsDataBinding
+2016-06-01 Debug End test file format D:/MICAPS4.0/zht/t639细/chdp/w850/048.txt, elapsed 0 ms
+2016-06-01 Debug Start create layer for file D:/MICAPS4.0/zht/t639细/chdp/w850/048.txt
+2016-06-01 Debug Find configuration node t639_thin/uv/850 failed, rollback using raw file system api
+2016-06-01 Debug End create layer for file D:/MICAPS4.0/zht/t639细/chdp/w850/048.txt, elapsed 26 ms
+2016-06-01 Debug Start test file format D:/MICAPS4.0/zht/EC粗/w700/08时/048.txt, Diamond14DataBinding
+2016-06-01 Debug End test file format D:/MICAPS4.0/zht/EC粗/w700/08时/048.txt, elapsed 1 ms
+2016-06-01 Debug Start test file format D:/MICAPS4.0/zht/EC粗/w700/08时/048.txt, RadarDataBinding
+2016-06-01 Debug End test file format D:/MICAPS4.0/zht/EC粗/w700/08时/048.txt, elapsed 0 ms
+2016-06-01 Debug Start test file format D:/MICAPS4.0/zht/EC粗/w700/08时/048.txt, EnsembleForecastDataBinding
+2016-06-01 Debug End test file format D:/MICAPS4.0/zht/EC粗/w700/08时/048.txt, elapsed 0 ms
+2016-06-01 Debug Start test file format D:/MICAPS4.0/zht/EC粗/w700/08时/048.txt, MicapsDataBinding
+2016-06-01 Debug End test file format D:/MICAPS4.0/zht/EC粗/w700/08时/048.txt, elapsed 0 ms
+2016-06-01 Debug Start create layer for file D:/MICAPS4.0/zht/EC粗/w700/08时/048.txt
+2016-06-01 Debug Find configuration node ecmwf/wind/700/ failed, rollback using raw file system api
+2016-06-01 Debug Start test file format g:/micaps/ecmwf/wind/700/16060108.048, Diamond14DataBinding
+2016-06-01 Debug End test file format g:/micaps/ecmwf/wind/700/16060108.048, elapsed 211 ms
+2016-06-01 Debug Start test file format g:/micaps/ecmwf/wind/700/16060108.048, RadarDataBinding
+2016-06-01 Debug End test file format g:/micaps/ecmwf/wind/700/16060108.048, elapsed 1 ms
+2016-06-01 Debug Start test file format g:/micaps/ecmwf/wind/700/16060108.048, EnsembleForecastDataBinding
+2016-06-01 Debug End test file format g:/micaps/ecmwf/wind/700/16060108.048, elapsed 0 ms
+2016-06-01 Debug Start test file format g:/micaps/ecmwf/wind/700/16060108.048, MicapsDataBinding
+2016-06-01 Debug End test file format g:/micaps/ecmwf/wind/700/16060108.048, elapsed 10 ms
+2016-06-01 Debug Start create layer for file g:/micaps/ecmwf/wind/700/16060108.048
+2016-06-01 Debug Open layer 16年6月1日8点ECMWF_700Hpau3日8点预报填图, with style key Station/Diamond2_NoPoint
+2016-06-01 Debug End create layer for file g:/micaps/ecmwf/wind/700/16060108.048, elapsed 81 ms
+2016-06-01 Debug User opened file:g:/micaps/ecmwf/wind/700/16060108.048, through zht file: D:/MICAPS4.0/zht/EC粗/w700/08时/048.txt
+2016-06-01 Debug End create layer for file D:/MICAPS4.0/zht/EC粗/w700/08时/048.txt, elapsed 14000 ms
+2016-06-01 Debug Begin loading file and rendering layer 16年6月1日8点ECMWF_700Hpau3日8点预报填图
+2016-06-01 Debug End loading and rendering layer 16年6月1日8点ECMWF_700Hpau3日8点预报填图, elapsed 115 ms
+2016-06-01 Debug Start test file format D:/MICAPS4.0/zht/EC粗/s850/08时/048.txt, Diamond14DataBinding
+2016-06-01 Debug End test file format D:/MICAPS4.0/zht/EC粗/s850/08时/048.txt, elapsed 1 ms
+2016-06-01 Debug Start test file format D:/MICAPS4.0/zht/EC粗/s850/08时/048.txt, RadarDataBinding
+2016-06-01 Debug End test file format D:/MICAPS4.0/zht/EC粗/s850/08时/048.txt, elapsed 0 ms
+2016-06-01 Debug Start test file format D:/MICAPS4.0/zht/EC粗/s850/08时/048.txt, EnsembleForecastDataBinding
+2016-06-01 Debug End test file format D:/MICAPS4.0/zht/EC粗/s850/08时/048.txt, elapsed 0 ms
+2016-06-01 Debug Start test file format D:/MICAPS4.0/zht/EC粗/s850/08时/048.txt, MicapsDataBinding
+2016-06-01 Debug End test file format D:/MICAPS4.0/zht/EC粗/s850/08时/048.txt, elapsed 0 ms
+2016-06-01 Debug Start create layer for file D:/MICAPS4.0/zht/EC粗/s850/08时/048.txt
+2016-06-01 Debug Find configuration node ecmwf/uv/850/ failed, rollback using raw file system api
+2016-06-01 Debug Start test file format g:/micaps/ecmwf/uv/850/16060108.048, Diamond14DataBinding
+2016-06-01 Debug End test file format g:/micaps/ecmwf/uv/850/16060108.048, elapsed 15 ms
+2016-06-01 Debug Start test file format g:/micaps/ecmwf/uv/850/16060108.048, RadarDataBinding
+2016-06-01 Debug End test file format g:/micaps/ecmwf/uv/850/16060108.048, elapsed 0 ms
+2016-06-01 Debug Start test file format g:/micaps/ecmwf/uv/850/16060108.048, EnsembleForecastDataBinding
+2016-06-01 Debug End test file format g:/micaps/ecmwf/uv/850/16060108.048, elapsed 0 ms
+2016-06-01 Debug Start test file format g:/micaps/ecmwf/uv/850/16060108.048, MicapsDataBinding
+2016-06-01 Debug End test file format g:/micaps/ecmwf/uv/850/16060108.048, elapsed 3 ms
+2016-06-01 Debug Start create layer for file g:/micaps/ecmwf/uv/850/16060108.048
+2016-06-01 Debug Find configuration node ecmwf/uv/850 failed, rollback using raw file system api
+2016-06-01 Debug Open layer 16060108.048, with style key Station/Diamond11
+2016-06-01 Debug End create layer for file g:/micaps/ecmwf/uv/850/16060108.048, elapsed 13 ms
+2016-06-01 Debug User opened file:g:/micaps/ecmwf/uv/850/16060108.048, through zht file: D:/MICAPS4.0/zht/EC粗/s850/08时/048.txt
+2016-06-01 Debug End create layer for file D:/MICAPS4.0/zht/EC粗/s850/08时/048.txt, elapsed 2472 ms
+2016-06-01 Debug Begin loading file and rendering layer 16060108.048
+2016-06-01 Debug End loading and rendering layer 16年6月1日8点ECMWF_850Hpau3日8点预报, elapsed 139 ms
+2016-06-01 Debug Begin loading file and rendering layer 16年6月1日8点ECMWF_850Hpau3日8点预报
+2016-06-01 Debug End loading and rendering layer 16年6月1日8点ECMWF_850Hpau3日8点预报, elapsed 15 ms
+2016-06-01 Info  all shaders compiled successfully!
+2016-06-01 Info  shader program linked successfully!
+2016-06-01 Debug Begin loading file and rendering layer DynamicStreamLine
+2016-06-01 Debug End loading and rendering layer DynamicStreamLine, elapsed 0 ms
+2016-06-01 Info  all shaders compiled successfully!
+2016-06-01 Info  shader program linked successfully!
+2016-06-01 Debug Begin loading file and rendering layer DynamicStreamLine
+2016-06-01 Debug End loading and rendering layer DynamicStreamLine, elapsed 0 ms
+2016-06-01 Debug Start test file format g:/micaps/combine2/泛华南遥测站/00_遥测站填图（小时）.ZHT, Diamond14DataBinding
+2016-06-01 Debug End test file format g:/micaps/combine2/泛华南遥测站/00_遥测站填图（小时）.ZHT, elapsed 7 ms
+2016-06-01 Debug Start test file format g:/micaps/combine2/泛华南遥测站/00_遥测站填图（小时）.ZHT, RadarDataBinding
+2016-06-01 Debug End test file format g:/micaps/combine2/泛华南遥测站/00_遥测站填图（小时）.ZHT, elapsed 1 ms
+2016-06-01 Debug Start test file format g:/micaps/combine2/泛华南遥测站/00_遥测站填图（小时）.ZHT, EnsembleForecastDataBinding
+2016-06-01 Debug End test file format g:/micaps/combine2/泛华南遥测站/00_遥测站填图（小时）.ZHT, elapsed 0 ms
+2016-06-01 Debug Start test file format g:/micaps/combine2/泛华南遥测站/00_遥测站填图（小时）.ZHT, MicapsDataBinding
+2016-06-01 Debug End test file format g:/micaps/combine2/泛华南遥测站/00_遥测站填图（小时）.ZHT, elapsed 0 ms
+2016-06-01 Debug Start create layer for file g:/micaps/combine2/泛华南遥测站/00_遥测站填图（小时）.ZHT
+2016-06-01 Debug Find configuration node dbPSouth/PLOT/plot-h failed, rollback using raw file system api
+2016-06-01 Debug Start test file format g:/micaps/dbPSouth/PLOT/plot-h/16053115.000, Diamond14DataBinding
+2016-06-01 Debug End test file format g:/micaps/dbPSouth/PLOT/plot-h/16053115.000, elapsed 9 ms
+2016-06-01 Debug Start test file format g:/micaps/dbPSouth/PLOT/plot-h/16053115.000, RadarDataBinding
+2016-06-01 Debug End test file format g:/micaps/dbPSouth/PLOT/plot-h/16053115.000, elapsed 0 ms
+2016-06-01 Debug Start test file format g:/micaps/dbPSouth/PLOT/plot-h/16053115.000, EnsembleForecastDataBinding
+2016-06-01 Debug End test file format g:/micaps/dbPSouth/PLOT/plot-h/16053115.000, elapsed 0 ms
+2016-06-01 Debug Start test file format g:/micaps/dbPSouth/PLOT/plot-h/16053115.000, MicapsDataBinding
+2016-06-01 Debug End test file format g:/micaps/dbPSouth/PLOT/plot-h/16053115.000, elapsed 0 ms
+2016-06-01 Debug Start create layer for file g:/micaps/dbPSouth/PLOT/plot-h/16053115.000
+2016-06-01 Debug Find configuration node dbPSouth/PLOT/plot-h failed, rollback using raw file system api
+2016-06-01 Debug Open layer 16053115.000, with style key Station/Diamond1
+2016-06-01 Debug End create layer for file g:/micaps/dbPSouth/PLOT/plot-h/16053115.000, elapsed 4 ms
+2016-06-01 Debug User opened file:g:/micaps/dbPSouth/PLOT/plot-h/16053115.000, through zht file: g:/micaps/combine2/泛华南遥测站/00_遥测站填图（小时）.ZHT
+2016-06-01 Debug End create layer for file g:/micaps/combine2/泛华南遥测站/00_遥测站填图（小时）.ZHT, elapsed 146 ms
+2016-06-01 Debug Begin loading file and rendering layer 16053115.000
+2016-06-01 Debug End loading and rendering layer 2016年05月31日15时泛华南遥测站地面填图, elapsed 16 ms
+2016-06-01 Debug Start test file format D:/MICAPS4.0/zht/云图/image/equal/ir1.txt, Diamond14DataBinding
+2016-06-01 Debug End test file format D:/MICAPS4.0/zht/云图/image/equal/ir1.txt, elapsed 1 ms
+2016-06-01 Debug Start test file format D:/MICAPS4.0/zht/云图/image/equal/ir1.txt, RadarDataBinding
+2016-06-01 Debug End test file format D:/MICAPS4.0/zht/云图/image/equal/ir1.txt, elapsed 0 ms
+2016-06-01 Debug Start test file format D:/MICAPS4.0/zht/云图/image/equal/ir1.txt, EnsembleForecastDataBinding
+2016-06-01 Debug End test file format D:/MICAPS4.0/zht/云图/image/equal/ir1.txt, elapsed 0 ms
+2016-06-01 Debug Start test file format D:/MICAPS4.0/zht/云图/image/equal/ir1.txt, MicapsDataBinding
+2016-06-01 Debug End test file format D:/MICAPS4.0/zht/云图/image/equal/ir1.txt, elapsed 0 ms
+2016-06-01 Debug Start create layer for file D:/MICAPS4.0/zht/云图/image/equal/ir1.txt
+2016-06-01 Debug Find configuration node Satellite/Image/Equal/IR1 failed, rollback using raw file system api
+2016-06-01 Debug Start test file format g:/micaps/Satellite/Image/Equal/IR1/ANI_IR1_R04_20160601_1630_FY2G.AWX, Diamond14DataBinding
+2016-06-01 Debug End test file format g:/micaps/Satellite/Image/Equal/IR1/ANI_IR1_R04_20160601_1630_FY2G.AWX, elapsed 522 ms
+2016-06-01 Debug Start test file format g:/micaps/Satellite/Image/Equal/IR1/ANI_IR1_R04_20160601_1630_FY2G.AWX, RadarDataBinding
+2016-06-01 Debug End test file format g:/micaps/Satellite/Image/Equal/IR1/ANI_IR1_R04_20160601_1630_FY2G.AWX, elapsed 1 ms
+2016-06-01 Debug Start test file format g:/micaps/Satellite/Image/Equal/IR1/ANI_IR1_R04_20160601_1630_FY2G.AWX, EnsembleForecastDataBinding
+2016-06-01 Debug End test file format g:/micaps/Satellite/Image/Equal/IR1/ANI_IR1_R04_20160601_1630_FY2G.AWX, elapsed 0 ms
+2016-06-01 Debug Start test file format g:/micaps/Satellite/Image/Equal/IR1/ANI_IR1_R04_20160601_1630_FY2G.AWX, MicapsDataBinding
+2016-06-01 Debug End test file format g:/micaps/Satellite/Image/Equal/IR1/ANI_IR1_R04_20160601_1630_FY2G.AWX, elapsed 19 ms
+2016-06-01 Debug Start create layer for file g:/micaps/Satellite/Image/Equal/IR1/ANI_IR1_R04_20160601_1630_FY2G.AWX
+2016-06-01 Debug Find configuration node Satellite/Image/Equal/IR1 failed, rollback using raw file system api
+2016-06-01 Debug Open layer 2016年06月01日 16:30 FY2G, with style key Cloud/AwxProduct1
+2016-06-01 Debug End create layer for file g:/micaps/Satellite/Image/Equal/IR1/ANI_IR1_R04_20160601_1630_FY2G.AWX, elapsed 50 ms
+2016-06-01 Debug User opened file:g:/micaps/Satellite/Image/Equal/IR1/ANI_IR1_R04_20160601_1630_FY2G.AWX, through zht file: D:/MICAPS4.0/zht/云图/image/equal/ir1.txt
+2016-06-01 Debug End create layer for file D:/MICAPS4.0/zht/云图/image/equal/ir1.txt, elapsed 690 ms
+2016-06-01 Debug Begin loading file and rendering layer 2016年06月01日 16:30 FY2G
+2016-06-01 Debug End loading and rendering layer 2016年06月01日 16:30 FY2G, elapsed 115 ms
+2016-06-01 Debug Find configuration node Satellite/Image/Equal/IR1 failed, rollback using raw file system api
+2016-06-01 Debug Begin loading file and rendering layer 
+2016-06-01 Debug End loading and rendering layer 2016年06月01日 16:15 FY2E, elapsed 118 ms
+2016-06-01 Debug Find configuration node Satellite/Image/Equal/IR1 failed, rollback using raw file system api
+2016-06-01 Debug Begin loading file and rendering layer 
+2016-06-01 Debug End loading and rendering layer 2016年06月01日 16:00 FY2G, elapsed 106 ms
+2016-06-01 Debug Find configuration node Satellite/Image/Equal/IR1 failed, rollback using raw file system api
+2016-06-01 Debug Begin loading file and rendering layer 
+2016-06-01 Debug End loading and rendering layer 2016年06月01日 15:45 FY2E, elapsed 97 ms
+2016-06-01 Debug Find configuration node Satellite/Image/Equal/IR1 failed, rollback using raw file system api
+2016-06-01 Debug Begin loading file and rendering layer 
+2016-06-01 Debug End loading and rendering layer 2016年06月01日 15:30 FY2G, elapsed 108 ms
+2016-06-01 Debug Find configuration node Satellite/Image/Equal/IR1 failed, rollback using raw file system api
+2016-06-01 Debug Find configuration node Satellite/Image/Equal/IR1 failed, rollback using raw file system api
+2016-06-01 Debug Begin loading file and rendering layer 
+2016-06-01 Debug End loading and rendering layer 2016年06月01日 06:00 FY2G, elapsed 109 ms
+2016-06-01 Debug Find configuration node Satellite/Image/Equal/IR1 failed, rollback using raw file system api
+2016-06-01 Debug Begin loading file and rendering layer 
+2016-06-01 Debug End loading and rendering layer 2016年06月01日 06:15 FY2E, elapsed 104 ms
+2016-06-01 Debug Find configuration node Satellite/Image/Equal/IR1 failed, rollback using raw file system api
+2016-06-01 Debug Begin loading file and rendering layer 
+2016-06-01 Debug End loading and rendering layer 2016年06月01日 06:30 FY2G, elapsed 96 ms
+2016-06-01 Debug Find configuration node Satellite/Image/Equal/IR1 failed, rollback using raw file system api
+2016-06-01 Debug Begin loading file and rendering layer 
+2016-06-01 Debug End loading and rendering layer 2016年06月01日 06:45 FY2E, elapsed 108 ms
+2016-06-01 Debug Find configuration node Satellite/Image/Equal/IR1 failed, rollback using raw file system api
+2016-06-01 Debug Begin loading file and rendering layer 
+2016-06-01 Debug End loading and rendering layer 2016年06月01日 07:00 FY2G, elapsed 119 ms
+2016-06-01 Debug Find configuration node Satellite/Image/Equal/IR1 failed, rollback using raw file system api
+2016-06-01 Debug Begin loading file and rendering layer 
+2016-06-01 Debug End loading and rendering layer 2016年06月01日 07:15 FY2E, elapsed 105 ms
+2016-06-01 Debug Find configuration node Satellite/Image/Equal/IR1 failed, rollback using raw file system api
+2016-06-01 Debug Find configuration node Satellite/Image/Equal/IR1 failed, rollback using raw file system api
+2016-06-01 Debug Begin loading file and rendering layer 
+2016-06-01 Debug End loading and rendering layer 2016年06月01日 07:45 FY2E, elapsed 109 ms
+2016-06-01 Debug Find configuration node Satellite/Image/Equal/IR1 failed, rollback using raw file system api
+2016-06-01 Debug Begin loading file and rendering layer 
+2016-06-01 Debug End loading and rendering layer 2016年06月01日 08:00 FY2G, elapsed 106 ms
+2016-06-01 Debug Find configuration node Satellite/Image/Equal/IR1 failed, rollback using raw file system api
+2016-06-01 Debug Find configuration node Satellite/Image/Equal/IR1 failed, rollback using raw file system api
+2016-06-01 Debug Find configuration node Satellite/Image/Equal/IR1 failed, rollback using raw file system api
+2016-06-01 Debug Find configuration node Satellite/Image/Equal/IR1 failed, rollback using raw file system api
+2016-06-01 Debug Begin loading file and rendering layer 
+2016-06-01 Debug End loading and rendering layer 2016年06月01日 09:00 FY2G, elapsed 100 ms
+2016-06-01 Debug Find configuration node Satellite/Image/Equal/IR1 failed, rollback using raw file system api
+2016-06-01 Debug Find configuration node Satellite/Image/Equal/IR1 failed, rollback using raw file system api
+2016-06-01 Debug Begin loading file and rendering layer 
+2016-06-01 Debug End loading and rendering layer 2016年06月01日 06:00 FY2G, elapsed 107 ms
+2016-06-01 Debug Find configuration node Satellite/Image/Equal/IR1 failed, rollback using raw file system api
+2016-06-01 Debug Begin loading file and rendering layer 
+2016-06-01 Debug End loading and rendering layer 2016年06月01日 06:15 FY2E, elapsed 101 ms
+2016-06-01 Debug Find configuration node Satellite/Image/Equal/IR1 failed, rollback using raw file system api
+2016-06-01 Debug Begin loading file and rendering layer 
+2016-06-01 Debug End loading and rendering layer 2016年06月01日 06:30 FY2G, elapsed 98 ms
+2016-06-01 Debug Find configuration node Satellite/Image/Equal/IR1 failed, rollback using raw file system api
+2016-06-01 Debug Begin loading file and rendering layer 
+2016-06-01 Debug End loading and rendering layer 2016年06月01日 06:45 FY2E, elapsed 104 ms
+2016-06-01 Debug Find configuration node Satellite/Image/Equal/IR1 failed, rollback using raw file system api
+2016-06-01 Debug Begin loading file and rendering layer 
+2016-06-01 Debug End loading and rendering layer 2016年06月01日 07:00 FY2G, elapsed 105 ms
+2016-06-01 Debug Find configuration node Satellite/Image/Equal/IR1 failed, rollback using raw file system api
+2016-06-01 Debug Begin loading file and rendering layer 
+2016-06-01 Debug End loading and rendering layer 2016年06月01日 07:15 FY2E, elapsed 105 ms
+2016-06-01 Debug Find configuration node Satellite/Image/Equal/IR1 failed, rollback using raw file system api
+2016-06-01 Debug Find configuration node Satellite/Image/Equal/IR1 failed, rollback using raw file system api
+2016-06-01 Debug Begin loading file and rendering layer 
+2016-06-01 Debug End loading and rendering layer 2016年06月01日 07:45 FY2E, elapsed 105 ms
+2016-06-01 Debug Find configuration node Satellite/Image/Equal/IR1 failed, rollback using raw file system api
+2016-06-01 Debug Begin loading file and rendering layer 
+2016-06-01 Debug End loading and rendering layer 2016年06月01日 08:00 FY2G, elapsed 104 ms
+2016-06-01 Debug Find configuration node Satellite/Image/Equal/IR1 failed, rollback using raw file system api
+2016-06-01 Debug Find configuration node Satellite/Image/Equal/IR1 failed, rollback using raw file system api
+2016-06-01 Debug Find configuration node Satellite/Image/Equal/IR1 failed, rollback using raw file system api
+2016-06-01 Debug Find configuration node Satellite/Image/Equal/IR1 failed, rollback using raw file system api
+2016-06-01 Debug Begin loading file and rendering layer 
+2016-06-01 Debug End loading and rendering layer 2016年06月01日 09:00 FY2G, elapsed 101 ms
+2016-06-01 Debug Find configuration node Satellite/Image/Equal/IR1 failed, rollback using raw file system api
+2016-06-01 Debug Find configuration node Satellite/Image/Equal/IR1 failed, rollback using raw file system api
+2016-06-01 Debug Begin loading file and rendering layer 
+2016-06-01 Debug End loading and rendering layer 2016年05月31日 22:00 FY2G, elapsed 113 ms
+2016-06-01 Debug Find configuration node Satellite/Image/Equal/IR1 failed, rollback using raw file system api
+2016-06-01 Debug Begin loading file and rendering layer 
+2016-06-01 Debug End loading and rendering layer 2016年05月31日 22:15 FY2E, elapsed 106 ms
+2016-06-01 Debug Find configuration node Satellite/Image/Equal/IR1 failed, rollback using raw file system api
+2016-06-01 Debug Begin loading file and rendering layer 
+2016-06-01 Debug End loading and rendering layer 2016年05月31日 22:30 FY2G, elapsed 108 ms
+2016-06-01 Debug Find configuration node Satellite/Image/Equal/IR1 failed, rollback using raw file system api
+2016-06-01 Debug Begin loading file and rendering layer 
+2016-06-01 Debug End loading and rendering layer 2016年05月31日 22:45 FY2E, elapsed 105 ms
+2016-06-01 Debug Find configuration node Satellite/Image/Equal/IR1 failed, rollback using raw file system api
+2016-06-01 Debug Begin loading file and rendering layer 
+2016-06-01 Debug End loading and rendering layer 2016年05月31日 23:00 FY2G, elapsed 105 ms
+2016-06-01 Debug Find configuration node Satellite/Image/Equal/IR1 failed, rollback using raw file system api
+2016-06-01 Debug Begin loading file and rendering layer 
+2016-06-01 Debug End loading and rendering layer 2016年05月31日 23:15 FY2E, elapsed 106 ms
+2016-06-01 Debug Find configuration node Satellite/Image/Equal/IR1 failed, rollback using raw file system api
+2016-06-01 Debug Begin loading file and rendering layer 
+2016-06-01 Debug End loading and rendering layer 2016年05月31日 23:30 FY2G, elapsed 104 ms
+2016-06-01 Debug Find configuration node Satellite/Image/Equal/IR1 failed, rollback using raw file system api
+2016-06-01 Debug Begin loading file and rendering layer 
+2016-06-01 Debug End loading and rendering layer 2016年05月31日 23:45 FY2E, elapsed 103 ms
+2016-06-01 Debug Find configuration node Satellite/Image/Equal/IR1 failed, rollback using raw file system api
+2016-06-01 Debug Begin loading file and rendering layer 
+2016-06-01 Debug End loading and rendering layer 2016年06月01日 00:00 FY2G, elapsed 103 ms
+2016-06-01 Debug Find configuration node Satellite/Image/Equal/IR1 failed, rollback using raw file system api
+2016-06-01 Debug Begin loading file and rendering layer 
+2016-06-01 Debug End loading and rendering layer 2016年06月01日 00:15 FY2E, elapsed 107 ms
+2016-06-01 Debug Find configuration node Satellite/Image/Equal/IR1 failed, rollback using raw file system api
+2016-06-01 Debug Begin loading file and rendering layer 
+2016-06-01 Debug End loading and rendering layer 2016年06月01日 00:30 FY2G, elapsed 109 ms
+2016-06-01 Debug Find configuration node Satellite/Image/Equal/IR1 failed, rollback using raw file system api
+2016-06-01 Debug Begin loading file and rendering layer 
+2016-06-01 Debug End loading and rendering layer 2016年06月01日 00:45 FY2E, elapsed 104 ms
+2016-06-01 Debug Find configuration node Satellite/Image/Equal/IR1 failed, rollback using raw file system api
+2016-06-01 Debug Begin loading file and rendering layer 
+2016-06-01 Debug End loading and rendering layer 2016年06月01日 01:00 FY2G, elapsed 95 ms
+2016-06-01 Debug Find configuration node Satellite/Image/Equal/IR1 failed, rollback using raw file system api
+2016-06-01 Debug Begin loading file and rendering layer 
+2016-06-01 Debug End loading and rendering layer 2016年06月01日 01:15 FY2E, elapsed 99 ms
+2016-06-01 Debug Find configuration node Satellite/Image/Equal/IR1 failed, rollback using raw file system api
+2016-06-01 Debug Find configuration node Satellite/Image/Equal/IR1 failed, rollback using raw file system api
+2016-06-01 Debug Begin loading file and rendering layer 
+2016-06-01 Debug End loading and rendering layer 2016年06月01日 01:45 FY2E, elapsed 106 ms
+2016-06-01 Debug Find configuration node Satellite/Image/Equal/IR1 failed, rollback using raw file system api
+2016-06-01 Debug Begin loading file and rendering layer 
+2016-06-01 Debug End loading and rendering layer 2016年06月01日 02:00 FY2G, elapsed 106 ms
+2016-06-01 Debug Find configuration node Satellite/Image/Equal/IR1 failed, rollback using raw file system api
+2016-06-01 Debug Begin loading file and rendering layer 
+2016-06-01 Debug End loading and rendering layer 2016年06月01日 02:15 FY2E, elapsed 105 ms
+2016-06-01 Debug Find configuration node Satellite/Image/Equal/IR1 failed, rollback using raw file system api
+2016-06-01 Debug Begin loading file and rendering layer 
+2016-06-01 Debug End loading and rendering layer 2016年06月01日 02:30 FY2G, elapsed 110 ms
+2016-06-01 Debug Find configuration node Satellite/Image/Equal/IR1 failed, rollback using raw file system api
+2016-06-01 Debug Begin loading file and rendering layer 
+2016-06-01 Debug End loading and rendering layer 2016年06月01日 02:45 FY2E, elapsed 105 ms
+2016-06-01 Debug Find configuration node Satellite/Image/Equal/IR1 failed, rollback using raw file system api
+2016-06-01 Debug Begin loading file and rendering layer 
+2016-06-01 Debug End loading and rendering layer 2016年06月01日 03:00 FY2G, elapsed 104 ms
+2016-06-01 Debug Find configuration node Satellite/Image/Equal/IR1 failed, rollback using raw file system api
+2016-06-01 Debug Begin loading file and rendering layer 
+2016-06-01 Debug End loading and rendering layer 2016年06月01日 03:15 FY2E, elapsed 106 ms
+2016-06-01 Debug Find configuration node Satellite/Image/Equal/IR1 failed, rollback using raw file system api
+2016-06-01 Debug Begin loading file and rendering layer 
+2016-06-01 Debug End loading and rendering layer 2016年06月01日 03:30 FY2G, elapsed 107 ms
+2016-06-01 Debug Find configuration node Satellite/Image/Equal/IR1 failed, rollback using raw file system api
+2016-06-01 Debug Begin loading file and rendering layer 
+2016-06-01 Debug End loading and rendering layer 2016年06月01日 03:45 FY2E, elapsed 106 ms
+2016-06-01 Debug Find configuration node Satellite/Image/Equal/IR1 failed, rollback using raw file system api
+2016-06-01 Debug Begin loading file and rendering layer 
+2016-06-01 Debug End loading and rendering layer 2016年06月01日 04:00 FY2G, elapsed 105 ms
+2016-06-01 Debug Find configuration node Satellite/Image/Equal/IR1 failed, rollback using raw file system api
+2016-06-01 Debug Begin loading file and rendering layer 
+2016-06-01 Debug End loading and rendering layer 2016年06月01日 04:15 FY2E, elapsed 115 ms
+2016-06-01 Debug Find configuration node Satellite/Image/Equal/IR1 failed, rollback using raw file system api
+2016-06-01 Debug Begin loading file and rendering layer 
+2016-06-01 Debug End loading and rendering layer 2016年06月01日 04:30 FY2G, elapsed 110 ms
+2016-06-01 Debug Find configuration node Satellite/Image/Equal/IR1 failed, rollback using raw file system api
+2016-06-01 Debug Begin loading file and rendering layer 
+2016-06-01 Debug End loading and rendering layer 2016年06月01日 04:45 FY2E, elapsed 106 ms
+2016-06-01 Debug Find configuration node Satellite/Image/Equal/IR1 failed, rollback using raw file system api
+2016-06-01 Debug Begin loading file and rendering layer 
+2016-06-01 Debug End loading and rendering layer 2016年06月01日 05:00 FY2G, elapsed 103 ms
+2016-06-01 Debug Find configuration node Satellite/Image/Equal/IR1 failed, rollback using raw file system api
+2016-06-01 Debug Begin loading file and rendering layer 
+2016-06-01 Debug End loading and rendering layer 2016年06月01日 05:15 FY2E, elapsed 128 ms
+2016-06-01 Debug Find configuration node Satellite/Image/Equal/IR1 failed, rollback using raw file system api
+2016-06-01 Debug Begin loading file and rendering layer 
+2016-06-01 Debug End loading and rendering layer 2016年06月01日 05:30 FY2G, elapsed 104 ms
+2016-06-01 Debug Find configuration node Satellite/Image/Equal/IR1 failed, rollback using raw file system api
+2016-06-01 Debug Begin loading file and rendering layer 
+2016-06-01 Debug End loading and rendering layer 2016年06月01日 05:45 FY2E, elapsed 104 ms
+2016-06-01 Debug Find configuration node Satellite/Image/Equal/IR1 failed, rollback using raw file system api
+2016-06-01 Debug Begin loading file and rendering layer 
+2016-06-01 Debug End loading and rendering layer 2016年06月01日 06:00 FY2G, elapsed 103 ms
+2016-06-01 Debug Find configuration node Satellite/Image/Equal/IR1 failed, rollback using raw file system api
+2016-06-01 Debug Begin loading file and rendering layer 
+2016-06-01 Debug End loading and rendering layer 2016年06月01日 06:15 FY2E, elapsed 104 ms
+2016-06-01 Debug Find configuration node Satellite/Image/Equal/IR1 failed, rollback using raw file system api
+2016-06-01 Debug Begin loading file and rendering layer 
+2016-06-01 Debug End loading and rendering layer 2016年06月01日 06:30 FY2G, elapsed 106 ms
+2016-06-01 Debug Find configuration node Satellite/Image/Equal/IR1 failed, rollback using raw file system api
+2016-06-01 Debug Begin loading file and rendering layer 
+2016-06-01 Debug End loading and rendering layer 2016年06月01日 06:45 FY2E, elapsed 111 ms
+2016-06-01 Debug Find configuration node Satellite/Image/Equal/IR1 failed, rollback using raw file system api
+2016-06-01 Debug Begin loading file and rendering layer 
+2016-06-01 Debug End loading and rendering layer 2016年06月01日 07:00 FY2G, elapsed 110 ms
+2016-06-01 Debug Find configuration node Satellite/Image/Equal/IR1 failed, rollback using raw file system api
+2016-06-01 Debug Begin loading file and rendering layer 
+2016-06-01 Debug End loading and rendering layer 2016年06月01日 07:15 FY2E, elapsed 98 ms
+2016-06-01 Debug Find configuration node Satellite/Image/Equal/IR1 failed, rollback using raw file system api
+2016-06-01 Debug Find configuration node Satellite/Image/Equal/IR1 failed, rollback using raw file system api
+2016-06-01 Debug Begin loading file and rendering layer 
+2016-06-01 Debug End loading and rendering layer 2016年06月01日 07:45 FY2E, elapsed 104 ms
+2016-06-01 Debug Find configuration node Satellite/Image/Equal/IR1 failed, rollback using raw file system api
+2016-06-01 Debug Begin loading file and rendering layer 
+2016-06-01 Debug End loading and rendering layer 2016年06月01日 08:00 FY2G, elapsed 115 ms
+2016-06-01 Debug map 地图0 closed

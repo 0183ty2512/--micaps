@@ -1,0 +1,2 @@
+diamond 10  3
+Z:/data/surface/atmos/PM1/ .000 1

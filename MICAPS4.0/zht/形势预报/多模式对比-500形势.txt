@@ -1,0 +1,6 @@
+micaps3 10 5
+\t213\height\500 *.024  4
+\t639\height\500 *.024 4
+\ecmwf\h500 *.024 4
+\germany\height *.024 4
+\japan\height *.024 4

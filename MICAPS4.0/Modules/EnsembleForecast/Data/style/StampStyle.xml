@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<StampStyle>
+	<PaletteShadingKey value="height"/>
+	<NumberColor value="255,255,255,255"/>
+	<ISOLine>
+		<LabelColor value="255,255,255,255"/>
+		<LineColor value="255,25,5,255"/>
+		<LineWidth value="1"/>
+		<LabelSize value="10"/>
+	</ISOLine>
+</StampStyle>

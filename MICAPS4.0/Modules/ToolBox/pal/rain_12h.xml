@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<palette>
+  <entry value="0.1" rgba="255,255,255,255" />
+  <entry value="5" rgba="166,242,143,255" />
+  <entry value="15" rgba="61,186,61,255" />
+  <entry value="30" rgba="97,184,255,255" />
+  <entry value="50" rgba="0,0,225,255" />
+  <entry value="80" rgba="250,0,250,255" />
+  <entry value="140" rgba="128,0,64,255" />
+</palette>

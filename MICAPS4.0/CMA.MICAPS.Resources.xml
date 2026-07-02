@@ -1,0 +1,1391 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>CMA.MICAPS.Resources</name>
+    </assembly>
+    <members>
+        <member name="T:CMA.MICAPS.Resources.ImageResource">
+            <summary>
+            图像资源
+            </summary>
+        </member>
+        <member name="F:CMA.MICAPS.Resources.ImageResource.LineWidth">
+            <summary>
+            设置线宽
+            </summary>
+        </member>
+        <member name="F:CMA.MICAPS.Resources.ImageResource.LineColor">
+            <summary>
+            设置线条颜色
+            </summary>
+        </member>
+        <member name="F:CMA.MICAPS.Resources.ImageResource.LineType">
+            <summary>
+            设置线条类型
+            </summary>
+        </member>
+        <member name="F:CMA.MICAPS.Resources.ImageResource.LineTypeWidthColor">
+            <summary>
+            设置线型线宽线条颜色
+            </summary>
+        </member>
+        <member name="F:CMA.MICAPS.Resources.ImageResource.LineFill">
+            <summary>
+            等值线填充
+            </summary>
+        </member>
+        <member name="F:CMA.MICAPS.Resources.ImageResource.SegmentLabel">
+            <summary>
+            分段标注
+            </summary>
+        </member>
+        <member name="F:CMA.MICAPS.Resources.ImageResource.ShowISOLine">
+            <summary>
+            显示等值线
+            </summary>
+        </member>
+        <member name="F:CMA.MICAPS.Resources.ImageResource.ColorPickerImage">
+            <summary>
+            颜色选择
+            </summary>
+        </member>
+        <member name="F:CMA.MICAPS.Resources.ImageResource.AutoUpdate">
+            <summary>
+            自动更新
+            </summary>
+        </member>
+        <member name="F:CMA.MICAPS.Resources.ImageResource.Arrow">
+            <summary>
+            箭头
+            </summary>
+        </member>
+        <member name="F:CMA.MICAPS.Resources.ImageResource.Div">
+            <summary>
+            DIV
+            </summary>
+        </member>
+        <member name="F:CMA.MICAPS.Resources.ImageResource.Q">
+            <summary>
+            比湿
+            </summary>
+        </member>
+        <member name="F:CMA.MICAPS.Resources.ImageResource.DynamicStreamLine">
+            <summary>
+            动态流线
+            </summary>
+        </member>
+        <member name="F:CMA.MICAPS.Resources.ImageResource.WindPole">
+            <summary>
+            风向杆
+            </summary>
+        </member>
+        <member name="F:CMA.MICAPS.Resources.ImageResource.GradualColor">
+            <summary>
+            渐变色
+            </summary>
+        </member>
+        <member name="F:CMA.MICAPS.Resources.ImageResource.High">
+            <summary>
+            高密度
+            </summary>
+        </member>
+        <member name="F:CMA.MICAPS.Resources.ImageResource.Midium">
+            <summary>
+            中密度
+            </summary>
+        </member>
+        <member name="F:CMA.MICAPS.Resources.ImageResource.Low">
+            <summary>
+            低密度
+            </summary>
+        </member>
+        <member name="F:CMA.MICAPS.Resources.ImageResource.Monitor">
+            <summary>
+            监视
+            </summary>
+        </member>
+        <member name="F:CMA.MICAPS.Resources.ImageResource.NoneMonitor">
+            <summary>
+            输出非监视文本
+            </summary>
+        </member>
+        <member name="F:CMA.MICAPS.Resources.ImageResource.ShowRaster">
+            <summary>
+            栅格显示
+            </summary>
+        </member>
+        <member name="F:CMA.MICAPS.Resources.ImageResource.Redo3">
+            <summary>
+            重做
+            </summary>
+        </member>
+        <member name="F:CMA.MICAPS.Resources.ImageResource.Save">
+            <summary>
+            保存
+            </summary>
+        </member>
+        <member name="F:CMA.MICAPS.Resources.ImageResource.Save4">
+            <summary>
+            另存为4类数据
+            </summary>
+        </member>
+        <member name="F:CMA.MICAPS.Resources.ImageResource.Save14">
+            <summary>
+            另存为14类数据
+            </summary>
+        </member>
+        <member name="F:CMA.MICAPS.Resources.ImageResource.EditorPalette">
+            <summary>
+            编辑调色板
+            </summary>
+        </member>
+        <member name="F:CMA.MICAPS.Resources.ImageResource.LevelShow">
+            <summary>
+            分级显示
+            </summary>
+        </member>
+        <member name="F:CMA.MICAPS.Resources.ImageResource.Down">
+            <summary>
+            向下箭头
+            </summary>
+        </member>
+        <member name="F:CMA.MICAPS.Resources.ImageResource.Up">
+            <summary>
+            向上箭头
+            </summary>
+        </member>
+        <member name="F:CMA.MICAPS.Resources.ImageResource.DianZhen">
+            <summary>
+            鼠标拖动
+            </summary>
+        </member>
+        <member name="F:CMA.MICAPS.Resources.ImageResource.Temperature">
+            <summary>
+            温度
+            </summary>
+        </member>
+        <member name="F:CMA.MICAPS.Resources.ImageResource.Reset">
+            <summary>
+            重置
+            </summary>
+        </member>
+        <member name="F:CMA.MICAPS.Resources.ImageResource.LineFillLine">
+            <summary>
+            等值线和等值线填充
+            </summary>
+        </member>
+        <member name="F:CMA.MICAPS.Resources.ImageResource.ShowTag">
+            <summary>
+            显示标注
+            </summary>
+        </member>
+        <member name="T:CMA.MICAPS.Resources.Resource">
+            <summary>
+              一个强类型的资源类，用于查找本地化的字符串等。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.ResourceManager">
+            <summary>
+              返回此类使用的缓存的 ResourceManager 实例。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.Culture">
+            <summary>
+              使用此强类型资源类，为所有资源查找
+              重写当前线程的 CurrentUICulture 属性。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.allpoints">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.arrow">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.Arrow_DoubleLineBoth">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.Arrow_DoubleLineFront">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.Arrow_DoubleLineMiddle">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.Arrow_FilledBoth">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.Arrow_FilledFront">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.Arrow_Solid">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.Arrow_SolidBold">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.autoupdate">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.bishi">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.buttonTextColor_Image">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.color_legend">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.colorPickerButton_Image">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.controlpoints">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.cross">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.cross2">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.cut">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.Dash">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.dash_dot">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.dash_dot_dot_dash">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.dianzhen">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.div">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.Dot">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.down">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.downpour_to_especially_big_downpour">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.dynamic_stream_line">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.fontcolor">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.fontsize">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.fontsizecolor">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.gradual_color">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.h12">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.h24">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.hand">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.heavy_snow_to_blizzard">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.heavy_to_rainstrom">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.high">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.HL">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.K_text">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.labCaoXian">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.labFur12hCaoXian">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.level_show">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.line_fill">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.line_fill_line">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.linecolor">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.linetype">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.linetypewidthcolor">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.linewidth">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.long_Dash">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.long_DashDot">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.long_DashDotDot">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.long_Dot">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.long_Solid">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.low">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.m_station">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.marea">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.midium">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.midium_to_heavy_rain">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.midium_to_heavy_snow">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.monitor">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.none_monitor">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.open">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.P_10Feng">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.P_10Fengnew">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.P_11Feng">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.P_12Feng">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.P_3Feng">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.P_4Fengnew">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.P_5Feng">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.P_6Feng">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.P_7Feng">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.P_8Feng">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.P_9Feng">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.P_Arrowhead">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.P_BaoXue">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.P_BaoYu">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.P_BingBao">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.P_CaoXian">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.P_CirDot2">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.P_cirpt1">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.P_DaBaoYu">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.P_DaFeng">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.P_DaXue">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.P_DaYu">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.P_DongYu">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.P_DuoYun">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.P_Flex">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.P_FuChen">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.p_jiliuhe">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.P_LeiBao">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.P_LeiBaoBingBao">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.P_LongJuan">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.P_Mai">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.P_QiangShaBao">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.P_QingDongYu">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.P_QingTian">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.P_QingWu">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.P_ShaBao">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.P_Shadow">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.P_ShuangDong">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.p_shuangshixian">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.p_shuangshixian__2_">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.P_stPoint">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.P_TaiFeng">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.P_TeDaBaoYu">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.P_Title">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.P_WenDu">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.P_Wu">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.P_WuFeng">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.P_XiaoXue">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.P_XiaoYu">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.P_XuanZhuanFeng">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.P_Yan">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.P_YangSha">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.P_YingTian">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.P_YuXue">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.P_ZhenXue">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.P_ZhenYu">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.P_ZhongXue">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.P_ZhongYu">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.P_ZhuShi">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.pFengNum">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.polygonline">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.q">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.q_BianGaoXian">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.q_BianWen">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.q_biaoxian">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.q_BingBao">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.q_CaoXian">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.q_CaoXian_Label">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.q_CaoXian_Label_Futrue12h">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.q_CaoXian_Past12h">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.q_DaFengSuZhou">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.q_DengBiShiXian">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.q_dengfengsuxian">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.q_DengLuDianWenDuChaXian">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.q_dengludianwenduxian">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.q_dengsexian">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.q_DengWenDuXian">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.q_dengyaxian">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.q_FenLiuQu">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.q_FuHeXian">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.q_GanQinRuTeZhengXian">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.q_GanShe">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.q_GanXian">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.q_GuQiuFeng">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.q_JiangWenQu">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.q_JiangYaXian">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.q_JiLiuHe">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.q_jingzhifeng">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.q_LeiBao">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.q_LengDui">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.q_LengFeng">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.q_LengFeng_Past12h">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.q_LongJuan">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.q_marea">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.q_NoSet1">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.q_NoSet2">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.q_nuanfeng">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.q_nuanfeng_Past12h">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.q_PolygonLine">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.q_QiebianXian">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.q_QieBianXian_Past12h">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.q_rain">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.q_shengyaxian">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.q_ShiShe">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.q_shizhou">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.q_Trend">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.q_WenDuCao">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.q_WenDuChaXian">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.q_WenDuJi">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.q_WenDuTeZhengXian">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.q_Wind">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.q_WindInput">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.q_XianZhuLiuXian">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.q_ZheXian">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.qrain">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.rainstrom_to_downpour">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.raster_show">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.redo">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.redo3">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.regionfill">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.reset">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.save">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.Save_As">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.save14">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.save4">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.segment_label">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.set_level_color">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.show_analysis_line">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.show_center">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.show_grid">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.show_grid_value">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.show_wind_pole">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.small_to_midium_rain">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.small_to_midium_snow">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.Solid">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.sound">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.space_section">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.spacesection2">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.stream_line">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.Sync">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.t_addline">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.t_changeline">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.t_gansheline">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.t_ganxian">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.t_gd">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.t_gqf">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.t_jzf">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.t_lf">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.t_lfPast">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.t_nf">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.t_nfPast">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.t_nl">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.t_save">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.t_sdline">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.t_shisheline">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.T_TD">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.t_ybx">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.t05_2">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.t06_2">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.t07">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.t09_2">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.t11_2">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.t48">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.Tag_Blue">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.temp">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.temperature">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.time_section">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.timeseries">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.Tool_20">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.Trend">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.undo">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.up">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.vor">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="P:CMA.MICAPS.Resources.Resource.xiaoxue_new">
+            <summary>
+              查找 System.Drawing.Bitmap 类型的本地化资源。
+            </summary>
+        </member>
+        <member name="T:CMA.MICAPS.Resources.ResourceHelper">
+            <summary>
+            资源帮助类
+            </summary>
+        </member>
+        <member name="M:CMA.MICAPS.Resources.ResourceHelper.GetBitmap(System.String)">
+            <summary>
+            根据文件名获取图像资源
+            </summary>
+            <param name="name"></param>
+            <returns></returns>
+        </member>
+    </members>
+</doc>

@@ -1,0 +1,42 @@
+﻿<FeatureStyle>
+  <!--relationship defines whether geometry, labels or symbols are required to render?-->
+  <!--Geometry, Labels, Symbol>-->
+  <Relationship value="Labels"/>
+  <!--minvisible and maxvisible are optional,  if style either don't have minvisible and maxvisible,
+or their value are emtpy, minvisible's default value=0.0 maxvisible's default value=positive infinite-->
+  <LabelOffsetCorrection value="true"/>
+  <LabelLevelHint value="4"/>
+  <Geometry minvisible="">
+    <!--Format in BGRA-->
+    <FillColor value="0,0,0,255"/>
+    <PointSize value="4.0"/>
+    <LineColor value="0,0,0,255"/>
+    <LineWidth value="2.0"/>
+    <!--Solid,Dash,Dot,DashDot,DashDotDot-->
+    <LineType value="Solid"/>
+  </Geometry>
+  <!--A feature style can have only one symbol, multi-symbols can be defined here,
+  but only first one will be used-->
+  <Symbol minvisible="" maxvisible="">
+    <File value="images\star.png"/>
+    <!--width and height in world units, default value is 16 * 16 if value are empty-->
+    <Width value=""/>
+    <Height value=""/>
+    <!--Rotation angle in degree-->
+    <Rotation value="0"/>
+  </Symbol>
+  <Label minvisible="" maxvisible="">
+    <FontSize value="18.0"/>
+    <FontColor value="0,0,0,255"/>
+    <ForeColor value="0,0,0,255"/>
+    <BackColor value="255,255,255,255"/>
+    <FontFamily value="esri_33.ttf"/>
+    <Rotation value="0"/>
+    <FieldHint value="5"/>
+	<SymbolCode value="5" dynamic="true"/>
+    <Offset value="0,8"/>
+    <InvalidValue value="9999"/>
+	<Enable value="True"/>
+	<HorizontalAlignment value="Center"/>
+  </Label>
+</FeatureStyle>

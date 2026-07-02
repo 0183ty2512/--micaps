@@ -1,0 +1,6 @@
+diamond 10 5
+\ecmwf_thin\uv\500\ *20.096 2
+\ecmwf_thin\uv\700\ *20.096 2
+\ecmwf_thin\uv\850\ *20.096 2
+\ecmwf_thin\MSL\999\ *20.096  4
+\ecmwf_thin\GH\500\ *20.096   4

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<palette>
+  <entry rgba="255,255,255 ,200"/>
+  <entry rgba="166,242,143 ,200"/>
+  <entry rgba="61,186,61   ,200"/>
+  <entry rgba="97,184,255  ,200"/>
+  <entry rgba="0,0,255     ,200"/>
+  <entry rgba="250,0,250   ,200"/>
+  <entry rgba="128,0,64    ,200"/>
+  <entry rgba="30,153,60   ,200"/>
+  <entry rgba="255,255,102 ,200"/>
+  <entry rgba="255,204,102 ,200"/>
+  <entry rgba="255,135,75  ,255"/>
+  <entry rgba="255,24,24   ,255"/>
+  <entry rgba="204,60,60   ,255"/>
+  <entry rgba="164,48,48   ,255"/>
+  <entry rgba="236,0,236   ,255"/>
+  <entry rgba="136,103,205 ,255"/>
+  <entry rgba="45,177,57   ,255"/>
+  <entry rgba="30,153,60   ,255"/>
+  <entry rgba="255,255,102 ,255"/>
+  <entry rgba="255,204,102 ,255"/>
+</palette>

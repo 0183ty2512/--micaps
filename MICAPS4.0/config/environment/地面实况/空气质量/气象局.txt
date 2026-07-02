@@ -1,0 +1,4 @@
+diamond 10  3
+Z:/data/surface/atmos/PM25/ .000 1 discrete_RightUp.ini
+Z:/data/surface/atmos/PM10/ .000 1 discrete_RightDown.ini
+Z:/data/surface/atmos/PM1/ .000 1  discrete_Left.ini

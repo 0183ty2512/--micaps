@@ -1,0 +1,208 @@
+2016-05-29 Debug ------------Booting start!--------------------
+2016-05-29 Debug configure container.
+2016-05-29 Debug Initialize shell...
+2016-05-29 Debug Initialize modules...
+2016-05-29 Debug Loading module GISMap...
+2016-05-29 Debug Module GISMap loaded, elapsed 383 ms
+2016-05-29 Debug Loading module ToolBox...
+2016-05-29 Debug Module ToolBox loaded, elapsed 16 ms
+2016-05-29 Debug Loading module RadarS...
+2016-05-29 Debug Module RadarS loaded, elapsed 9 ms
+2016-05-29 Debug Loading module EnsembleForecast...
+2016-05-29 Debug Module EnsembleForecast loaded, elapsed 1036 ms
+2016-05-29 Debug Loading module DataProperty...
+2016-05-29 Debug Module DataProperty loaded, elapsed 4 ms
+2016-05-29 Debug Loading module EarthDistance...
+2016-05-29 Debug Module EarthDistance loaded, elapsed 8 ms
+2016-05-29 Debug Loading module ModeSection...
+2016-05-29 Debug Module ModeSection loaded, elapsed 8 ms
+2016-05-29 Debug Loading module Tlogp...
+2016-05-29 Debug Module Tlogp loaded, elapsed 12 ms
+2016-05-29 Debug Loading module MICAPSDataChart...
+2016-05-29 Debug Module MICAPSDataChart loaded, elapsed 79 ms
+2016-05-29 Debug Loading module ModeDataProcessor...
+2016-05-29 Debug Module ModeDataProcessor loaded, elapsed 8 ms
+2016-05-29 Debug Loading module CumulativeRainfall...
+2016-05-29 Debug Module CumulativeRainfall loaded, elapsed 8 ms
+2016-05-29 Debug Loading module Diamond8ToolBox...
+2016-05-29 Debug Module Diamond8ToolBox loaded, elapsed 3 ms
+2016-05-29 Debug Loading module ImageGenerator...
+2016-05-29 Debug Module ImageGenerator loaded, elapsed 7 ms
+2016-05-29 Debug Loading module DataRetrieval...
+2016-05-29 Debug Module DataRetrieval loaded, elapsed 8 ms
+2016-05-29 Debug Loading module Timeline...
+2016-05-29 Debug Module Timeline loaded, elapsed 8 ms
+2016-05-29 Debug Loading module WeatherBriefing...
+2016-05-29 Debug Module WeatherBriefing loaded, elapsed 5 ms
+2016-05-29 Debug ------------Booting finished!--------------------
+2016-05-29 Debug loading map layers...
+2016-05-29 Debug Begin loading file and rendering layer 大陆边界
+2016-05-29 Debug End loading and rendering layer 大陆边界, elapsed 22 ms
+2016-05-29 Debug Begin loading file and rendering layer 省界
+2016-05-29 Debug End loading and rendering layer 省界, elapsed 39 ms
+2016-05-29 Debug Begin loading file and rendering layer 亚洲
+2016-05-29 Debug End loading and rendering layer 亚洲, elapsed 4 ms
+2016-05-29 Debug Begin loading file and rendering layer 国际湖泊
+2016-05-29 Debug End loading and rendering layer 国际湖泊, elapsed 0 ms
+2016-05-29 Debug Begin loading file and rendering layer 湖泊
+2016-05-29 Debug End loading and rendering layer 湖泊, elapsed 0 ms
+2016-05-29 Debug Begin loading file and rendering layer 黄河
+2016-05-29 Debug End loading and rendering layer 黄河, elapsed 0 ms
+2016-05-29 Debug Begin loading file and rendering layer 长江
+2016-05-29 Debug End loading and rendering layer 长江, elapsed 0 ms
+2016-05-29 Debug Begin loading file and rendering layer 金沙江
+2016-05-29 Debug End loading and rendering layer 金沙江, elapsed 0 ms
+2016-05-29 Debug Begin loading file and rendering layer 通天河沱沱河(玛曲)
+2016-05-29 Debug End loading and rendering layer 通天河沱沱河(玛曲), elapsed 0 ms
+2016-05-29 Debug Begin loading file and rendering layer 淮河
+2016-05-29 Debug End loading and rendering layer 淮河, elapsed 0 ms
+2016-05-29 Debug Begin loading file and rendering layer 中国国界
+2016-05-29 Debug End loading and rendering layer 中国国界, elapsed 16 ms
+2016-05-29 Debug load map layers completed!
+2016-05-29 Debug Begin loading file and rendering layer 交互图层
+2016-05-29 Debug End loading and rendering layer 交互图层, elapsed 8 ms
+2016-05-29 Debug Begin loading file and rendering layer 交互图层
+2016-05-29 Debug End loading and rendering layer 交互图层, elapsed 0 ms
+2016-05-29 Info  all shaders compiled successfully!
+2016-05-29 Info  shader program linked successfully!
+2016-05-29 Debug Loading module MicapsDataBinding...
+2016-05-29 Debug Module MicapsDataBinding loaded, elapsed 3 ms
+2016-05-29 Debug Loading module Typhoon...
+2016-05-29 Debug Module Typhoon loaded, elapsed 4 ms
+2016-05-29 Debug Start test file format D:/MICAPS4.0/zht/EC细/zht/08时/000.txt, Diamond14DataBinding
+2016-05-29 Debug End test file format D:/MICAPS4.0/zht/EC细/zht/08时/000.txt, elapsed 2 ms
+2016-05-29 Debug Start test file format D:/MICAPS4.0/zht/EC细/zht/08时/000.txt, RadarDataBinding
+2016-05-29 Debug End test file format D:/MICAPS4.0/zht/EC细/zht/08时/000.txt, elapsed 1 ms
+2016-05-29 Debug Start test file format D:/MICAPS4.0/zht/EC细/zht/08时/000.txt, EnsembleForecastDataBinding
+2016-05-29 Debug End test file format D:/MICAPS4.0/zht/EC细/zht/08时/000.txt, elapsed 0 ms
+2016-05-29 Debug Start test file format D:/MICAPS4.0/zht/EC细/zht/08时/000.txt, MicapsDataBinding
+2016-05-29 Debug End test file format D:/MICAPS4.0/zht/EC细/zht/08时/000.txt, elapsed 1 ms
+2016-05-29 Debug Start create layer for file D:/MICAPS4.0/zht/EC细/zht/08时/000.txt
+2016-05-29 Debug Find configuration node ecmwf_thin/uv/500/ failed, rollback using raw file system api
+2016-05-29 Debug Start test file format g:/micaps/ecmwf_thin/uv/500/16052808.000, Diamond14DataBinding
+2016-05-29 Debug End test file format g:/micaps/ecmwf_thin/uv/500/16052808.000, elapsed 460 ms
+2016-05-29 Debug Start test file format g:/micaps/ecmwf_thin/uv/500/16052808.000, RadarDataBinding
+2016-05-29 Debug End test file format g:/micaps/ecmwf_thin/uv/500/16052808.000, elapsed 0 ms
+2016-05-29 Debug Start test file format g:/micaps/ecmwf_thin/uv/500/16052808.000, EnsembleForecastDataBinding
+2016-05-29 Debug End test file format g:/micaps/ecmwf_thin/uv/500/16052808.000, elapsed 0 ms
+2016-05-29 Debug Start test file format g:/micaps/ecmwf_thin/uv/500/16052808.000, MicapsDataBinding
+2016-05-29 Debug End test file format g:/micaps/ecmwf_thin/uv/500/16052808.000, elapsed 9 ms
+2016-05-29 Debug Start create layer for file g:/micaps/ecmwf_thin/uv/500/16052808.000
+2016-05-29 Debug Find configuration node ecmwf_thin/uv/500 failed, rollback using raw file system api
+2016-05-29 Debug Open layer 16052808.000, with style key Station/Diamond11
+2016-05-29 Debug End create layer for file g:/micaps/ecmwf_thin/uv/500/16052808.000, elapsed 35 ms
+2016-05-29 Debug User opened file:g:/micaps/ecmwf_thin/uv/500/16052808.000, through zht file: D:/MICAPS4.0/zht/EC细/zht/08时/000.txt
+2016-05-29 Debug Find configuration node ecmwf_thin/uv/700/ failed, rollback using raw file system api
+2016-05-29 Debug Start test file format g:/micaps/ecmwf_thin/uv/700/16052808.000, Diamond14DataBinding
+2016-05-29 Debug End test file format g:/micaps/ecmwf_thin/uv/700/16052808.000, elapsed 851 ms
+2016-05-29 Debug Start test file format g:/micaps/ecmwf_thin/uv/700/16052808.000, RadarDataBinding
+2016-05-29 Debug End test file format g:/micaps/ecmwf_thin/uv/700/16052808.000, elapsed 0 ms
+2016-05-29 Debug Start test file format g:/micaps/ecmwf_thin/uv/700/16052808.000, EnsembleForecastDataBinding
+2016-05-29 Debug End test file format g:/micaps/ecmwf_thin/uv/700/16052808.000, elapsed 0 ms
+2016-05-29 Debug Start test file format g:/micaps/ecmwf_thin/uv/700/16052808.000, MicapsDataBinding
+2016-05-29 Debug End test file format g:/micaps/ecmwf_thin/uv/700/16052808.000, elapsed 6 ms
+2016-05-29 Debug Start create layer for file g:/micaps/ecmwf_thin/uv/700/16052808.000
+2016-05-29 Debug Find configuration node ecmwf_thin/uv/700 failed, rollback using raw file system api
+2016-05-29 Debug Open layer 16052808.000, with style key Station/Diamond11
+2016-05-29 Debug End create layer for file g:/micaps/ecmwf_thin/uv/700/16052808.000, elapsed 8 ms
+2016-05-29 Debug User opened file:g:/micaps/ecmwf_thin/uv/700/16052808.000, through zht file: D:/MICAPS4.0/zht/EC细/zht/08时/000.txt
+2016-05-29 Debug Find configuration node ecmwf_thin/uv/850/ failed, rollback using raw file system api
+2016-05-29 Debug Start test file format g:/micaps/ecmwf_thin/uv/850/16052808.000, Diamond14DataBinding
+2016-05-29 Debug End test file format g:/micaps/ecmwf_thin/uv/850/16052808.000, elapsed 1133 ms
+2016-05-29 Debug Start test file format g:/micaps/ecmwf_thin/uv/850/16052808.000, RadarDataBinding
+2016-05-29 Debug End test file format g:/micaps/ecmwf_thin/uv/850/16052808.000, elapsed 0 ms
+2016-05-29 Debug Start test file format g:/micaps/ecmwf_thin/uv/850/16052808.000, EnsembleForecastDataBinding
+2016-05-29 Debug End test file format g:/micaps/ecmwf_thin/uv/850/16052808.000, elapsed 0 ms
+2016-05-29 Debug Start test file format g:/micaps/ecmwf_thin/uv/850/16052808.000, MicapsDataBinding
+2016-05-29 Debug End test file format g:/micaps/ecmwf_thin/uv/850/16052808.000, elapsed 6 ms
+2016-05-29 Debug Start create layer for file g:/micaps/ecmwf_thin/uv/850/16052808.000
+2016-05-29 Debug Find configuration node ecmwf_thin/uv/850 failed, rollback using raw file system api
+2016-05-29 Debug Open layer 16052808.000, with style key Station/Diamond11
+2016-05-29 Debug End create layer for file g:/micaps/ecmwf_thin/uv/850/16052808.000, elapsed 2 ms
+2016-05-29 Debug User opened file:g:/micaps/ecmwf_thin/uv/850/16052808.000, through zht file: D:/MICAPS4.0/zht/EC细/zht/08时/000.txt
+2016-05-29 Debug Find configuration node ecmwf_thin/MSL/999/ failed, rollback using raw file system api
+2016-05-29 Debug Start test file format g:/micaps/ecmwf_thin/MSL/999/16052808.000, Diamond14DataBinding
+2016-05-29 Debug End test file format g:/micaps/ecmwf_thin/MSL/999/16052808.000, elapsed 2547 ms
+2016-05-29 Debug Start test file format g:/micaps/ecmwf_thin/MSL/999/16052808.000, RadarDataBinding
+2016-05-29 Debug End test file format g:/micaps/ecmwf_thin/MSL/999/16052808.000, elapsed 0 ms
+2016-05-29 Debug Start test file format g:/micaps/ecmwf_thin/MSL/999/16052808.000, EnsembleForecastDataBinding
+2016-05-29 Debug End test file format g:/micaps/ecmwf_thin/MSL/999/16052808.000, elapsed 0 ms
+2016-05-29 Debug Start test file format g:/micaps/ecmwf_thin/MSL/999/16052808.000, MicapsDataBinding
+2016-05-29 Debug End test file format g:/micaps/ecmwf_thin/MSL/999/16052808.000, elapsed 20 ms
+2016-05-29 Debug Start create layer for file g:/micaps/ecmwf_thin/MSL/999/16052808.000
+2016-05-29 Debug Find configuration node ecmwf_thin/MSL/999 failed, rollback using raw file system api
+2016-05-29 Debug Open layer 2016052808_EC_海平面气压分析, with style key Grid/Grid
+2016-05-29 Debug End create layer for file g:/micaps/ecmwf_thin/MSL/999/16052808.000, elapsed 116 ms
+2016-05-29 Debug User opened file:g:/micaps/ecmwf_thin/MSL/999/16052808.000, through zht file: D:/MICAPS4.0/zht/EC细/zht/08时/000.txt
+2016-05-29 Debug Find file in repo samba failed!, try next repository...
+2016-05-29 Debug Find file in repo samba2 failed!, try next repository...
+2016-05-29 Debug Find file in repo sav failed!, try next repository...
+2016-05-29 Debug End create layer for file D:/MICAPS4.0/zht/EC细/zht/08时/000.txt, elapsed 8423 ms
+2016-05-29 Debug Begin loading file and rendering layer 16052808.000
+2016-05-29 Debug End loading and rendering layer 2016052808_EC_500hpaUV风速分析, elapsed 727 ms
+2016-05-29 Debug Begin loading file and rendering layer 16052808.000
+2016-05-29 Debug End loading and rendering layer 2016052808_EC_700hpaUV风速分析, elapsed 552 ms
+2016-05-29 Debug Begin loading file and rendering layer 16052808.000
+2016-05-29 Debug End loading and rendering layer 2016052808_EC_850hpaUV风速分析, elapsed 556 ms
+2016-05-29 Debug Begin loading file and rendering layer 2016052808_EC_海平面气压分析
+2016-05-29 Debug End loading and rendering layer 2016052808_EC_海平面气压分析, elapsed 267 ms
+2016-05-29 Debug Start test file format D:/MICAPS4.0/zht/EC细/grib/w850/08时/000.txt, Diamond14DataBinding
+2016-05-29 Debug End test file format D:/MICAPS4.0/zht/EC细/grib/w850/08时/000.txt, elapsed 0 ms
+2016-05-29 Debug Start test file format D:/MICAPS4.0/zht/EC细/grib/w850/08时/000.txt, RadarDataBinding
+2016-05-29 Debug End test file format D:/MICAPS4.0/zht/EC细/grib/w850/08时/000.txt, elapsed 0 ms
+2016-05-29 Debug Start test file format D:/MICAPS4.0/zht/EC细/grib/w850/08时/000.txt, EnsembleForecastDataBinding
+2016-05-29 Debug End test file format D:/MICAPS4.0/zht/EC细/grib/w850/08时/000.txt, elapsed 0 ms
+2016-05-29 Debug Start test file format D:/MICAPS4.0/zht/EC细/grib/w850/08时/000.txt, MicapsDataBinding
+2016-05-29 Debug End test file format D:/MICAPS4.0/zht/EC细/grib/w850/08时/000.txt, elapsed 0 ms
+2016-05-29 Debug Start create layer for file D:/MICAPS4.0/zht/EC细/grib/w850/08时/000.txt
+2016-05-29 Debug Find configuration node ecmwf_thin/uv/850/ failed, rollback using raw file system api
+2016-05-29 Debug Start test file format g:/micaps/ecmwf_thin/uv/850/16052808.000, Diamond14DataBinding
+2016-05-29 Debug End test file format g:/micaps/ecmwf_thin/uv/850/16052808.000, elapsed 92 ms
+2016-05-29 Debug Start test file format g:/micaps/ecmwf_thin/uv/850/16052808.000, RadarDataBinding
+2016-05-29 Debug End test file format g:/micaps/ecmwf_thin/uv/850/16052808.000, elapsed 0 ms
+2016-05-29 Debug Start test file format g:/micaps/ecmwf_thin/uv/850/16052808.000, EnsembleForecastDataBinding
+2016-05-29 Debug End test file format g:/micaps/ecmwf_thin/uv/850/16052808.000, elapsed 0 ms
+2016-05-29 Debug Start test file format g:/micaps/ecmwf_thin/uv/850/16052808.000, MicapsDataBinding
+2016-05-29 Debug End test file format g:/micaps/ecmwf_thin/uv/850/16052808.000, elapsed 6 ms
+2016-05-29 Debug Start create layer for file g:/micaps/ecmwf_thin/uv/850/16052808.000
+2016-05-29 Debug Find configuration node ecmwf_thin/uv/850 failed, rollback using raw file system api
+2016-05-29 Debug Open layer 16052808.000, with style key Station/Diamond11
+2016-05-29 Debug End create layer for file g:/micaps/ecmwf_thin/uv/850/16052808.000, elapsed 2 ms
+2016-05-29 Debug User opened file:g:/micaps/ecmwf_thin/uv/850/16052808.000, through zht file: D:/MICAPS4.0/zht/EC细/grib/w850/08时/000.txt
+2016-05-29 Debug End create layer for file D:/MICAPS4.0/zht/EC细/grib/w850/08时/000.txt, elapsed 112 ms
+2016-05-29 Debug Begin loading file and rendering layer 16052808.000
+2016-05-29 Debug End loading and rendering layer 2016052808_EC_850hpaUV风速分析, elapsed 558 ms
+2016-05-29 Debug Begin loading file and rendering layer 2016052808_EC_850hpaUV风速分析
+2016-05-29 Debug End loading and rendering layer 2016052808_EC_850hpaUV风速分析, elapsed 6 ms
+2016-05-29 Debug Begin loading file and rendering layer 2016052808_EC_850hpaUV风速分析
+2016-05-29 Debug End loading and rendering layer 2016052808_EC_850hpaUV风速分析, elapsed 192 ms
+2016-05-29 Debug Begin loading file and rendering layer 2016052808_EC_850hpaUV风速分析
+2016-05-29 Debug End loading and rendering layer 2016052808_EC_850hpaUV风速分析, elapsed 315 ms
+2016-05-29 Debug Begin loading file and rendering layer 2016052808_EC_850hpaUV风速分析
+2016-05-29 Debug End loading and rendering layer 2016052808_EC_850hpaUV风速分析, elapsed 195 ms
+2016-05-29 Info  all shaders compiled successfully!
+2016-05-29 Info  shader program linked successfully!
+2016-05-29 Debug Begin loading file and rendering layer DynamicStreamLine
+2016-05-29 Debug End loading and rendering layer DynamicStreamLine, elapsed 0 ms
+2016-05-29 Debug Begin loading file and rendering layer 2016052808_EC_850hpaUV风速分析
+2016-05-29 Debug End loading and rendering layer 2016052808_EC_850hpaUV风速分析, elapsed 5 ms
+2016-05-29 Info  all shaders compiled successfully!
+2016-05-29 Info  shader program linked successfully!
+2016-05-29 Debug Begin loading file and rendering layer DynamicStreamLine
+2016-05-29 Debug End loading and rendering layer DynamicStreamLine, elapsed 0 ms
+2016-05-29 Debug Begin loading file and rendering layer 2016052808_EC_850hpaUV风速分析
+2016-05-29 Debug End loading and rendering layer 2016052808_EC_850hpaUV风速分析, elapsed 3 ms
+2016-05-29 Debug Begin loading file and rendering layer 2016052808_EC_850hpaUV风速分析
+2016-05-29 Debug End loading and rendering layer 2016052808_EC_850hpaUV风速分析, elapsed 3 ms
+2016-05-29 Debug Begin loading file and rendering layer 2016052808_EC_850hpaUV风速分析
+2016-05-29 Debug End loading and rendering layer 2016052808_EC_850hpaUV风速分析, elapsed 3 ms
+2016-05-29 Debug Begin loading file and rendering layer 2016052808_EC_850hpaUV风速分析
+2016-05-29 Debug End loading and rendering layer 2016052808_EC_850hpaUV风速分析, elapsed 3 ms
+2016-05-29 Debug Begin loading file and rendering layer 2016052808_EC_850hpaUV风速分析
+2016-05-29 Debug End loading and rendering layer 2016052808_EC_850hpaUV风速分析, elapsed 200 ms
+2016-05-29 Debug Begin loading file and rendering layer DynamicStreamLine
+2016-05-29 Debug End loading and rendering layer DynamicStreamLine, elapsed 0 ms
+2016-05-29 Debug Begin loading file and rendering layer 2016052808_EC_850hpaUV风速分析
+2016-05-29 Debug End loading and rendering layer 2016052808_EC_850hpaUV风速分析, elapsed 6 ms
+2016-05-29 Fatal Unhandled Exception caught
+2016-05-29 Warn  Error showing ExceptionBox

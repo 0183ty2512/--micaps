@@ -1,0 +1,4 @@
+diamond 10  3
+/high/temper/500/ .000 4
+/high/height/500/ .000 4
+/high/plot/500/ .000 2

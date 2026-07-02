@@ -1,0 +1,3 @@
+diamond 10  2
+Z:/diamond/convection/output/sweat .012 4
+

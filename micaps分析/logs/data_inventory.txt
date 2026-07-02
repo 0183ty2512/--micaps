@@ -1,0 +1,51 @@
+================================================================================
+数据清单 — 2026年6月东北冷涡南下过程 MICAPS 分析
+================================================================================
+生成时间：2026-07-01
+项目根目录：D:\桌面文件存放\天气学分析\MICAPS4.0\micaps分析
+================================================================================
+
+【raw_data/by_source/ouc_gts_backup/cma_obs/】
+  目录：2026/202605_OBS/   (背景月，部分)
+  目录：2026/202606_OBS/   (核心分析期 6.1-6.9)
+  文件类型：radar, rain, temp, visi, wind（逐时 JPG）
+  状态：部分已下载
+
+【raw_data/by_source/ouc_gts_backup/wyoming_soundings/】
+  目录：2026/Wyo_202605/  (部分)
+  文件类型：探空文本 + Skew-T PNG
+  状态：部分已下载
+
+【raw_data/by_source/ouc_gts_backup/wyoming_surface/】
+  目录：2026/202605/  (部分)
+  文件类型：METAR 地面报 (.000)
+  状态：部分已下载
+
+【raw_data/by_source/uwyo_soundings/】
+  状态：空目录（预留）
+
+【raw_data/by_source/nmc/】
+  状态：空目录（待补充）
+
+【raw_data/by_source/cds_era5/】
+  状态：已下载（2026-06-02–08 UTC，逐小时，105–135°E / 35–55°N）
+  pressure_levels：z, t, u, v, r @ 500/700/850 hPa，GRIB，2520 条消息
+  single_levels：msl, 2t, 10u, 10v, tp, tcwv，GRIB，1008 条消息
+
+【raw_data/by_source/nomads_gfs/】
+  状态：空目录（待补充）
+
+【raw_data/by_source/cma_data/】
+  状态：空目录（待补充）
+
+【processed_data/】
+  micaps_era5: 280 个文件（224 个第4类标量格点 + 56 个第11类风场）
+  时次：2026-06-02–08，每日 08/20 BJT
+  500hPa: 2 个文件 (20260603_08_BJT)
+  700hPa: 2 个文件 (20260604_08_BJT)
+  850hPa: 2 个文件 (20260604_20_BJT)
+
+【figures/】
+  仅 1 张图: figures/micaps_500hpa/20260603_08_BJT_500hPa_basic_analysis.png
+
+================================================================================

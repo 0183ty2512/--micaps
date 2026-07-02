@@ -1,0 +1,4 @@
+diamond 10  3
+/GRAPES/height/850/ .012 4
+/GRAPES/temper/850/ .012 4
+/GRAPES/wind/850/ .012 11

@@ -1,0 +1,4 @@
+micaps 10  3
+\ecmwfthin\GH/500/ .000 4
+\ecmwfthin\T/500/ .000 4
+\ecmwfthin\W/500/ .000 2

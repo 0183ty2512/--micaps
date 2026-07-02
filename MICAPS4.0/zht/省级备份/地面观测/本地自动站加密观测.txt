@@ -1,0 +1,3 @@
+diamond 10  2
+/surface/awx_local/ *.*  1
+

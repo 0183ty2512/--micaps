@@ -1,0 +1,4 @@
+diamond 10 3
+/japan/wind/850/ *08.000 2
+/japan/pressure/ *08.000  4
+/japan/height/500/  *08.000   4

@@ -1,0 +1,4 @@
+diamond 10  2
+\ecmwf\xdsd700 .024 4
+
+

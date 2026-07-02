@@ -1,0 +1,5 @@
+micaps3 10 4
+/germany/temper/ .024 4
+/germany/height/ .024 4
+/germany/edzw00/ .024 2
+/germany/wind/ .024 2

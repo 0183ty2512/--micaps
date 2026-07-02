@@ -1,0 +1,6 @@
+diamond 10 5
+\japan_thin\uv/850/ *.024 2
+\japan_thin\uv/700/ *.024 2
+\japan_thin\uv/500/ *.024 2
+\japan_thin\PRES\0/ *.024  4
+\japan_thin\HGT/500/  *.024   4

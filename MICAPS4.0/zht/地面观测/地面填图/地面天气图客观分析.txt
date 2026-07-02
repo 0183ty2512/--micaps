@@ -1,0 +1,4 @@
+diamond 10  2
+/surface/plot/ .000 1
+/surface/p0/ *.000 4 isoline.ini
+ 

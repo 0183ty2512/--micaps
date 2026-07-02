@@ -1,0 +1,2 @@
+diamond 10  1
+Z:/data/surface/atmos/AQI/pm25/ .000 1 

@@ -1,0 +1,5 @@
+diamond 10  1
+/physic/rh/300/  .000 3
+        
+
+

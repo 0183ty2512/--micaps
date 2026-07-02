@@ -1,0 +1,2 @@
+diamond 10 1
+\satellite\Image\Equal\IR1\FY\ *.AWX 13

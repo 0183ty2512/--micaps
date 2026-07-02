@@ -1,0 +1,4 @@
+diamond 10  3
+/meso/mm5/rain/999/ .012 4
+/meso/mm5/height/500/ .012 4
+/meso/mm5/wind/500/ .012 2

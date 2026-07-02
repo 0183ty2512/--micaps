@@ -1,0 +1,2 @@
+diamond 10  1
+/surface/r24-5-p/ .000 3

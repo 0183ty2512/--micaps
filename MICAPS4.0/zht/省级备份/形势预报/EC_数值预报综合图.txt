@@ -1,0 +1,4 @@
+diamond 10  3
+/ecmwf/height/500/ .000 4
+/ecmwf/temper/850/ .000 4
+/ecmwf/wind/850/ .000 2

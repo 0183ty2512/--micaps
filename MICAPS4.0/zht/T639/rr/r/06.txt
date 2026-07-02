@@ -1,0 +1,2 @@
+micaps3 10 3
+\T639\RAIN06_4 *.012 4 RAIN\Grid_rain06

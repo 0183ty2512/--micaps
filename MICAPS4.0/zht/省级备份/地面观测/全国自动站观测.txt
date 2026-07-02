@@ -1,0 +1,2 @@
+diamond 10  1
+/surface/aws_national/ .000 1

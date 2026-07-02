@@ -1,0 +1,2 @@
+diamond 10 1
+\ecmwf\wind\500\ *08.144 2

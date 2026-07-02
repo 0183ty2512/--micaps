@@ -1,0 +1,9 @@
+diamond 10  8
+/disk2/data/newecmwf/h1000/ .024 4
+/disk2/data/newecmwf/h500/ .024 4
+/disk2/diamond/update/gwtv/ .048 14
+/disk2/data/surface/plot/ .000 1
+/disk2/data/newecmwf/w850/ .024 2
+/disk2/data/edzwrr/edzw00/ .048 3
+/disk2/data/japan/rain/rain01/ .048 3
+c .100 15

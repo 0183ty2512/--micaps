@@ -1,0 +1,121 @@
+2026-07-01 Debug ------------Booting start!--------------------
+2026-07-01 Debug configure container.
+2026-07-01 Debug Initialize shell...
+2026-07-01 Debug Initialize modules...
+2026-07-01 Debug Loading module GISMap...
+2026-07-01 Debug Module GISMap loaded, elapsed 256 ms
+2026-07-01 Debug Loading module ToolBox...
+2026-07-01 Debug Module ToolBox loaded, elapsed 14 ms
+2026-07-01 Debug Loading module RadarS...
+2026-07-01 Debug Module RadarS loaded, elapsed 6 ms
+2026-07-01 Debug Loading module EnsembleForecast...
+2026-07-01 Debug Module EnsembleForecast loaded, elapsed 789 ms
+2026-07-01 Debug Loading module DataProperty...
+2026-07-01 Debug Module DataProperty loaded, elapsed 3 ms
+2026-07-01 Debug Loading module EarthDistance...
+2026-07-01 Debug Module EarthDistance loaded, elapsed 6 ms
+2026-07-01 Debug Loading module ModeSection...
+2026-07-01 Debug Module ModeSection loaded, elapsed 5 ms
+2026-07-01 Debug Loading module Tlogp...
+2026-07-01 Debug Module Tlogp loaded, elapsed 8 ms
+2026-07-01 Debug Loading module MICAPSDataChart...
+2026-07-01 Debug Module MICAPSDataChart loaded, elapsed 77 ms
+2026-07-01 Debug Loading module ModeDataProcessor...
+2026-07-01 Debug Module ModeDataProcessor loaded, elapsed 6 ms
+2026-07-01 Debug Loading module CumulativeRainfall...
+2026-07-01 Debug Module CumulativeRainfall loaded, elapsed 5 ms
+2026-07-01 Debug Loading module Diamond8ToolBox...
+2026-07-01 Debug Module Diamond8ToolBox loaded, elapsed 2 ms
+2026-07-01 Debug Loading module ImageGenerator...
+2026-07-01 Debug Module ImageGenerator loaded, elapsed 5 ms
+2026-07-01 Debug Loading module DataRetrieval...
+2026-07-01 Debug Module DataRetrieval loaded, elapsed 5 ms
+2026-07-01 Debug Loading module Timeline...
+2026-07-01 Debug Module Timeline loaded, elapsed 5 ms
+2026-07-01 Debug Loading module WeatherBriefing...
+2026-07-01 Debug Module WeatherBriefing loaded, elapsed 3 ms
+2026-07-01 Debug ------------Booting finished!--------------------
+2026-07-01 Debug loading map layers...
+2026-07-01 Debug Begin loading file and rendering layer 大陆边界
+2026-07-01 Debug End loading and rendering layer 大陆边界, elapsed 6 ms
+2026-07-01 Debug Begin loading file and rendering layer 省界
+2026-07-01 Debug End loading and rendering layer 省界, elapsed 6 ms
+2026-07-01 Debug Begin loading file and rendering layer 亚洲
+2026-07-01 Debug End loading and rendering layer 亚洲, elapsed 1 ms
+2026-07-01 Debug Begin loading file and rendering layer 国际湖泊
+2026-07-01 Debug End loading and rendering layer 国际湖泊, elapsed 0 ms
+2026-07-01 Debug Begin loading file and rendering layer 湖泊
+2026-07-01 Debug End loading and rendering layer 湖泊, elapsed 0 ms
+2026-07-01 Debug Begin loading file and rendering layer 黄河
+2026-07-01 Debug End loading and rendering layer 黄河, elapsed 0 ms
+2026-07-01 Debug Begin loading file and rendering layer 长江
+2026-07-01 Debug End loading and rendering layer 长江, elapsed 0 ms
+2026-07-01 Debug Begin loading file and rendering layer 金沙江
+2026-07-01 Debug End loading and rendering layer 金沙江, elapsed 0 ms
+2026-07-01 Debug Begin loading file and rendering layer 通天河沱沱河(玛曲)
+2026-07-01 Debug End loading and rendering layer 通天河沱沱河(玛曲), elapsed 0 ms
+2026-07-01 Debug Begin loading file and rendering layer 淮河
+2026-07-01 Debug End loading and rendering layer 淮河, elapsed 0 ms
+2026-07-01 Debug Begin loading file and rendering layer 中国国界
+2026-07-01 Debug End loading and rendering layer 中国国界, elapsed 1 ms
+2026-07-01 Debug load map layers completed!
+2026-07-01 Error Exception occurs, Exception occurs while raising map created events
+2026-07-01 Info  all shaders compiled successfully!
+2026-07-01 Info  shader program linked successfully!
+2026-07-01 Debug Loading module MicapsDataBinding...
+2026-07-01 Debug Module MicapsDataBinding loaded, elapsed 3 ms
+2026-07-01 Debug Loading module Typhoon...
+2026-07-01 Debug Module Typhoon loaded, elapsed 3 ms
+2026-07-01 Debug Start test file format D:/桌面文件存放/天气学分析/MICAPS4.0/MICAPS4.0/zht/雷达/全国雷达拼图_基本反射率.txt, Diamond14DataBinding
+2026-07-01 Debug End test file format D:/桌面文件存放/天气学分析/MICAPS4.0/MICAPS4.0/zht/雷达/全国雷达拼图_基本反射率.txt, elapsed 1 ms
+2026-07-01 Debug Start test file format D:/桌面文件存放/天气学分析/MICAPS4.0/MICAPS4.0/zht/雷达/全国雷达拼图_基本反射率.txt, RadarDataBinding
+2026-07-01 Debug End test file format D:/桌面文件存放/天气学分析/MICAPS4.0/MICAPS4.0/zht/雷达/全国雷达拼图_基本反射率.txt, elapsed 0 ms
+2026-07-01 Debug Start test file format D:/桌面文件存放/天气学分析/MICAPS4.0/MICAPS4.0/zht/雷达/全国雷达拼图_基本反射率.txt, EnsembleForecastDataBinding
+2026-07-01 Debug End test file format D:/桌面文件存放/天气学分析/MICAPS4.0/MICAPS4.0/zht/雷达/全国雷达拼图_基本反射率.txt, elapsed 3 ms
+2026-07-01 Debug Start test file format D:/桌面文件存放/天气学分析/MICAPS4.0/MICAPS4.0/zht/雷达/全国雷达拼图_基本反射率.txt, MicapsDataBinding
+2026-07-01 Debug End test file format D:/桌面文件存放/天气学分析/MICAPS4.0/MICAPS4.0/zht/雷达/全国雷达拼图_基本反射率.txt, elapsed 1 ms
+2026-07-01 Debug Start create layer for file D:/桌面文件存放/天气学分析/MICAPS4.0/MICAPS4.0/zht/雷达/全国雷达拼图_基本反射率.txt
+2026-07-01 Debug Find file in repo samba failed!, try next repository...
+2026-07-01 Debug Find file in repo samba2 failed!, try next repository...
+2026-07-01 Debug Find file in repo sav failed!, try next repository...
+2026-07-01 Debug End create layer for file D:/桌面文件存放/天气学分析/MICAPS4.0/MICAPS4.0/zht/雷达/全国雷达拼图_基本反射率.txt, elapsed 8 ms
+2026-07-01 Debug Start test file format D:/桌面文件存放/天气学分析/MICAPS4.0/MICAPS4.0/zht/其他观测/闪电定位.txt, Diamond14DataBinding
+2026-07-01 Debug End test file format D:/桌面文件存放/天气学分析/MICAPS4.0/MICAPS4.0/zht/其他观测/闪电定位.txt, elapsed 0 ms
+2026-07-01 Debug Start test file format D:/桌面文件存放/天气学分析/MICAPS4.0/MICAPS4.0/zht/其他观测/闪电定位.txt, RadarDataBinding
+2026-07-01 Debug End test file format D:/桌面文件存放/天气学分析/MICAPS4.0/MICAPS4.0/zht/其他观测/闪电定位.txt, elapsed 0 ms
+2026-07-01 Debug Start test file format D:/桌面文件存放/天气学分析/MICAPS4.0/MICAPS4.0/zht/其他观测/闪电定位.txt, EnsembleForecastDataBinding
+2026-07-01 Debug End test file format D:/桌面文件存放/天气学分析/MICAPS4.0/MICAPS4.0/zht/其他观测/闪电定位.txt, elapsed 0 ms
+2026-07-01 Debug Start test file format D:/桌面文件存放/天气学分析/MICAPS4.0/MICAPS4.0/zht/其他观测/闪电定位.txt, MicapsDataBinding
+2026-07-01 Debug End test file format D:/桌面文件存放/天气学分析/MICAPS4.0/MICAPS4.0/zht/其他观测/闪电定位.txt, elapsed 0 ms
+2026-07-01 Debug Start create layer for file D:/桌面文件存放/天气学分析/MICAPS4.0/MICAPS4.0/zht/其他观测/闪电定位.txt
+2026-07-01 Debug Find file in repo samba failed!, try next repository...
+2026-07-01 Debug Find file in repo samba2 failed!, try next repository...
+2026-07-01 Debug Find file in repo sav failed!, try next repository...
+2026-07-01 Debug End create layer for file D:/桌面文件存放/天气学分析/MICAPS4.0/MICAPS4.0/zht/其他观测/闪电定位.txt, elapsed 0 ms
+2026-07-01 Debug Start test file format D:/桌面文件存放/天气学分析/MICAPS4.0/MICAPS4.0/zht/基本信息/sta2513.dat, Diamond14DataBinding
+2026-07-01 Debug End test file format D:/桌面文件存放/天气学分析/MICAPS4.0/MICAPS4.0/zht/基本信息/sta2513.dat, elapsed 0 ms
+2026-07-01 Debug Start test file format D:/桌面文件存放/天气学分析/MICAPS4.0/MICAPS4.0/zht/基本信息/sta2513.dat, RadarDataBinding
+2026-07-01 Debug End test file format D:/桌面文件存放/天气学分析/MICAPS4.0/MICAPS4.0/zht/基本信息/sta2513.dat, elapsed 0 ms
+2026-07-01 Debug Start test file format D:/桌面文件存放/天气学分析/MICAPS4.0/MICAPS4.0/zht/基本信息/sta2513.dat, EnsembleForecastDataBinding
+2026-07-01 Debug End test file format D:/桌面文件存放/天气学分析/MICAPS4.0/MICAPS4.0/zht/基本信息/sta2513.dat, elapsed 0 ms
+2026-07-01 Debug Start test file format D:/桌面文件存放/天气学分析/MICAPS4.0/MICAPS4.0/zht/基本信息/sta2513.dat, MicapsDataBinding
+2026-07-01 Debug End test file format D:/桌面文件存放/天气学分析/MICAPS4.0/MICAPS4.0/zht/基本信息/sta2513.dat, elapsed 9 ms
+2026-07-01 Debug Start create layer for file D:/桌面文件存放/天气学分析/MICAPS4.0/MICAPS4.0/zht/基本信息/sta2513.dat
+2026-07-01 Debug Open layer , with style key Station/Diamond16
+2026-07-01 Debug End create layer for file D:/桌面文件存放/天气学分析/MICAPS4.0/MICAPS4.0/zht/基本信息/sta2513.dat, elapsed 4 ms
+2026-07-01 Debug Begin loading file and rendering layer 
+2026-07-01 Debug End loading and rendering layer sta2515, elapsed 36 ms
+2026-07-01 Debug Start test file format D:/桌面文件存放/天气学分析/MICAPS4.0/MICAPS4.0/zht/基本信息/sta622.dat, Diamond14DataBinding
+2026-07-01 Debug End test file format D:/桌面文件存放/天气学分析/MICAPS4.0/MICAPS4.0/zht/基本信息/sta622.dat, elapsed 0 ms
+2026-07-01 Debug Start test file format D:/桌面文件存放/天气学分析/MICAPS4.0/MICAPS4.0/zht/基本信息/sta622.dat, RadarDataBinding
+2026-07-01 Debug End test file format D:/桌面文件存放/天气学分析/MICAPS4.0/MICAPS4.0/zht/基本信息/sta622.dat, elapsed 0 ms
+2026-07-01 Debug Start test file format D:/桌面文件存放/天气学分析/MICAPS4.0/MICAPS4.0/zht/基本信息/sta622.dat, EnsembleForecastDataBinding
+2026-07-01 Debug End test file format D:/桌面文件存放/天气学分析/MICAPS4.0/MICAPS4.0/zht/基本信息/sta622.dat, elapsed 0 ms
+2026-07-01 Debug Start test file format D:/桌面文件存放/天气学分析/MICAPS4.0/MICAPS4.0/zht/基本信息/sta622.dat, MicapsDataBinding
+2026-07-01 Debug End test file format D:/桌面文件存放/天气学分析/MICAPS4.0/MICAPS4.0/zht/基本信息/sta622.dat, elapsed 0 ms
+2026-07-01 Debug Start create layer for file D:/桌面文件存放/天气学分析/MICAPS4.0/MICAPS4.0/zht/基本信息/sta622.dat
+2026-07-01 Debug Open layer sta622.dat, with style key Station/Diamond17
+2026-07-01 Debug End create layer for file D:/桌面文件存放/天气学分析/MICAPS4.0/MICAPS4.0/zht/基本信息/sta622.dat, elapsed 2 ms
+2026-07-01 Debug Begin loading file and rendering layer sta622.dat
+2026-07-01 Debug End loading and rendering layer 基本站点信息, elapsed 107 ms
+2026-07-01 Debug map 地图0 closed

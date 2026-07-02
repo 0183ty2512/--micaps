@@ -1,0 +1,4 @@
+diamond 10 2
+\japan_thin\HGT\500  *.096 2
+
+

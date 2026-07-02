@@ -1,0 +1,2 @@
+diamond 10  1
+/surface_n/plot/ .000 1

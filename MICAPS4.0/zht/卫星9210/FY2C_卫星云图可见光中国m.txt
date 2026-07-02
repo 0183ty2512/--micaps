@@ -1,0 +1,2 @@
+diamond 10  1
+/fy2/vis/m/ .000 13

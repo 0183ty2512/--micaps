@@ -1,0 +1,2 @@
+diamond 10 1
+\cloud\tcc *.000 4

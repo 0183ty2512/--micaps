@@ -1,0 +1,6 @@
+micaps3 10 5
+\japan\height *.024 4
+\japan\temper *.024 4
+\japan\pressure *.024 4
+\japan\wind *.024 4
+\japan\rain\rain02 *.024 4

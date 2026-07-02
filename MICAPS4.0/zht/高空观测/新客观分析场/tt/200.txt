@@ -1,0 +1,5 @@
+diamond 10  1
+/physic/tt/200/  .000 3
+        
+
+

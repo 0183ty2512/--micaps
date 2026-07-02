@@ -1,0 +1,10 @@
+﻿<RasterStyle>
+  <Location value="0,0"/>
+  <Width value="400"/>
+  <Height value="300"/>
+  <!--Screen, World, Geographic-->
+  <CoordinateSpace value="Geographic"/>
+  <PaletteShadingKey value="V-01"/>
+  <CalculateBounds value="true"/>
+</RasterStyle>
+

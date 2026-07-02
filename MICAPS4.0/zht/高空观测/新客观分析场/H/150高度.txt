@@ -1,0 +1,5 @@
+diamond 10  1
+/high/height/150/  .000 3
+        
+
+

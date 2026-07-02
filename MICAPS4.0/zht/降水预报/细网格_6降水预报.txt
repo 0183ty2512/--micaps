@@ -1,0 +1,2 @@
+micaps3 10 2
+Z:\data\chdp\chd\rain_06 *.006 3

@@ -1,0 +1,370 @@
+﻿<FeatureStyle>
+  <!--relationship defines whether geometry, labels or symbols are required to render?-->
+  <!--Geometry, Labels, Symbol>-->
+  <Relationship value="Labels|Geometry"/>
+  <!--minvisible and maxvisible are optional,  if style either don't have minvisible and maxvisible,
+or their value are emtpy, minvisible's default value=0.0 maxvisible's default value=positive infinite-->
+  <LabelOffsetCorrection value="true"/>
+ <!--  <LabelLevelHint value="2"/>
+  <LabelLevelFilter value="0,1,2,4,8,16,32"/> -->
+  <LabelLevelDisplay value="false"/>
+  <LabelParallelRender value="false"/>
+  <Geometry minvisible="">
+    <!--Format in BGRA-->
+    <FillColor value="240,243,244,255"/>
+    <PointSize value="4.0"/>
+    <LineColor value="187,213,229,255"/>
+    <LineWidth value="1.0"/>
+    <!--Solid,Dash,Dot,DashDot,DashDotDot-->
+    <LineType value="Solid"/>
+  </Geometry>
+  <!--A feature style can have only one symbol, multi-symbols can be defined here,
+  but only first one will be used-->
+  <Symbol minvisible="" maxvisible="">
+    <File value="images\star.png"/>
+    <!--width and height in world units, default value is 16 * 16 if value are empty-->
+    <Width value=""/>
+    <Height value=""/>
+    <!--Rotation angle in degree-->
+    <Rotation value="0"/>
+  </Symbol>
+   <!--608-->
+   <Label minvisible="" maxvisible="">
+    <FontSize value="10.0"/>
+    <FontColor value="255,255,255,255"/>
+    <ForeColor value="0,0,0,255"/>
+    <BackColor value="0,0,0,160"/>
+    <FontFamily value="arial.ttf"/>
+    <Rotation value="0"/>
+    <FieldHint value="0"/>
+    <Offset value="20,45"/>
+    <InvalidValue value="9999"/>
+	<Enable value="False"/>
+	<DecimalPlace value="0"/>
+  </Label>  
+   <!--3 测站高度-->
+   <Label minvisible="" maxvisible="">
+    <FontSize value="10.0"/>
+    <FontColor value="255,255,255,255"/>
+    <ForeColor value="0,0,0,255"/>
+    <BackColor value="0,0,0,160"/>
+    <FontFamily value="arial.ttf"/>
+    <Rotation value="0"/>
+    <FieldHint value="1"/>
+    <Offset value="20,55"/>
+    <InvalidValue value="9999"/>
+	<Enable value="True"/>
+	<DecimalPlace value="0"/>
+  </Label>  
+   <!--4 测站级别-->
+   <Label minvisible="" maxvisible="">
+    <FontSize value="10.0"/>
+    <FontColor value="255,255,255,255"/>
+    <ForeColor value="0,0,0,255"/>
+    <BackColor value="0,0,0,160"/>
+    <FontFamily value="arial.ttf"/>
+    <Rotation value="0"/>
+    <FieldHint value="2"/>
+    <Offset value="20,65"/>
+    <InvalidValue value="9999"/>
+	<Enable value="True"/>
+	<DecimalPlace value="0"/>
+  </Label>  
+   <!--402-->
+   <Label minvisible="" maxvisible="">
+    <FontSize value="10.0"/>
+    <FontColor value="255,255,255,255"/>
+    <ForeColor value="0,0,0,255"/>
+    <BackColor value="0,0,0,160"/>
+    <FontFamily value="arial.ttf"/>
+    <Rotation value="0"/>
+    <FieldHint value="3"/>
+    <Offset value="20,45"/>
+    <InvalidValue value="9999"/>
+	<Enable value="False"/>
+	<DecimalPlace value="0"/>
+  </Label>  
+   <!--403 3小时变压-->
+   <Label minvisible="" maxvisible="">
+    <FontSize value="10.0"/>
+    <FontColor value="255,255,0,255"/>
+    <ForeColor value="0,0,0,255"/>
+    <BackColor value="60,20,220,160"/>
+    <FontFamily value="arial.ttf"/>
+    <Rotation value="0"/>
+    <FieldHint value="4"/>
+    <Offset value="20,0"/>
+    <InvalidValue value="9999"/>
+	<Enable value="True"/>
+	<DecimalPlace value="0"/>
+  </Label>
+   <!--401 海平面气压-->
+   <Label minvisible="" maxvisible="">
+    <FontSize value="10.0"/>
+    <FontColor value="85,255,255,255"/>
+    <ForeColor value="0,0,0,255"/>
+    <BackColor value="60,20,220,160"/>
+    <FontFamily value="arial.ttf"/>
+    <Rotation value="0"/>
+    <FieldHint value="5"/>
+    <Offset value="20,-15"/>
+    <InvalidValue value="9999"/>
+	<Enable value="True"/>
+	<DecimalPlace value="0"/>
+  </Label>
+   <!--406-->
+   <Label minvisible="" maxvisible="">
+    <FontSize value="10.0"/>
+    <FontColor value="255,255,255,255"/>
+    <ForeColor value="0,0,0,255"/>
+    <BackColor value="0,0,0,160"/>
+    <FontFamily value="arial.ttf"/>
+    <Rotation value="0"/>
+    <FieldHint value="6"/>
+    <Offset value="20,45"/>
+    <InvalidValue value="9999"/>
+	<Enable value="False"/>
+	<DecimalPlace value="0"/>
+  </Label>  
+   <!--404-->
+   <Label minvisible="" maxvisible="">
+    <FontSize value="10.0"/>
+    <FontColor value="255,255,255,255"/>
+    <ForeColor value="0,0,0,255"/>
+    <BackColor value="0,0,0,160"/>
+    <FontFamily value="arial.ttf"/>
+    <Rotation value="0"/>
+    <FieldHint value="7"/>
+    <Offset value="20,45"/>
+    <InvalidValue value="9999"/>
+	<Enable value="False"/>
+	<DecimalPlace value="0"/>
+  </Label>  
+   <!--405 24小时变压-->
+   <Label minvisible="" maxvisible="">
+    <FontSize value="10.0"/>
+    <FontColor value="255,255,255,255"/>
+    <ForeColor value="0,0,0,255"/>
+    <BackColor value="60,20,220,160"/>
+    <FontFamily value="arial.ttf"/>
+    <Rotation value="0"/>
+    <FieldHint value="8"/>
+    <Offset value="20,-30"/>
+    <InvalidValue value="9999"/>
+	<Enable value="True"/>
+	<DecimalPlace value="0"/>
+  </Label>
+   <!--805 相对湿度-->
+   <Label minvisible="" maxvisible="">
+	<FontSize value="10.0"/>
+    <FontColor value="85,255,255,255"/>
+    <ForeColor value="0,0,0,255"/>
+    <BackColor value="60,20,220,160"/>
+    <FontFamily value="arial.ttf"/>
+    <Rotation value="0"/>
+    <FieldHint value="9"/>
+    <Offset value="20,-15"/>
+    <InvalidValue value="9999"/>
+	<Enable value="False"/>
+  </Label>
+   <!--1003 1小时降水-->
+   <Label minvisible="" maxvisible="">
+    <FontSize value="10.0"/>
+    <FontColor value="255,64,0,255"/>
+    <ForeColor value="0,0,0,255"/>
+    <BackColor value="60,20,220,160"/>
+    <FontFamily value="arial.ttf"/>
+    <Rotation value="0"/>
+    <FieldHint value="10"/>
+    <Offset value="40,30"/>
+    <InvalidValue value="9999"/>
+	<Enable value="True"/>
+	<DecimalPlace value="0"/>
+  </Label>
+   <!--806-->
+   <Label minvisible="" maxvisible="">
+    <FontSize value="10.0"/>
+    <FontColor value="255,255,255,255"/>
+    <ForeColor value="0,0,0,255"/>
+    <BackColor value="0,0,0,160"/>
+    <FontFamily value="arial.ttf"/>
+    <Rotation value="0"/>
+    <FieldHint value="11"/>
+    <Offset value="20,45"/>
+    <InvalidValue value="9999"/>
+	<Enable value="False"/>
+	<DecimalPlace value="0"/>
+  </Label>  
+   <!--1207 水平能见度（人工）-->
+   <Label minvisible="" maxvisible="">
+    <FontSize value="10.0"/>
+    <FontColor value="255,0,255,255"/>
+    <ForeColor value="0,0,0,255"/>
+    <BackColor value="60,20,220,160"/>
+    <FontFamily value="arial.ttf"/>
+    <Rotation value="0"/>
+    <FieldHint value="12"/>
+    <Offset value="-10,15"/>
+    <InvalidValue value="9999"/>
+	<Enable value="False"/>
+	<HorizontalAlignment value="Right"/>
+	<DecimalPlace value="0"/>
+  </Label>
+   <!--801 露点温度-->
+   <Label minvisible="" maxvisible="">
+    <FontSize value="10.0"/>
+    <FontColor value="200,0,200,255"/>
+    <ForeColor value="0,0,0,255"/>
+    <BackColor value="60,20,220,160"/>
+    <FontFamily value="arial.ttf"/>
+    <Rotation value="0"/>
+    <FieldHint value="13"/>
+    <Offset value="-10,30"/>
+    <InvalidValue value="9999"/>
+	<Enable value="True"/>
+	<HorizontalAlignment value="Right"/>
+	<DecimalPlace value="0"/>
+  </Label>
+   <!--1004-->
+   <Label minvisible="" maxvisible="">
+    <FontSize value="10.0"/>
+    <FontColor value="255,255,255,255"/>
+    <ForeColor value="0,0,0,255"/>
+    <BackColor value="0,0,0,160"/>
+    <FontFamily value="arial.ttf"/>
+    <Rotation value="0"/>
+    <FieldHint value="14"/>
+    <Offset value="20,45"/>
+    <InvalidValue value="9999"/>
+	<Enable value="False"/>
+	<DecimalPlace value="0"/>
+  </Label>  
+   <!--802-->
+   <Label minvisible="" maxvisible="">
+    <FontSize value="10.0"/>
+    <FontColor value="255,255,255,255"/>
+    <ForeColor value="0,0,0,255"/>
+    <BackColor value="0,0,0,160"/>
+    <FontFamily value="arial.ttf"/>
+    <Rotation value="0"/>
+    <FieldHint value="15"/>
+    <Offset value="20,45"/>
+    <InvalidValue value="9999"/>
+	<Enable value="False"/>
+	<DecimalPlace value="0"/>
+  </Label>  
+   <!--601 温度-->
+   <Label minvisible="" maxvisible="">
+    <FontSize value="10.0"/>
+    <FontColor value="255,0,0,255"/>
+    <ForeColor value="0,0,0,255"/>
+    <BackColor value="60,20,220,160"/>
+    <FontFamily value="arial.ttf"/>
+    <Rotation value="0"/>
+    <FieldHint value="16"/>
+    <Offset value="-10,-15"/>
+    <InvalidValue value="9999"/>
+	<Enable value="True"/>
+	<HorizontalAlignment value="Right"/>
+	<DecimalPlace value="0"/>
+  </Label>
+   <!--212-->
+   <Label minvisible="" maxvisible="">
+    <FontSize value="10.0"/>
+    <FontColor value="255,255,255,255"/>
+    <ForeColor value="0,0,0,255"/>
+    <BackColor value="0,0,0,160"/>
+    <FontFamily value="arial.ttf"/>
+    <Rotation value="0"/>
+    <FieldHint value="17"/>
+    <Offset value="20,45"/>
+    <InvalidValue value="9999"/>
+	<Enable value="False"/>
+	<DecimalPlace value="0"/>
+  </Label>  
+   <!--1208-->
+   <Label minvisible="" maxvisible="">
+    <FontSize value="10.0"/>
+    <FontColor value="255,255,255,255"/>
+    <ForeColor value="0,0,0,255"/>
+    <BackColor value="0,0,0,160"/>
+    <FontFamily value="arial.ttf"/>
+    <Rotation value="0"/>
+    <FieldHint value="18"/>
+    <Offset value="20,45"/>
+    <InvalidValue value="9999"/>
+	<Enable value="False"/>
+	<DecimalPlace value="0"/>
+  </Label>  
+   <!--602-->
+   <Label minvisible="" maxvisible="">
+    <FontSize value="10.0"/>
+    <FontColor value="255,255,255,255"/>
+    <ForeColor value="0,0,0,255"/>
+    <BackColor value="0,0,0,160"/>
+    <FontFamily value="arial.ttf"/>
+    <Rotation value="0"/>
+    <FieldHint value="19"/>
+    <Offset value="20,45"/>
+    <InvalidValue value="9999"/>
+	<Enable value="False"/>
+	<DecimalPlace value="0"/>
+  </Label>  
+   <!--209 2分钟平均风向、211 2分钟平均风速-->
+   <Label minvisible="" maxvisible="">
+    <FontSize value="24.0"/>
+    <FontColor value="255,255,0,255"/>
+    <ForeColor value="255,255,255,255"/>
+    <BackColor value="60,20,220,160"/>
+    <FontFamily value="res:wind.ttf"/>
+    <Rotation value="20" dynamic="true"/>
+    <FieldHint value="23"/>
+	<SymbolCode value="23" dynamic="true"/>
+    <Offset value="6,-6"/>
+	<Enable value="True"/>
+    <InvalidValue value="9999"/>
+  </Label>  
+   <!--607 24小时变温-->
+   <Label minvisible="" maxvisible="">
+    <FontSize value="10.0"/>
+    <FontColor value="255,255,255,255"/>
+    <ForeColor value="0,0,0,255"/>
+    <BackColor value="60,20,220,160"/>
+    <FontFamily value="arial.ttf"/>
+    <Rotation value="0"/>
+    <FieldHint value="21"/>
+    <Offset value="-10,-30"/>
+    <InvalidValue value="9999"/>
+	<Enable value="True"/>
+	<HorizontalAlignment value="Right"/>
+	<DecimalPlace value="0"/>
+  </Label> 
+   <!--210-->
+   <Label minvisible="" maxvisible="">
+    <FontSize value="10.0"/>
+    <FontColor value="255,255,255,255"/>
+    <ForeColor value="0,0,0,255"/>
+    <BackColor value="0,0,0,160"/>
+    <FontFamily value="arial.ttf"/>
+    <Rotation value="0"/>
+    <FieldHint value="22"/>
+    <Offset value="20,45"/>
+    <InvalidValue value="9999"/>
+	<Enable value="False"/>
+	<DecimalPlace value="0"/>
+  </Label>
+   <!--ID,区站号-->
+   <Label minvisible="" maxvisible="">
+    <FontSize value="10.0"/>
+    <FontColor value="255,255,255,255"/>
+    <ForeColor value="0,0,0,255"/>
+    <BackColor value="0,0,0,160"/>
+    <FontFamily value="arial.ttf"/>
+    <Rotation value="0"/>
+    <FieldHint value="24"/>
+    <Offset value="20,45"/>
+    <InvalidValue value="9999"/>
+	<Enable value="True"/>
+	<DecimalPlace value="0"/>
+  </Label>
+</FeatureStyle>

@@ -1,0 +1,6 @@
+2026-07-02 Debug ------------Booting start!--------------------
+2026-07-02 Debug configure container.
+2026-07-02 Debug Initialize shell...
+2026-07-02 Debug Initialize modules...
+2026-07-02 Debug ------------Booting finished!--------------------
+2026-07-02 Fatal Unhandled Exception caught

@@ -1,0 +1,3 @@
+diamond 10  2
+Z:/diamond/convection/output/cape .012 4
+

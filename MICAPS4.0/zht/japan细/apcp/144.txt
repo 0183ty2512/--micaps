@@ -1,0 +1,2 @@
+diamond 10 2
+\japan_thin\APCP\0\  *.156 3 RAIN\Grid_rain24

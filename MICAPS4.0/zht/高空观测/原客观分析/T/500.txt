@@ -1,0 +1,5 @@
+diamond 10  1
+/history/t500/  .000 3
+        
+
+

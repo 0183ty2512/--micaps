@@ -1,0 +1,159 @@
+2016-06-01 Debug ------------Booting start!--------------------
+2016-06-01 Debug configure container.
+2016-06-01 Debug Initialize shell...
+2016-06-01 Debug Initialize modules...
+2016-06-01 Debug Loading module GISMap...
+2016-06-01 Debug Module GISMap loaded, elapsed 374 ms
+2016-06-01 Debug Loading module ToolBox...
+2016-06-01 Debug Module ToolBox loaded, elapsed 15 ms
+2016-06-01 Debug Loading module RadarS...
+2016-06-01 Debug Module RadarS loaded, elapsed 8 ms
+2016-06-01 Debug Loading module EnsembleForecast...
+2016-06-01 Debug Module EnsembleForecast loaded, elapsed 844 ms
+2016-06-01 Debug Loading module DataProperty...
+2016-06-01 Debug Module DataProperty loaded, elapsed 4 ms
+2016-06-01 Debug Loading module EarthDistance...
+2016-06-01 Debug Module EarthDistance loaded, elapsed 6 ms
+2016-06-01 Debug Loading module ModeSection...
+2016-06-01 Debug Module ModeSection loaded, elapsed 7 ms
+2016-06-01 Debug Loading module Tlogp...
+2016-06-01 Debug Module Tlogp loaded, elapsed 12 ms
+2016-06-01 Debug Loading module MICAPSDataChart...
+2016-06-01 Debug Module MICAPSDataChart loaded, elapsed 54 ms
+2016-06-01 Debug Loading module ModeDataProcessor...
+2016-06-01 Debug Module ModeDataProcessor loaded, elapsed 8 ms
+2016-06-01 Debug Loading module CumulativeRainfall...
+2016-06-01 Debug Module CumulativeRainfall loaded, elapsed 7 ms
+2016-06-01 Debug Loading module Diamond8ToolBox...
+2016-06-01 Debug Module Diamond8ToolBox loaded, elapsed 3 ms
+2016-06-01 Debug Loading module ImageGenerator...
+2016-06-01 Debug Module ImageGenerator loaded, elapsed 7 ms
+2016-06-01 Debug Loading module DataRetrieval...
+2016-06-01 Debug Module DataRetrieval loaded, elapsed 7 ms
+2016-06-01 Debug Loading module Timeline...
+2016-06-01 Debug Module Timeline loaded, elapsed 7 ms
+2016-06-01 Debug Loading module WeatherBriefing...
+2016-06-01 Debug Module WeatherBriefing loaded, elapsed 4 ms
+2016-06-01 Debug ------------Booting finished!--------------------
+2016-06-01 Debug loading map layers...
+2016-06-01 Debug Begin loading file and rendering layer 大陆边界
+2016-06-01 Debug End loading and rendering layer 大陆边界, elapsed 13 ms
+2016-06-01 Debug Begin loading file and rendering layer 省界
+2016-06-01 Debug End loading and rendering layer 省界, elapsed 16 ms
+2016-06-01 Debug Begin loading file and rendering layer 亚洲
+2016-06-01 Debug End loading and rendering layer 亚洲, elapsed 3 ms
+2016-06-01 Debug Begin loading file and rendering layer 国际湖泊
+2016-06-01 Debug End loading and rendering layer 国际湖泊, elapsed 0 ms
+2016-06-01 Debug Begin loading file and rendering layer 湖泊
+2016-06-01 Debug End loading and rendering layer 湖泊, elapsed 1 ms
+2016-06-01 Debug Begin loading file and rendering layer 黄河
+2016-06-01 Debug End loading and rendering layer 黄河, elapsed 1 ms
+2016-06-01 Debug Begin loading file and rendering layer 长江
+2016-06-01 Debug End loading and rendering layer 长江, elapsed 0 ms
+2016-06-01 Debug Begin loading file and rendering layer 金沙江
+2016-06-01 Debug End loading and rendering layer 金沙江, elapsed 0 ms
+2016-06-01 Debug Begin loading file and rendering layer 通天河沱沱河(玛曲)
+2016-06-01 Debug End loading and rendering layer 通天河沱沱河(玛曲), elapsed 0 ms
+2016-06-01 Debug Begin loading file and rendering layer 淮河
+2016-06-01 Debug End loading and rendering layer 淮河, elapsed 0 ms
+2016-06-01 Debug Begin loading file and rendering layer 中国国界
+2016-06-01 Debug End loading and rendering layer 中国国界, elapsed 4 ms
+2016-06-01 Debug load map layers completed!
+2016-06-01 Debug Begin loading file and rendering layer 交互图层
+2016-06-01 Debug End loading and rendering layer 交互图层, elapsed 8 ms
+2016-06-01 Debug Begin loading file and rendering layer 交互图层
+2016-06-01 Debug End loading and rendering layer 交互图层, elapsed 0 ms
+2016-06-01 Info  all shaders compiled successfully!
+2016-06-01 Info  shader program linked successfully!
+2016-06-01 Debug Loading module MicapsDataBinding...
+2016-06-01 Debug Module MicapsDataBinding loaded, elapsed 6 ms
+2016-06-01 Debug Loading module Typhoon...
+2016-06-01 Debug Module Typhoon loaded, elapsed 5 ms
+2016-06-01 Debug Start test file format g:/micaps/combine2/泛华南遥测站/00_遥测站填图（小时）.ZHT, Diamond14DataBinding
+2016-06-01 Debug End test file format g:/micaps/combine2/泛华南遥测站/00_遥测站填图（小时）.ZHT, elapsed 6 ms
+2016-06-01 Debug Start test file format g:/micaps/combine2/泛华南遥测站/00_遥测站填图（小时）.ZHT, RadarDataBinding
+2016-06-01 Debug End test file format g:/micaps/combine2/泛华南遥测站/00_遥测站填图（小时）.ZHT, elapsed 1 ms
+2016-06-01 Debug Start test file format g:/micaps/combine2/泛华南遥测站/00_遥测站填图（小时）.ZHT, EnsembleForecastDataBinding
+2016-06-01 Debug End test file format g:/micaps/combine2/泛华南遥测站/00_遥测站填图（小时）.ZHT, elapsed 0 ms
+2016-06-01 Debug Start test file format g:/micaps/combine2/泛华南遥测站/00_遥测站填图（小时）.ZHT, MicapsDataBinding
+2016-06-01 Debug End test file format g:/micaps/combine2/泛华南遥测站/00_遥测站填图（小时）.ZHT, elapsed 1 ms
+2016-06-01 Debug Start create layer for file g:/micaps/combine2/泛华南遥测站/00_遥测站填图（小时）.ZHT
+2016-06-01 Debug Find configuration node dbPSouth/PLOT/plot-h failed, rollback using raw file system api
+2016-06-01 Debug Start test file format g:/micaps/dbPSouth/PLOT/plot-h/16053115.000, Diamond14DataBinding
+2016-06-01 Debug End test file format g:/micaps/dbPSouth/PLOT/plot-h/16053115.000, elapsed 9 ms
+2016-06-01 Debug Start test file format g:/micaps/dbPSouth/PLOT/plot-h/16053115.000, RadarDataBinding
+2016-06-01 Debug End test file format g:/micaps/dbPSouth/PLOT/plot-h/16053115.000, elapsed 0 ms
+2016-06-01 Debug Start test file format g:/micaps/dbPSouth/PLOT/plot-h/16053115.000, EnsembleForecastDataBinding
+2016-06-01 Debug End test file format g:/micaps/dbPSouth/PLOT/plot-h/16053115.000, elapsed 0 ms
+2016-06-01 Debug Start test file format g:/micaps/dbPSouth/PLOT/plot-h/16053115.000, MicapsDataBinding
+2016-06-01 Debug End test file format g:/micaps/dbPSouth/PLOT/plot-h/16053115.000, elapsed 1 ms
+2016-06-01 Debug Start create layer for file g:/micaps/dbPSouth/PLOT/plot-h/16053115.000
+2016-06-01 Debug Find configuration node dbPSouth/PLOT/plot-h failed, rollback using raw file system api
+2016-06-01 Debug Open layer 16053115.000, with style key Station/Diamond1
+2016-06-01 Debug End create layer for file g:/micaps/dbPSouth/PLOT/plot-h/16053115.000, elapsed 94 ms
+2016-06-01 Debug User opened file:g:/micaps/dbPSouth/PLOT/plot-h/16053115.000, through zht file: g:/micaps/combine2/泛华南遥测站/00_遥测站填图（小时）.ZHT
+2016-06-01 Debug End create layer for file g:/micaps/combine2/泛华南遥测站/00_遥测站填图（小时）.ZHT, elapsed 188 ms
+2016-06-01 Debug Begin loading file and rendering layer 16053115.000
+2016-06-01 Debug End loading and rendering layer 2016年05月31日15时泛华南遥测站地面填图, elapsed 102 ms
+2016-06-01 Debug Start test file format g:/micaps/combine2/全国遥测站/00_遥测站填图（小时）.ZHT, Diamond14DataBinding
+2016-06-01 Debug End test file format g:/micaps/combine2/全国遥测站/00_遥测站填图（小时）.ZHT, elapsed 6 ms
+2016-06-01 Debug Start test file format g:/micaps/combine2/全国遥测站/00_遥测站填图（小时）.ZHT, RadarDataBinding
+2016-06-01 Debug End test file format g:/micaps/combine2/全国遥测站/00_遥测站填图（小时）.ZHT, elapsed 1 ms
+2016-06-01 Debug Start test file format g:/micaps/combine2/全国遥测站/00_遥测站填图（小时）.ZHT, EnsembleForecastDataBinding
+2016-06-01 Debug End test file format g:/micaps/combine2/全国遥测站/00_遥测站填图（小时）.ZHT, elapsed 0 ms
+2016-06-01 Debug Start test file format g:/micaps/combine2/全国遥测站/00_遥测站填图（小时）.ZHT, MicapsDataBinding
+2016-06-01 Debug End test file format g:/micaps/combine2/全国遥测站/00_遥测站填图（小时）.ZHT, elapsed 0 ms
+2016-06-01 Debug Start create layer for file g:/micaps/combine2/全国遥测站/00_遥测站填图（小时）.ZHT
+2016-06-01 Debug Find configuration node dbyaoce/PLOT/plot-h failed, rollback using raw file system api
+2016-06-01 Debug Start test file format g:/micaps/dbyaoce/PLOT/plot-h/16060116.000, Diamond14DataBinding
+2016-06-01 Debug End test file format g:/micaps/dbyaoce/PLOT/plot-h/16060116.000, elapsed 36 ms
+2016-06-01 Debug Start test file format g:/micaps/dbyaoce/PLOT/plot-h/16060116.000, RadarDataBinding
+2016-06-01 Debug End test file format g:/micaps/dbyaoce/PLOT/plot-h/16060116.000, elapsed 1 ms
+2016-06-01 Debug Start test file format g:/micaps/dbyaoce/PLOT/plot-h/16060116.000, EnsembleForecastDataBinding
+2016-06-01 Debug End test file format g:/micaps/dbyaoce/PLOT/plot-h/16060116.000, elapsed 0 ms
+2016-06-01 Debug Start test file format g:/micaps/dbyaoce/PLOT/plot-h/16060116.000, MicapsDataBinding
+2016-06-01 Debug End test file format g:/micaps/dbyaoce/PLOT/plot-h/16060116.000, elapsed 11 ms
+2016-06-01 Debug Start create layer for file g:/micaps/dbyaoce/PLOT/plot-h/16060116.000
+2016-06-01 Debug Find configuration node dbyaoce/PLOT/plot-h failed, rollback using raw file system api
+2016-06-01 Debug Open layer 16060116.000, with style key Station/Diamond1
+2016-06-01 Debug End create layer for file g:/micaps/dbyaoce/PLOT/plot-h/16060116.000, elapsed 4 ms
+2016-06-01 Debug User opened file:g:/micaps/dbyaoce/PLOT/plot-h/16060116.000, through zht file: g:/micaps/combine2/全国遥测站/00_遥测站填图（小时）.ZHT
+2016-06-01 Debug End create layer for file g:/micaps/combine2/全国遥测站/00_遥测站填图（小时）.ZHT, elapsed 491 ms
+2016-06-01 Debug Begin loading file and rendering layer 16060116.000
+2016-06-01 Debug End loading and rendering layer 2016年06月01日16时全国遥测站地面填图, elapsed 81 ms
+2016-06-01 Debug Start test file format g:/micaps/combine2/泛华南自动站/00_自动站逐N分钟填图.zht, Diamond14DataBinding
+2016-06-01 Debug End test file format g:/micaps/combine2/泛华南自动站/00_自动站逐N分钟填图.zht, elapsed 5 ms
+2016-06-01 Debug Start test file format g:/micaps/combine2/泛华南自动站/00_自动站逐N分钟填图.zht, RadarDataBinding
+2016-06-01 Debug End test file format g:/micaps/combine2/泛华南自动站/00_自动站逐N分钟填图.zht, elapsed 1 ms
+2016-06-01 Debug Start test file format g:/micaps/combine2/泛华南自动站/00_自动站逐N分钟填图.zht, EnsembleForecastDataBinding
+2016-06-01 Debug End test file format g:/micaps/combine2/泛华南自动站/00_自动站逐N分钟填图.zht, elapsed 0 ms
+2016-06-01 Debug Start test file format g:/micaps/combine2/泛华南自动站/00_自动站逐N分钟填图.zht, MicapsDataBinding
+2016-06-01 Debug End test file format g:/micaps/combine2/泛华南自动站/00_自动站逐N分钟填图.zht, elapsed 0 ms
+2016-06-01 Debug Start create layer for file g:/micaps/combine2/泛华南自动站/00_自动站逐N分钟填图.zht
+2016-06-01 Debug Find configuration node dbaws/PLOT/plot-m failed, rollback using raw file system api
+2016-06-01 Debug Start test file format g:/micaps/dbaws/PLOT/plot-m/1606011655.000, Diamond14DataBinding
+2016-06-01 Debug End test file format g:/micaps/dbaws/PLOT/plot-m/1606011655.000, elapsed 3 ms
+2016-06-01 Debug Start test file format g:/micaps/dbaws/PLOT/plot-m/1606011655.000, RadarDataBinding
+2016-06-01 Debug End test file format g:/micaps/dbaws/PLOT/plot-m/1606011655.000, elapsed 0 ms
+2016-06-01 Debug Start test file format g:/micaps/dbaws/PLOT/plot-m/1606011655.000, EnsembleForecastDataBinding
+2016-06-01 Debug End test file format g:/micaps/dbaws/PLOT/plot-m/1606011655.000, elapsed 0 ms
+2016-06-01 Debug Start test file format g:/micaps/dbaws/PLOT/plot-m/1606011655.000, MicapsDataBinding
+2016-06-01 Debug End test file format g:/micaps/dbaws/PLOT/plot-m/1606011655.000, elapsed 0 ms
+2016-06-01 Debug Start create layer for file g:/micaps/dbaws/PLOT/plot-m/1606011655.000
+2016-06-01 Debug Find configuration node dbaws/PLOT/plot-m failed, rollback using raw file system api
+2016-06-01 Debug Open layer 1606011655.000, with style key Station/AutoStation
+2016-06-01 Debug End create layer for file g:/micaps/dbaws/PLOT/plot-m/1606011655.000, elapsed 17 ms
+2016-06-01 Debug User opened file:g:/micaps/dbaws/PLOT/plot-m/1606011655.000, through zht file: g:/micaps/combine2/泛华南自动站/00_自动站逐N分钟填图.zht
+2016-06-01 Debug End create layer for file g:/micaps/combine2/泛华南自动站/00_自动站逐N分钟填图.zht, elapsed 20924 ms
+2016-06-01 Debug Begin loading file and rendering layer 1606011655.000
+2016-06-01 Debug End loading and rendering layer 2016年06月01日16时55分自动站分钟数据填图, elapsed 40 ms
+2016-06-01 Debug Find configuration node dbaws/PLOT/plot-m failed, rollback using raw file system api
+2016-06-01 Debug Begin loading file and rendering layer 2016年06月01日16时55分自动站分钟数据填图
+2016-06-01 Debug End loading and rendering layer 2016年06月01日16时53分自动站分钟数据填图, elapsed 4 ms
+2016-06-01 Debug Find configuration node dbaws/PLOT/plot-m failed, rollback using raw file system api
+2016-06-01 Debug Begin loading file and rendering layer 2016年06月01日16时53分自动站分钟数据填图
+2016-06-01 Debug End loading and rendering layer 2016年06月01日16时51分自动站分钟数据填图, elapsed 4 ms
+2016-06-01 Debug Find configuration node dbaws/PLOT/plot-m failed, rollback using raw file system api
+2016-06-01 Debug Begin loading file and rendering layer 2016年06月01日16时51分自动站分钟数据填图
+2016-06-01 Debug End loading and rendering layer 2016年06月01日16时50分自动站分钟数据填图, elapsed 142 ms
+2016-06-01 Debug map 地图0 closed

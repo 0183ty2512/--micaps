@@ -1,0 +1,39 @@
+﻿<FeatureStyle>
+  <!--relationship defines whether geometry, labels or symbols are required to render?-->
+  <!--Geometry, Labels, Symbol>-->
+  <Relationship value="Geometry|Labels"/>
+  <!--minvisible and maxvisible are optional,  if style either don't have minvisible and maxvisible,
+or their value are emtpy, minvisible's default value=0.0 maxvisible's default value=positive infinite-->
+  <Geometry minvisible="">
+    <!--Format in BGRA-->
+    <FillColor value="255,100,200,255"/>
+    <PointSize value="5.0"/>
+    <LineColor value="255,100,200,255"/>
+    <LineWidth value="1.0"/>
+    <!--Solid,Dash,Dot,DashDot,DashDotDot-->
+    <LineType value="Solid"/>
+  </Geometry>
+  <!--A feature style can have only one symbol, multi-symbols can be defined here,
+  but only first one will be used-->
+  <Symbol minvisible="" maxvisible="">
+    <File value="images\star.png"/>
+    <!--width and height in world units, default value is 16 * 16 if value are empty-->
+    <Width value=""/>
+    <Height value=""/>
+    <!--Rotation angle in degree-->
+    <Rotation value="0"/>
+  </Symbol>  
+  <Label minvisible="" maxvisible="">
+    <FontSize value="8.0"/>
+    <FontColor value="200,100,255,255"/>
+    <ForeColor value="200,100,255,255"/>
+    <BackColor value="0,0,0,160"/>
+    <FontFamily value="Simsun.ttc"/>
+    <Rotation value="0"/>
+    <FieldHint value="0"/>
+    <Offset value="10,25"/>
+    <InvalidValue value="9999"/>
+	<Enable value="true"/>
+	<DecimalPlace value="-1"/>
+  </Label> 
+</FeatureStyle>

@@ -1,0 +1,15 @@
+diamond 10  14
+z:/diamond/zaihk/ .036 8
+z:/data/edzwrr/edzw122/ .048 4
+z:/data/t213-2/pressure/ .024 4
+z:/data/t213-2/height/500/ .024 4
+z:/data/japan/rain/rain122/ .048 4
+z:/data/t213/rain12/ .036 4
+z:/data/surface/plot/ .000 1
+z:/data/t213-2/wind/850/ .024 2
+z:/data/t213-2/wind/700/ .024 2
+z:/diamond/cloud/ir/l/ .000 13
+z:/data/japan/rain/rain121/ .048 3
+z:/data/edzwrr/edzw121/ .048 3
+z:/data/chdp/chd/rain_12/ .060 3
+

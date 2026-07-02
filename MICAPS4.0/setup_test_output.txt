@@ -1,0 +1,8 @@
+Microsoft Windows [版本 10.0.26200.8655]
+(c) Microsoft Corporation。保留所有权利。
+
+D:\桌面文件存放\天气学分析\MICAPS4.0\MICAPS4.0>N
+'N' 不是内部或外部命令，也不是可运行的程序
+或批处理文件。
+
+D:\桌面文件存放\天气学分析\MICAPS4.0\MICAPS4.0>

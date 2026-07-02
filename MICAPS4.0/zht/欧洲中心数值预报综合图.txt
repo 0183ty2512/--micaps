@@ -1,0 +1,4 @@
+diamond 10  3
+z:/data/newecmwf/h500/ .000 4
+z:/data/newecmwf/h1000/ .000 4
+z:/data/newecmwf/w851/ .000 2

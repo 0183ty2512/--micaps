@@ -1,0 +1,84 @@
+<FeatureStyle>
+  <!--relationship defines whether geometry, labels or symbols are required to render?-->
+   <!--Geometry, Labels, Symbol, you can combine these flags with |-->
+  <Relationship value="Geometry"/>
+  <!--minvisible and maxvisible are optional,  if style either don't have minvisible and maxvisible,
+or their value are emtpy, minvisible's default value=0.0 maxvisible's default value=positive infinite-->
+  <Geometry minvisible="" maxvisible="">
+    <!--Format in RGBA-->
+    <FillColor value="240,243,244,255"/>
+    <PointSize value="4.0"/>
+    <!--<LineColor value="103,103,103,255"/>-->
+    <LineColor value="255,192,203,255"/>
+    <LineWidth value="1.2"/>
+    <!--Solid,Dash,Dot,DashDot,DashDotDot-->
+    <LineType value="Solid"/>
+    <LoopFill value="false"/>
+    <!--used for filling polygons looply-->
+    <LoopColor>
+      <Color value="240,243,244,255"/>
+      <Color value="231,243,244,255"/>
+      <Color value="214,222,244,255"/>
+    </LoopColor>
+  </Geometry>
+  <!--A feature style can have only one symbol, multi-symbols can be defined here,
+  but only first one will be used-->
+  <Symbol minvisible="" maxvisible="">
+    <File value="images\star.png"/>
+    <!--width and height in world units, default value is 16 * 16 if value are empty-->
+    <Width value=""/>
+    <Height value=""/>
+    <!--Rotation angle in degree-->
+    <Rotation value="0"/>
+  </Symbol>
+  <Label minvisible="" maxvisible="">
+    <FontSize value="8.0"/>
+    <FontColor value="248,248,255,255"/>
+    <ForeColor value="0,0,0,255"/>
+    <BackColor value="60,20,220,160"/>
+    <FontFamily value="simsun.ttc"/>
+    <Rotation value="0"/>
+    <FieldHint value="0"/>
+    <Offset value="0,0"/>
+  </Label>
+  <Label minvisible="" maxvisible="">
+    <FontSize value="8.0"/>
+    <FontColor value="248,248,255,255"/>
+    <ForeColor value="0,0,0,255"/>
+    <BackColor value="60,20,220,160"/>
+    <FontFamily value="simsun.ttc"/>
+    <Rotation value="0"/>
+    <FieldHint value="1"/>
+    <Offset value="0,0"/>
+  </Label>
+  <Label minvisible="" maxvisible="">
+    <FontSize value="8.0"/>
+    <FontColor value="248,248,255,255"/>
+    <ForeColor value="0,0,0,255"/>
+    <BackColor value="60,20,220,160"/>
+    <FontFamily value="simsun.ttc"/>
+    <Rotation value="0"/>
+    <FieldHint value="2"/>
+    <Offset value="0,0"/>
+  </Label>
+  <Label minvisible="" maxvisible="">
+    <FontSize value="8.0"/>
+    <FontColor value="248,248,255,255"/>
+    <ForeColor value="0,0,0,255"/>
+    <BackColor value="60,20,220,160"/>
+    <FontFamily value="simsun.ttc"/>
+    <Rotation value="0"/>
+    <FieldHint value="3"/>
+    <Offset value="0,0"/>
+  </Label>
+  <Label minvisible="" maxvisible="">
+    <FontSize value="8.0"/>
+    <FontColor value="248,248,255,255"/>
+    <ForeColor value="0,0,0,255"/>
+    <BackColor value="60,20,220,160"/>
+    <FontFamily value="simsun.ttc"/>
+    <Rotation value="0"/>
+    <FieldHint value="5"/>
+    <Offset value="0,0"/>
+  </Label>
+</FeatureStyle>

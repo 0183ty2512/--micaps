@@ -1,0 +1,4 @@
+diamond 10  1
+/surface/tg-p/ .000 3
+         
+

@@ -1,0 +1,2 @@
+diamond 10  1
+\Satellite\Numerical\CLC *.* 13

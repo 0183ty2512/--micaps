@@ -1,0 +1,5 @@
+diamond 10  1
+/physic/tt_adv/100/  .000 3
+        
+
+

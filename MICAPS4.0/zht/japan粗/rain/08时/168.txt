@@ -1,0 +1,4 @@
+diamond 10 2
+\japan\rain-p\999\  *08.168 3
+\japan\rain-p\999\  *08.168 4
+

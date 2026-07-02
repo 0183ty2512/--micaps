@@ -1,0 +1,10 @@
+<dotnetbarlayout version="6" zorder=",,,">
+  <bars>
+    <bar name="m4.menuBar" dockline="0" layout="0" dockoffset="0" state="2" dockside="3" visible="true" />
+    <bar name="map system bar0" dockline="1" layout="0" dockoffset="0" state="2" dockside="3" visible="true" />
+    <bar name="ToolboxBar" dockline="1" layout="0" dockoffset="631" state="2" dockside="3" fpos="651,99,172,66" visible="true" />
+    <bar name="CustomModuleBar" dockline="0" layout="0" dockoffset="24" state="2" dockside="4" fpos="351,1130,566,66" visible="true" />
+    <bar name="gismap.toolbar" dockline="0" layout="0" dockoffset="13" state="2" dockside="1" fpos="-17,157,299,66" visible="true" />
+    <bar name="navigation.toolbar" dockline="0" layout="0" dockoffset="97" state="2" dockside="2" fpos="1781,178,315,66" visible="true" />
+  </bars>
+</dotnetbarlayout>

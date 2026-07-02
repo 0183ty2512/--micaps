@@ -1,0 +1,6 @@
+diamond 10  3
+\high\plot\500\ .000 2
+\high\height\500\ .000 14
+\high\temper\500\ .000 14
+
+

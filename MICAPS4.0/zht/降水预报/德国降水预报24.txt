@@ -1,0 +1,3 @@
+micaps3 10 2
+z:\data\edzwrr\edzw01 *.024 4
+z:\data\edzwrr\edzw00 *.024 3

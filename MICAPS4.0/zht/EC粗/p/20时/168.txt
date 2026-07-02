@@ -1,0 +1,2 @@
+diamond 10 2
+\ecmwf\pressure\999\ *20.168 4

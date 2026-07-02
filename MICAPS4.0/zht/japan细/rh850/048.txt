@@ -1,0 +1,3 @@
+diamond 10 2
+\japan_thin\RH\850   *.048 4
+

@@ -1,0 +1,2 @@
+diamond 10  1
+z:/data/surface/atmos/AQI/aqi/ *.000 3

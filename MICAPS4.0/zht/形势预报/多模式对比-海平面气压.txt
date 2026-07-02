@@ -1,0 +1,6 @@
+micaps3 10 5
+\t213\pressure *.024  4
+\t639\pressure *.024 4
+\ecmwf\h1000 *.024 4
+\germany\pressure *.024 4
+\japan\pressure *.024 4

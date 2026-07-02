@@ -1,0 +1,256 @@
+2016-06-01 Debug ------------Booting start!--------------------
+2016-06-01 Debug configure container.
+2016-06-01 Debug Initialize shell...
+2016-06-01 Debug Initialize modules...
+2016-06-01 Debug Loading module GISMap...
+2016-06-01 Debug Module GISMap loaded, elapsed 353 ms
+2016-06-01 Debug Loading module ToolBox...
+2016-06-01 Debug Module ToolBox loaded, elapsed 15 ms
+2016-06-01 Debug Loading module RadarS...
+2016-06-01 Debug Module RadarS loaded, elapsed 8 ms
+2016-06-01 Debug Loading module EnsembleForecast...
+2016-06-01 Debug Module EnsembleForecast loaded, elapsed 839 ms
+2016-06-01 Debug Loading module DataProperty...
+2016-06-01 Debug Module DataProperty loaded, elapsed 4 ms
+2016-06-01 Debug Loading module EarthDistance...
+2016-06-01 Debug Module EarthDistance loaded, elapsed 7 ms
+2016-06-01 Debug Loading module ModeSection...
+2016-06-01 Debug Module ModeSection loaded, elapsed 7 ms
+2016-06-01 Debug Loading module Tlogp...
+2016-06-01 Debug Module Tlogp loaded, elapsed 12 ms
+2016-06-01 Debug Loading module MICAPSDataChart...
+2016-06-01 Debug Module MICAPSDataChart loaded, elapsed 54 ms
+2016-06-01 Debug Loading module ModeDataProcessor...
+2016-06-01 Debug Module ModeDataProcessor loaded, elapsed 8 ms
+2016-06-01 Debug Loading module CumulativeRainfall...
+2016-06-01 Debug Module CumulativeRainfall loaded, elapsed 7 ms
+2016-06-01 Debug Loading module Diamond8ToolBox...
+2016-06-01 Debug Module Diamond8ToolBox loaded, elapsed 2 ms
+2016-06-01 Debug Loading module ImageGenerator...
+2016-06-01 Debug Module ImageGenerator loaded, elapsed 7 ms
+2016-06-01 Debug Loading module DataRetrieval...
+2016-06-01 Debug Module DataRetrieval loaded, elapsed 7 ms
+2016-06-01 Debug Loading module Timeline...
+2016-06-01 Debug Module Timeline loaded, elapsed 7 ms
+2016-06-01 Debug Loading module WeatherBriefing...
+2016-06-01 Debug Module WeatherBriefing loaded, elapsed 4 ms
+2016-06-01 Debug ------------Booting finished!--------------------
+2016-06-01 Debug loading map layers...
+2016-06-01 Debug Begin loading file and rendering layer 大陆边界
+2016-06-01 Debug End loading and rendering layer 大陆边界, elapsed 14 ms
+2016-06-01 Debug Begin loading file and rendering layer 省界
+2016-06-01 Debug End loading and rendering layer 省界, elapsed 15 ms
+2016-06-01 Debug Begin loading file and rendering layer 亚洲
+2016-06-01 Debug End loading and rendering layer 亚洲, elapsed 3 ms
+2016-06-01 Debug Begin loading file and rendering layer 国际湖泊
+2016-06-01 Debug End loading and rendering layer 国际湖泊, elapsed 0 ms
+2016-06-01 Debug Begin loading file and rendering layer 湖泊
+2016-06-01 Debug End loading and rendering layer 湖泊, elapsed 1 ms
+2016-06-01 Debug Begin loading file and rendering layer 黄河
+2016-06-01 Debug End loading and rendering layer 黄河, elapsed 1 ms
+2016-06-01 Debug Begin loading file and rendering layer 长江
+2016-06-01 Debug End loading and rendering layer 长江, elapsed 0 ms
+2016-06-01 Debug Begin loading file and rendering layer 金沙江
+2016-06-01 Debug End loading and rendering layer 金沙江, elapsed 0 ms
+2016-06-01 Debug Begin loading file and rendering layer 通天河沱沱河(玛曲)
+2016-06-01 Debug End loading and rendering layer 通天河沱沱河(玛曲), elapsed 0 ms
+2016-06-01 Debug Begin loading file and rendering layer 淮河
+2016-06-01 Debug End loading and rendering layer 淮河, elapsed 0 ms
+2016-06-01 Debug Begin loading file and rendering layer 中国国界
+2016-06-01 Debug End loading and rendering layer 中国国界, elapsed 5 ms
+2016-06-01 Debug load map layers completed!
+2016-06-01 Debug Begin loading file and rendering layer 交互图层
+2016-06-01 Debug End loading and rendering layer 交互图层, elapsed 8 ms
+2016-06-01 Debug Begin loading file and rendering layer 交互图层
+2016-06-01 Debug End loading and rendering layer 交互图层, elapsed 0 ms
+2016-06-01 Info  all shaders compiled successfully!
+2016-06-01 Info  shader program linked successfully!
+2016-06-01 Debug Begin loading file and rendering layer tlnp_stations
+2016-06-01 Debug End loading and rendering layer 模式探空基础站点图层, elapsed 691 ms
+2016-06-01 Debug Loading module MicapsDataBinding...
+2016-06-01 Debug Module MicapsDataBinding loaded, elapsed 6 ms
+2016-06-01 Debug Loading module Typhoon...
+2016-06-01 Debug Module Typhoon loaded, elapsed 6 ms
+2016-06-01 Debug Start test file format D:/MICAPS4.0/zht/fax/jfufe502.txt, Diamond14DataBinding
+2016-06-01 Debug End test file format D:/MICAPS4.0/zht/fax/jfufe502.txt, elapsed 20 ms
+2016-06-01 Debug Start test file format D:/MICAPS4.0/zht/fax/jfufe502.txt, RadarDataBinding
+2016-06-01 Debug End test file format D:/MICAPS4.0/zht/fax/jfufe502.txt, elapsed 1 ms
+2016-06-01 Debug Start test file format D:/MICAPS4.0/zht/fax/jfufe502.txt, EnsembleForecastDataBinding
+2016-06-01 Debug End test file format D:/MICAPS4.0/zht/fax/jfufe502.txt, elapsed 0 ms
+2016-06-01 Debug Start test file format D:/MICAPS4.0/zht/fax/jfufe502.txt, MicapsDataBinding
+2016-06-01 Debug End test file format D:/MICAPS4.0/zht/fax/jfufe502.txt, elapsed 1 ms
+2016-06-01 Debug Start create layer for file D:/MICAPS4.0/zht/fax/jfufe502.txt
+2016-06-01 Debug Find configuration node fax/japan/ failed, rollback using raw file system api
+2016-06-01 Debug End create layer for file D:/MICAPS4.0/zht/fax/jfufe502.txt, elapsed 29 ms
+2016-06-01 Debug Start test file format D:/MICAPS4.0/zht/其他观测/闪电定位.txt, Diamond14DataBinding
+2016-06-01 Debug End test file format D:/MICAPS4.0/zht/其他观测/闪电定位.txt, elapsed 1 ms
+2016-06-01 Debug Start test file format D:/MICAPS4.0/zht/其他观测/闪电定位.txt, RadarDataBinding
+2016-06-01 Debug End test file format D:/MICAPS4.0/zht/其他观测/闪电定位.txt, elapsed 1 ms
+2016-06-01 Debug Start test file format D:/MICAPS4.0/zht/其他观测/闪电定位.txt, EnsembleForecastDataBinding
+2016-06-01 Debug End test file format D:/MICAPS4.0/zht/其他观测/闪电定位.txt, elapsed 0 ms
+2016-06-01 Debug Start test file format D:/MICAPS4.0/zht/其他观测/闪电定位.txt, MicapsDataBinding
+2016-06-01 Debug End test file format D:/MICAPS4.0/zht/其他观测/闪电定位.txt, elapsed 0 ms
+2016-06-01 Debug Start create layer for file D:/MICAPS4.0/zht/其他观测/闪电定位.txt
+2016-06-01 Debug Find file in repo samba failed!, try next repository...
+2016-06-01 Debug Find file in repo samba2 failed!, try next repository...
+2016-06-01 Debug Find file in repo sav failed!, try next repository...
+2016-06-01 Debug End create layer for file D:/MICAPS4.0/zht/其他观测/闪电定位.txt, elapsed 8 ms
+2016-06-01 Debug Start test file format D:/MICAPS4.0/zht/模式降水预报产品/japan.txt, Diamond14DataBinding
+2016-06-01 Debug End test file format D:/MICAPS4.0/zht/模式降水预报产品/japan.txt, elapsed 1 ms
+2016-06-01 Debug Start test file format D:/MICAPS4.0/zht/模式降水预报产品/japan.txt, RadarDataBinding
+2016-06-01 Debug End test file format D:/MICAPS4.0/zht/模式降水预报产品/japan.txt, elapsed 0 ms
+2016-06-01 Debug Start test file format D:/MICAPS4.0/zht/模式降水预报产品/japan.txt, EnsembleForecastDataBinding
+2016-06-01 Debug End test file format D:/MICAPS4.0/zht/模式降水预报产品/japan.txt, elapsed 0 ms
+2016-06-01 Debug Start test file format D:/MICAPS4.0/zht/模式降水预报产品/japan.txt, MicapsDataBinding
+2016-06-01 Debug End test file format D:/MICAPS4.0/zht/模式降水预报产品/japan.txt, elapsed 0 ms
+2016-06-01 Debug Start create layer for file D:/MICAPS4.0/zht/模式降水预报产品/japan.txt
+2016-06-01 Debug Find configuration node japan/rain-p/999 failed, rollback using raw file system api
+2016-06-01 Debug Start test file format g:/micaps/japan/rain-p/999/16060102.018, Diamond14DataBinding
+2016-06-01 Debug End test file format g:/micaps/japan/rain-p/999/16060102.018, elapsed 236 ms
+2016-06-01 Debug Start test file format g:/micaps/japan/rain-p/999/16060102.018, RadarDataBinding
+2016-06-01 Debug End test file format g:/micaps/japan/rain-p/999/16060102.018, elapsed 1 ms
+2016-06-01 Debug Start test file format g:/micaps/japan/rain-p/999/16060102.018, EnsembleForecastDataBinding
+2016-06-01 Debug End test file format g:/micaps/japan/rain-p/999/16060102.018, elapsed 0 ms
+2016-06-01 Debug Start test file format g:/micaps/japan/rain-p/999/16060102.018, MicapsDataBinding
+2016-06-01 Debug End test file format g:/micaps/japan/rain-p/999/16060102.018, elapsed 19 ms
+2016-06-01 Debug Start create layer for file g:/micaps/japan/rain-p/999/16060102.018
+2016-06-01 Debug Find configuration node japan/rain-p/999 failed, rollback using raw file system api
+2016-06-01 Debug Open layer 16年6月1日2点JAPAN_地面降水量1日20点预报图, with style key Station/Diamond3
+2016-06-01 Debug End create layer for file g:/micaps/japan/rain-p/999/16060102.018, elapsed 116 ms
+2016-06-01 Debug User opened file:g:/micaps/japan/rain-p/999/16060102.018, through zht file: D:/MICAPS4.0/zht/模式降水预报产品/japan.txt
+2016-06-01 Debug Find configuration node japan/rain/999 failed, rollback using raw file system api
+2016-06-01 Debug Start test file format g:/micaps/japan/rain/999/16060102.018, Diamond14DataBinding
+2016-06-01 Debug End test file format g:/micaps/japan/rain/999/16060102.018, elapsed 103 ms
+2016-06-01 Debug Start test file format g:/micaps/japan/rain/999/16060102.018, RadarDataBinding
+2016-06-01 Debug End test file format g:/micaps/japan/rain/999/16060102.018, elapsed 1 ms
+2016-06-01 Debug Start test file format g:/micaps/japan/rain/999/16060102.018, EnsembleForecastDataBinding
+2016-06-01 Debug End test file format g:/micaps/japan/rain/999/16060102.018, elapsed 0 ms
+2016-06-01 Debug Start test file format g:/micaps/japan/rain/999/16060102.018, MicapsDataBinding
+2016-06-01 Debug End test file format g:/micaps/japan/rain/999/16060102.018, elapsed 2 ms
+2016-06-01 Debug Start create layer for file g:/micaps/japan/rain/999/16060102.018
+2016-06-01 Debug Find configuration node japan/rain/999 failed, rollback using raw file system api
+2016-06-01 Debug Open layer 16年6月1日2点JAPAN_地面降水量1日20点预报, with style key Grid/Grid
+2016-06-01 Debug End create layer for file g:/micaps/japan/rain/999/16060102.018, elapsed 25 ms
+2016-06-01 Debug User opened file:g:/micaps/japan/rain/999/16060102.018, through zht file: D:/MICAPS4.0/zht/模式降水预报产品/japan.txt
+2016-06-01 Debug End create layer for file D:/MICAPS4.0/zht/模式降水预报产品/japan.txt, elapsed 686 ms
+2016-06-01 Debug Begin loading file and rendering layer 16年6月1日2点JAPAN_地面降水量1日20点预报图
+2016-06-01 Debug End loading and rendering layer 16年6月1日2点JAPAN_地面降水量1日20点预报图, elapsed 33 ms
+2016-06-01 Debug Begin loading file and rendering layer 16年6月1日2点JAPAN_地面降水量1日20点预报
+2016-06-01 Debug End loading and rendering layer 16年6月1日2点JAPAN_地面降水量1日20点预报, elapsed 42 ms
+2016-06-01 Debug Start test file format D:/MICAPS4.0/zht/模式降水预报产品/多模式降水对比3.txt, Diamond14DataBinding
+2016-06-01 Debug End test file format D:/MICAPS4.0/zht/模式降水预报产品/多模式降水对比3.txt, elapsed 0 ms
+2016-06-01 Debug Start test file format D:/MICAPS4.0/zht/模式降水预报产品/多模式降水对比3.txt, RadarDataBinding
+2016-06-01 Debug End test file format D:/MICAPS4.0/zht/模式降水预报产品/多模式降水对比3.txt, elapsed 0 ms
+2016-06-01 Debug Start test file format D:/MICAPS4.0/zht/模式降水预报产品/多模式降水对比3.txt, EnsembleForecastDataBinding
+2016-06-01 Debug End test file format D:/MICAPS4.0/zht/模式降水预报产品/多模式降水对比3.txt, elapsed 0 ms
+2016-06-01 Debug Start test file format D:/MICAPS4.0/zht/模式降水预报产品/多模式降水对比3.txt, MicapsDataBinding
+2016-06-01 Debug End test file format D:/MICAPS4.0/zht/模式降水预报产品/多模式降水对比3.txt, elapsed 0 ms
+2016-06-01 Debug Start create layer for file D:/MICAPS4.0/zht/模式降水预报产品/多模式降水对比3.txt
+2016-06-01 Debug Find configuration node t213/rain3 failed, rollback using raw file system api
+2016-06-01 Debug Find file in repo samba failed!, try next repository...
+2016-06-01 Debug Find file in repo samba2 failed!, try next repository...
+2016-06-01 Debug Find file in repo sav failed!, try next repository...
+2016-06-01 Debug Find configuration node grapes/rain3 failed, rollback using raw file system api
+2016-06-01 Debug End create layer for file D:/MICAPS4.0/zht/模式降水预报产品/多模式降水对比3.txt, elapsed 116 ms
+2016-06-01 Debug Start test file format D:/MICAPS4.0/zht/模式降水预报产品/多模式降水对比6.txt, Diamond14DataBinding
+2016-06-01 Debug End test file format D:/MICAPS4.0/zht/模式降水预报产品/多模式降水对比6.txt, elapsed 1 ms
+2016-06-01 Debug Start test file format D:/MICAPS4.0/zht/模式降水预报产品/多模式降水对比6.txt, RadarDataBinding
+2016-06-01 Debug End test file format D:/MICAPS4.0/zht/模式降水预报产品/多模式降水对比6.txt, elapsed 1 ms
+2016-06-01 Debug Start test file format D:/MICAPS4.0/zht/模式降水预报产品/多模式降水对比6.txt, EnsembleForecastDataBinding
+2016-06-01 Debug End test file format D:/MICAPS4.0/zht/模式降水预报产品/多模式降水对比6.txt, elapsed 0 ms
+2016-06-01 Debug Start test file format D:/MICAPS4.0/zht/模式降水预报产品/多模式降水对比6.txt, MicapsDataBinding
+2016-06-01 Debug End test file format D:/MICAPS4.0/zht/模式降水预报产品/多模式降水对比6.txt, elapsed 0 ms
+2016-06-01 Debug Start create layer for file D:/MICAPS4.0/zht/模式降水预报产品/多模式降水对比6.txt
+2016-06-01 Debug Find file in repo samba failed!, try next repository...
+2016-06-01 Debug Find file in repo samba2 failed!, try next repository...
+2016-06-01 Debug Find file in repo sav failed!, try next repository...
+2016-06-01 Debug Find file in repo samba failed!, try next repository...
+2016-06-01 Debug Find file in repo samba2 failed!, try next repository...
+2016-06-01 Debug Find file in repo sav failed!, try next repository...
+2016-06-01 Debug Find configuration node grapes/rain6 failed, rollback using raw file system api
+2016-06-01 Debug End create layer for file D:/MICAPS4.0/zht/模式降水预报产品/多模式降水对比6.txt, elapsed 25 ms
+2016-06-01 Debug Start test file format D:/MICAPS4.0/zht/模式降水预报产品/japan.txt, Diamond14DataBinding
+2016-06-01 Debug End test file format D:/MICAPS4.0/zht/模式降水预报产品/japan.txt, elapsed 1 ms
+2016-06-01 Debug Start test file format D:/MICAPS4.0/zht/模式降水预报产品/japan.txt, RadarDataBinding
+2016-06-01 Debug End test file format D:/MICAPS4.0/zht/模式降水预报产品/japan.txt, elapsed 0 ms
+2016-06-01 Debug Start test file format D:/MICAPS4.0/zht/模式降水预报产品/japan.txt, EnsembleForecastDataBinding
+2016-06-01 Debug End test file format D:/MICAPS4.0/zht/模式降水预报产品/japan.txt, elapsed 0 ms
+2016-06-01 Debug Start test file format D:/MICAPS4.0/zht/模式降水预报产品/japan.txt, MicapsDataBinding
+2016-06-01 Debug End test file format D:/MICAPS4.0/zht/模式降水预报产品/japan.txt, elapsed 0 ms
+2016-06-01 Debug Start create layer for file D:/MICAPS4.0/zht/模式降水预报产品/japan.txt
+2016-06-01 Debug Find configuration node japan/rain-p/999 failed, rollback using raw file system api
+2016-06-01 Debug Start test file format g:/micaps/japan/rain-p/999/16060102.018, Diamond14DataBinding
+2016-06-01 Debug End test file format g:/micaps/japan/rain-p/999/16060102.018, elapsed 37 ms
+2016-06-01 Debug Start test file format g:/micaps/japan/rain-p/999/16060102.018, RadarDataBinding
+2016-06-01 Debug End test file format g:/micaps/japan/rain-p/999/16060102.018, elapsed 0 ms
+2016-06-01 Debug Start test file format g:/micaps/japan/rain-p/999/16060102.018, EnsembleForecastDataBinding
+2016-06-01 Debug End test file format g:/micaps/japan/rain-p/999/16060102.018, elapsed 0 ms
+2016-06-01 Debug Start test file format g:/micaps/japan/rain-p/999/16060102.018, MicapsDataBinding
+2016-06-01 Debug End test file format g:/micaps/japan/rain-p/999/16060102.018, elapsed 2 ms
+2016-06-01 Debug Start create layer for file g:/micaps/japan/rain-p/999/16060102.018
+2016-06-01 Debug Find configuration node japan/rain-p/999 failed, rollback using raw file system api
+2016-06-01 Debug Open layer 16年6月1日2点JAPAN_地面降水量1日20点预报图, with style key Station/Diamond3
+2016-06-01 Debug End create layer for file g:/micaps/japan/rain-p/999/16060102.018, elapsed 86 ms
+2016-06-01 Debug User opened file:g:/micaps/japan/rain-p/999/16060102.018, through zht file: D:/MICAPS4.0/zht/模式降水预报产品/japan.txt
+2016-06-01 Debug Find configuration node japan/rain/999 failed, rollback using raw file system api
+2016-06-01 Debug Start test file format g:/micaps/japan/rain/999/16060102.018, Diamond14DataBinding
+2016-06-01 Debug End test file format g:/micaps/japan/rain/999/16060102.018, elapsed 14 ms
+2016-06-01 Debug Start test file format g:/micaps/japan/rain/999/16060102.018, RadarDataBinding
+2016-06-01 Debug End test file format g:/micaps/japan/rain/999/16060102.018, elapsed 0 ms
+2016-06-01 Debug Start test file format g:/micaps/japan/rain/999/16060102.018, EnsembleForecastDataBinding
+2016-06-01 Debug End test file format g:/micaps/japan/rain/999/16060102.018, elapsed 0 ms
+2016-06-01 Debug Start test file format g:/micaps/japan/rain/999/16060102.018, MicapsDataBinding
+2016-06-01 Debug End test file format g:/micaps/japan/rain/999/16060102.018, elapsed 0 ms
+2016-06-01 Debug Start create layer for file g:/micaps/japan/rain/999/16060102.018
+2016-06-01 Debug Find configuration node japan/rain/999 failed, rollback using raw file system api
+2016-06-01 Debug Open layer 16年6月1日2点JAPAN_地面降水量1日20点预报, with style key Grid/Grid
+2016-06-01 Debug End create layer for file g:/micaps/japan/rain/999/16060102.018, elapsed 9 ms
+2016-06-01 Debug User opened file:g:/micaps/japan/rain/999/16060102.018, through zht file: D:/MICAPS4.0/zht/模式降水预报产品/japan.txt
+2016-06-01 Debug End create layer for file D:/MICAPS4.0/zht/模式降水预报产品/japan.txt, elapsed 369 ms
+2016-06-01 Debug Begin loading file and rendering layer 16年6月1日2点JAPAN_地面降水量1日20点预报图
+2016-06-01 Debug End loading and rendering layer 16年6月1日2点JAPAN_地面降水量1日20点预报图, elapsed 31 ms
+2016-06-01 Debug Begin loading file and rendering layer 16年6月1日2点JAPAN_地面降水量1日20点预报
+2016-06-01 Debug End loading and rendering layer 16年6月1日2点JAPAN_地面降水量1日20点预报, elapsed 14 ms
+2016-06-01 Debug Start test file format D:/MICAPS4.0/zht/模式降水预报产品/T639.txt, Diamond14DataBinding
+2016-06-01 Debug End test file format D:/MICAPS4.0/zht/模式降水预报产品/T639.txt, elapsed 21 ms
+2016-06-01 Debug Start test file format D:/MICAPS4.0/zht/模式降水预报产品/T639.txt, RadarDataBinding
+2016-06-01 Debug End test file format D:/MICAPS4.0/zht/模式降水预报产品/T639.txt, elapsed 0 ms
+2016-06-01 Debug Start test file format D:/MICAPS4.0/zht/模式降水预报产品/T639.txt, EnsembleForecastDataBinding
+2016-06-01 Debug End test file format D:/MICAPS4.0/zht/模式降水预报产品/T639.txt, elapsed 0 ms
+2016-06-01 Debug Start test file format D:/MICAPS4.0/zht/模式降水预报产品/T639.txt, MicapsDataBinding
+2016-06-01 Debug End test file format D:/MICAPS4.0/zht/模式降水预报产品/T639.txt, elapsed 0 ms
+2016-06-01 Debug Start create layer for file D:/MICAPS4.0/zht/模式降水预报产品/T639.txt
+2016-06-01 Debug Find configuration node t639/RAIN_4 failed, rollback using raw file system api
+2016-06-01 Debug Start test file format g:/micaps/t639/RAIN_4/16053120.018, Diamond14DataBinding
+2016-06-01 Debug End test file format g:/micaps/t639/RAIN_4/16053120.018, elapsed 173 ms
+2016-06-01 Debug Start test file format g:/micaps/t639/RAIN_4/16053120.018, RadarDataBinding
+2016-06-01 Debug End test file format g:/micaps/t639/RAIN_4/16053120.018, elapsed 2 ms
+2016-06-01 Debug Start test file format g:/micaps/t639/RAIN_4/16053120.018, EnsembleForecastDataBinding
+2016-06-01 Debug End test file format g:/micaps/t639/RAIN_4/16053120.018, elapsed 0 ms
+2016-06-01 Debug Start test file format g:/micaps/t639/RAIN_4/16053120.018, MicapsDataBinding
+2016-06-01 Debug End test file format g:/micaps/t639/RAIN_4/16053120.018, elapsed 5 ms
+2016-06-01 Debug Start create layer for file g:/micaps/t639/RAIN_4/16053120.018
+2016-06-01 Debug Find configuration node t639/RAIN_4 failed, rollback using raw file system api
+2016-06-01 Debug Open layer 16053120_018时效(0114)T639_总降水量(unit:mm), with style key Grid/Grid
+2016-06-01 Debug End create layer for file g:/micaps/t639/RAIN_4/16053120.018, elapsed 29 ms
+2016-06-01 Debug User opened file:g:/micaps/t639/RAIN_4/16053120.018, through zht file: D:/MICAPS4.0/zht/模式降水预报产品/T639.txt
+2016-06-01 Debug Find configuration node t639/RAIN_3 failed, rollback using raw file system api
+2016-06-01 Debug Start test file format g:/micaps/t639/RAIN_3/16053120.018, Diamond14DataBinding
+2016-06-01 Debug End test file format g:/micaps/t639/RAIN_3/16053120.018, elapsed 105 ms
+2016-06-01 Debug Start test file format g:/micaps/t639/RAIN_3/16053120.018, RadarDataBinding
+2016-06-01 Debug End test file format g:/micaps/t639/RAIN_3/16053120.018, elapsed 1 ms
+2016-06-01 Debug Start test file format g:/micaps/t639/RAIN_3/16053120.018, EnsembleForecastDataBinding
+2016-06-01 Debug End test file format g:/micaps/t639/RAIN_3/16053120.018, elapsed 0 ms
+2016-06-01 Debug Start test file format g:/micaps/t639/RAIN_3/16053120.018, MicapsDataBinding
+2016-06-01 Debug End test file format g:/micaps/t639/RAIN_3/16053120.018, elapsed 6 ms
+2016-06-01 Debug Start create layer for file g:/micaps/t639/RAIN_3/16053120.018
+2016-06-01 Debug Find configuration node t639/RAIN_3 failed, rollback using raw file system api
+2016-06-01 Debug Open layer 16053120_018时效(0114)T639_总降水量(unit:mm), with style key Station/Diamond3
+2016-06-01 Debug End create layer for file g:/micaps/t639/RAIN_3/16053120.018, elapsed 57 ms
+2016-06-01 Debug User opened file:g:/micaps/t639/RAIN_3/16053120.018, through zht file: D:/MICAPS4.0/zht/模式降水预报产品/T639.txt
+2016-06-01 Debug End create layer for file D:/MICAPS4.0/zht/模式降水预报产品/T639.txt, elapsed 44864 ms
+2016-06-01 Debug Begin loading file and rendering layer 16053120_018时效(0114)T639_总降水量(unit:mm)
+2016-06-01 Debug End loading and rendering layer 16053120_018时效(0114)T639_总降水量(unit:mm), elapsed 49 ms
+2016-06-01 Debug Begin loading file and rendering layer 16053120_018时效(0114)T639_总降水量(unit:mm)
+2016-06-01 Debug End loading and rendering layer 16053120_018时效(0114)T639_总降水量(unit:mm), elapsed 32 ms
+2016-06-01 Debug map 地图0 closed

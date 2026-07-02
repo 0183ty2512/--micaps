@@ -1,0 +1,2 @@
+diamond 10  1
+aws/aws-t/ .000 3

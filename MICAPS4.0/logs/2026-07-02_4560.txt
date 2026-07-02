@@ -1,0 +1,68 @@
+2026-07-02 Debug ------------Booting start!--------------------
+2026-07-02 Debug configure container.
+2026-07-02 Debug Initialize shell...
+2026-07-02 Debug Initialize modules...
+2026-07-02 Debug Loading module GISMap...
+2026-07-02 Debug Module GISMap loaded, elapsed 365 ms
+2026-07-02 Debug Loading module ToolBox...
+2026-07-02 Debug Module ToolBox loaded, elapsed 18 ms
+2026-07-02 Debug Loading module RadarS...
+2026-07-02 Debug Module RadarS loaded, elapsed 11 ms
+2026-07-02 Debug Loading module EnsembleForecast...
+2026-07-02 Debug Module EnsembleForecast loaded, elapsed 1126 ms
+2026-07-02 Debug Loading module DataProperty...
+2026-07-02 Debug Module DataProperty loaded, elapsed 5 ms
+2026-07-02 Debug Loading module EarthDistance...
+2026-07-02 Debug Module EarthDistance loaded, elapsed 10 ms
+2026-07-02 Debug Loading module ModeSection...
+2026-07-02 Debug Module ModeSection loaded, elapsed 9 ms
+2026-07-02 Debug Loading module Tlogp...
+2026-07-02 Debug Module Tlogp loaded, elapsed 12 ms
+2026-07-02 Debug Loading module MICAPSDataChart...
+2026-07-02 Debug Module MICAPSDataChart loaded, elapsed 98 ms
+2026-07-02 Debug Loading module ModeDataProcessor...
+2026-07-02 Debug Module ModeDataProcessor loaded, elapsed 9 ms
+2026-07-02 Debug Loading module CumulativeRainfall...
+2026-07-02 Debug Module CumulativeRainfall loaded, elapsed 9 ms
+2026-07-02 Debug Loading module Diamond8ToolBox...
+2026-07-02 Debug Module Diamond8ToolBox loaded, elapsed 5 ms
+2026-07-02 Debug Loading module ImageGenerator...
+2026-07-02 Debug Module ImageGenerator loaded, elapsed 7 ms
+2026-07-02 Debug Loading module DataRetrieval...
+2026-07-02 Debug Module DataRetrieval loaded, elapsed 7 ms
+2026-07-02 Debug Loading module Timeline...
+2026-07-02 Debug Module Timeline loaded, elapsed 7 ms
+2026-07-02 Debug Loading module WeatherBriefing...
+2026-07-02 Debug Module WeatherBriefing loaded, elapsed 5 ms
+2026-07-02 Debug ------------Booting finished!--------------------
+2026-07-02 Debug loading map layers...
+2026-07-02 Debug Begin loading file and rendering layer 大陆边界
+2026-07-02 Debug End loading and rendering layer 大陆边界, elapsed 8 ms
+2026-07-02 Debug Begin loading file and rendering layer 省界
+2026-07-02 Debug End loading and rendering layer 省界, elapsed 6 ms
+2026-07-02 Debug Begin loading file and rendering layer 亚洲
+2026-07-02 Debug End loading and rendering layer 亚洲, elapsed 1 ms
+2026-07-02 Debug Begin loading file and rendering layer 国际湖泊
+2026-07-02 Debug End loading and rendering layer 国际湖泊, elapsed 0 ms
+2026-07-02 Debug Begin loading file and rendering layer 湖泊
+2026-07-02 Debug End loading and rendering layer 湖泊, elapsed 0 ms
+2026-07-02 Debug Begin loading file and rendering layer 黄河
+2026-07-02 Debug End loading and rendering layer 黄河, elapsed 0 ms
+2026-07-02 Debug Begin loading file and rendering layer 长江
+2026-07-02 Debug End loading and rendering layer 长江, elapsed 0 ms
+2026-07-02 Debug Begin loading file and rendering layer 金沙江
+2026-07-02 Debug End loading and rendering layer 金沙江, elapsed 0 ms
+2026-07-02 Debug Begin loading file and rendering layer 通天河沱沱河(玛曲)
+2026-07-02 Debug End loading and rendering layer 通天河沱沱河(玛曲), elapsed 0 ms
+2026-07-02 Debug Begin loading file and rendering layer 淮河
+2026-07-02 Debug End loading and rendering layer 淮河, elapsed 0 ms
+2026-07-02 Debug Begin loading file and rendering layer 中国国界
+2026-07-02 Debug End loading and rendering layer 中国国界, elapsed 1 ms
+2026-07-02 Debug load map layers completed!
+2026-07-02 Debug Begin loading file and rendering layer 交互图层
+2026-07-02 Debug End loading and rendering layer 交互图层, elapsed 9 ms
+2026-07-02 Debug Begin loading file and rendering layer 交互图层
+2026-07-02 Debug End loading and rendering layer 交互图层, elapsed 0 ms
+2026-07-02 Info  all shaders compiled successfully!
+2026-07-02 Info  shader program linked successfully!
+2026-07-02 Debug map 地图0 closed

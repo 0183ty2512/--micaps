@@ -1,0 +1,2 @@
+diamond 10 2
+\ecmwf_thin\CP\999\ *08.036 4 RAIN\Grid_rain24

@@ -1,0 +1,5 @@
+diamond 10  3
+/japan/height/500/ .024 4
+/japan/pressure/999/ .024 4
+/japan/rain/999/ .024 4
+

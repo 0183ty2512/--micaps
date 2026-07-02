@@ -1,0 +1,3 @@
+diamond 10  1
+\Satellite\Numerical\HPF\925 *FY2C.AWX 13
+

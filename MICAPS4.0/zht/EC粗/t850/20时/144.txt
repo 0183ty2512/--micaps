@@ -1,0 +1,2 @@
+diamond 10 1
+\ecmwf\temper\850\ *20.144 2

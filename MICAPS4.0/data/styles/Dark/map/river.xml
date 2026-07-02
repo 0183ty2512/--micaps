@@ -1,0 +1,38 @@
+<FeatureStyle>
+  <!--relationship defines whether geometry, labels or symbols are required to render?-->
+   <!--Geometry, Labels, Symbol, you can combine these flags with |-->
+  <Relationship value="Geometry"/>
+  <!--minvisible and maxvisible are optional,  if style either don't have minvisible and maxvisible,
+or their value are emtpy, minvisible's default value=0.0 maxvisible's default value=positive infinite-->
+  <Geometry minvisible="" maxvisible="">
+    <!--Format in RGBA-->
+    <FillColor value="255,147,252,255"/>
+    <PointSize value="4.0"/>
+    <!--<LineColor value="103,103,103,255"/>-->
+    <LineColor value="0,128,255,255"/>
+    <LineWidth value="2"/>
+    <!--Solid,Dash,Dot,DashDot,DashDotDot-->
+    <LineType value="Solid"/>
+  </Geometry>
+  <!--A feature style can have only one symbol, multi-symbols can be defined here,
+  but only first one will be used-->
+  <Symbol minvisible="" maxvisible="">
+    <File value="images\star.png"/>
+    <!--width and height in world units, default value is 16 * 16 if value are empty-->
+    <Width value=""/>
+    <Height value=""/>
+    <!--Rotation angle in degree-->
+    <Rotation value="0"/>
+  </Symbol>
+  <Label minvisible="" maxvisible="">
+    <FontSize value="8.0"/>
+    <FontColor value=""/>
+    <ForeColor value=""/>
+    <BackColor value=""/>
+    <FontFamily value="Arial"/>
+    <Rotation value="0"/>
+    <FieldHint value="5"/>
+    <!--offset x, offset y-->
+    <Offset value="0,0"/>
+  </Label>
+</FeatureStyle>

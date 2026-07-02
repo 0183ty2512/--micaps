@@ -1,0 +1,1733 @@
+2016-05-31 Debug ------------Booting start!--------------------
+2016-05-31 Debug configure container.
+2016-05-31 Debug Initialize shell...
+2016-05-31 Debug Initialize modules...
+2016-05-31 Debug Loading module GISMap...
+2016-05-31 Debug Module GISMap loaded, elapsed 367 ms
+2016-05-31 Debug Loading module ToolBox...
+2016-05-31 Debug Module ToolBox loaded, elapsed 15 ms
+2016-05-31 Debug Loading module RadarS...
+2016-05-31 Debug Module RadarS loaded, elapsed 8 ms
+2016-05-31 Debug Loading module EnsembleForecast...
+2016-05-31 Debug Module EnsembleForecast loaded, elapsed 860 ms
+2016-05-31 Debug Loading module DataProperty...
+2016-05-31 Debug Module DataProperty loaded, elapsed 4 ms
+2016-05-31 Debug Loading module EarthDistance...
+2016-05-31 Debug Module EarthDistance loaded, elapsed 7 ms
+2016-05-31 Debug Loading module ModeSection...
+2016-05-31 Debug Module ModeSection loaded, elapsed 7 ms
+2016-05-31 Debug Loading module Tlogp...
+2016-05-31 Debug Module Tlogp loaded, elapsed 12 ms
+2016-05-31 Debug Loading module MICAPSDataChart...
+2016-05-31 Debug Module MICAPSDataChart loaded, elapsed 59 ms
+2016-05-31 Debug Loading module ModeDataProcessor...
+2016-05-31 Debug Module ModeDataProcessor loaded, elapsed 8 ms
+2016-05-31 Debug Loading module CumulativeRainfall...
+2016-05-31 Debug Module CumulativeRainfall loaded, elapsed 7 ms
+2016-05-31 Debug Loading module Diamond8ToolBox...
+2016-05-31 Debug Module Diamond8ToolBox loaded, elapsed 3 ms
+2016-05-31 Debug Loading module ImageGenerator...
+2016-05-31 Debug Module ImageGenerator loaded, elapsed 8 ms
+2016-05-31 Debug Loading module DataRetrieval...
+2016-05-31 Debug Module DataRetrieval loaded, elapsed 8 ms
+2016-05-31 Debug Loading module Timeline...
+2016-05-31 Debug Module Timeline loaded, elapsed 8 ms
+2016-05-31 Debug Loading module WeatherBriefing...
+2016-05-31 Debug Module WeatherBriefing loaded, elapsed 5 ms
+2016-05-31 Debug ------------Booting finished!--------------------
+2016-05-31 Debug loading map layers...
+2016-05-31 Debug Begin loading file and rendering layer 大陆边界
+2016-05-31 Debug End loading and rendering layer 大陆边界, elapsed 11 ms
+2016-05-31 Debug Begin loading file and rendering layer 省界
+2016-05-31 Debug End loading and rendering layer 省界, elapsed 10 ms
+2016-05-31 Debug Begin loading file and rendering layer 亚洲
+2016-05-31 Debug End loading and rendering layer 亚洲, elapsed 2 ms
+2016-05-31 Debug Begin loading file and rendering layer 国际湖泊
+2016-05-31 Debug End loading and rendering layer 国际湖泊, elapsed 0 ms
+2016-05-31 Debug Begin loading file and rendering layer 湖泊
+2016-05-31 Debug End loading and rendering layer 湖泊, elapsed 1 ms
+2016-05-31 Debug Begin loading file and rendering layer 黄河
+2016-05-31 Debug End loading and rendering layer 黄河, elapsed 1 ms
+2016-05-31 Debug Begin loading file and rendering layer 长江
+2016-05-31 Debug End loading and rendering layer 长江, elapsed 0 ms
+2016-05-31 Debug Begin loading file and rendering layer 金沙江
+2016-05-31 Debug End loading and rendering layer 金沙江, elapsed 0 ms
+2016-05-31 Debug Begin loading file and rendering layer 通天河沱沱河(玛曲)
+2016-05-31 Debug End loading and rendering layer 通天河沱沱河(玛曲), elapsed 0 ms
+2016-05-31 Debug Begin loading file and rendering layer 淮河
+2016-05-31 Debug End loading and rendering layer 淮河, elapsed 0 ms
+2016-05-31 Debug Begin loading file and rendering layer 中国国界
+2016-05-31 Debug End loading and rendering layer 中国国界, elapsed 3 ms
+2016-05-31 Debug load map layers completed!
+2016-05-31 Debug Begin loading file and rendering layer 交互图层
+2016-05-31 Debug End loading and rendering layer 交互图层, elapsed 8 ms
+2016-05-31 Debug Begin loading file and rendering layer 交互图层
+2016-05-31 Debug End loading and rendering layer 交互图层, elapsed 0 ms
+2016-05-31 Info  all shaders compiled successfully!
+2016-05-31 Info  shader program linked successfully!
+2016-05-31 Debug Start Save diamond 14 D:\MICAPS4.0\\data\tmp\m14_13332.dat
+2016-05-31 Debug Save LINES 0
+2016-05-31 Debug Save LINES_SYMBOL 1
+2016-05-31 Debug Save SYMBOLS 0
+2016-05-31 Debug Save CLOSED_CONTOURS 0
+2016-05-31 Debug Save STATION_SITUATION
+2016-05-31 Debug Save FILLAREA 0
+2016-05-31 Debug Save NOTES_SYMBOL 0
+2016-05-31 Debug Save WithProp_LINESYMBOLS 1
+2016-05-31 Debug End Save diamond 14 D:\MICAPS4.0\data\tmp\m14_13332.dat
+2016-05-31 Debug CaoXian_1MapTool action complete:{90.99622 42.95108 90.93392 42.74355 90.87239 42.53425 90.81161 42.32318 90.7516 42.11035 90.69234 41.89576 90.63382 41.67942 90.57606 41.46133 90.51904 41.2415 90.46275 41.01994 90.25196 40.16035 90.03599 39.28974 89.79955 38.42213 89.52794 37.57132 89.20701 36.7508 88.82293 35.97368 88.36201 35.25258 87.81046 34.59955 87.15414 34.02595 87.00939 33.92194 86.85988 33.82148 86.70561 33.72455 86.54658 33.63113 86.38277 33.54119 86.21419 33.4547 86.04082 33.37162 85.86266 33.29194 85.67969 33.21561 } line ID:1815856189
+2016-05-31 Debug Start Save diamond 14 D:\MICAPS4.0\\data\tmp\m14_13332.dat
+2016-05-31 Debug Save LINES 0
+2016-05-31 Debug Save LINES_SYMBOL 2
+2016-05-31 Debug Save SYMBOLS 0
+2016-05-31 Debug Save CLOSED_CONTOURS 0
+2016-05-31 Debug Save STATION_SITUATION
+2016-05-31 Debug Save FILLAREA 0
+2016-05-31 Debug Save NOTES_SYMBOL 0
+2016-05-31 Debug Save WithProp_LINESYMBOLS 2
+2016-05-31 Debug End Save diamond 14 D:\MICAPS4.0\data\tmp\m14_13332.dat
+2016-05-31 Debug CaoXian_1MapTool action complete:{101.6928 39.52265 101.7175 39.41995 101.7394 39.31726 101.7585 39.21458 101.7748 39.11192 101.7992 38.90662 101.8074 38.80399 101.8128 38.70138 101.8155 38.59879 101.7958 38.13996 101.7273 37.68301 101.6149 37.22938 101.4632 36.78048 101.2768 36.3377 101.0601 35.90239 100.8172 35.4759 100.5522 35.05958 100.269 34.65481 100.0082 34.31026 99.73645 33.97553 99.45368 33.65051 99.15997 33.33506 98.85533 33.02904 98.53981 32.73232 98.2134 32.44476 97.87613 32.1662 97.52798 31.89649 } line ID:1622989194
+2016-05-31 Debug Start Save diamond 14 D:\MICAPS4.0\\data\tmp\m14_13332.dat
+2016-05-31 Debug Save LINES 0
+2016-05-31 Debug Save LINES_SYMBOL 3
+2016-05-31 Debug Save SYMBOLS 0
+2016-05-31 Debug Save CLOSED_CONTOURS 0
+2016-05-31 Debug Save STATION_SITUATION
+2016-05-31 Debug Save FILLAREA 0
+2016-05-31 Debug Save NOTES_SYMBOL 0
+2016-05-31 Debug Save WithProp_LINESYMBOLS 3
+2016-05-31 Debug End Save diamond 14 D:\MICAPS4.0\data\tmp\m14_13332.dat
+2016-05-31 Debug CaoXian_1MapTool action complete:{116.4318 39.40252 116.455 38.866 116.4443 38.3388 116.4006 37.82093 116.3246 37.31236 116.2171 36.81302 116.0789 36.3228 115.9104 35.84159 115.7123 35.3692 115.4853 34.90546 115.2564 34.49484 115.0063 34.09164 114.7366 33.69641 114.4491 33.30972 114.1454 32.93213 113.8271 32.56422 113.4957 32.20655 113.1527 31.85972 112.7995 31.52431 112.224 31.01943 111.6262 30.54388 111.0058 30.09701 110.3625 29.67815 109.696 29.2866 109.0058 28.92166 108.2915 28.58258 107.5526 28.26859 106.7886 27.97892 } line ID:1218031479
+2016-05-31 Debug Start Save diamond 14 D:\MICAPS4.0\\data\tmp\m14_13332.dat
+2016-05-31 Debug Save LINES 0
+2016-05-31 Debug Save LINES_SYMBOL 3
+2016-05-31 Debug Save SYMBOLS 1
+2016-05-31 Debug Save CLOSED_CONTOURS 0
+2016-05-31 Debug Save STATION_SITUATION
+2016-05-31 Debug Save FILLAREA 0
+2016-05-31 Debug Save NOTES_SYMBOL 1
+2016-05-31 Debug Save WithProp_LINESYMBOLS 3
+2016-05-31 Debug End Save diamond 14 D:\MICAPS4.0\data\tmp\m14_13332.dat
+2016-05-31 Debug ZhuShiText added,Content:A pos:{ 107.243527655968,37.7092622184858}
+2016-05-31 Debug Start Save diamond 14 D:\MICAPS4.0\\data\tmp\m14_13332.dat
+2016-05-31 Debug Save LINES 0
+2016-05-31 Debug Save LINES_SYMBOL 3
+2016-05-31 Debug Save SYMBOLS 2
+2016-05-31 Debug Save CLOSED_CONTOURS 0
+2016-05-31 Debug Save STATION_SITUATION
+2016-05-31 Debug Save FILLAREA 0
+2016-05-31 Debug Save NOTES_SYMBOL 2
+2016-05-31 Debug Save WithProp_LINESYMBOLS 3
+2016-05-31 Debug End Save diamond 14 D:\MICAPS4.0\data\tmp\m14_13332.dat
+2016-05-31 Debug ZhuShiText added,Content:A pos:{ 127.555702323536,35.7668323849478}
+2016-05-31 Debug TaiFeng MapTool Mouse down:{103.690797064159 34.3452147979519}
+2016-05-31 Debug Start Save diamond 14 D:\MICAPS4.0\\data\tmp\m14_13332.dat
+2016-05-31 Debug Save LINES 0
+2016-05-31 Debug Save LINES_SYMBOL 3
+2016-05-31 Debug Save SYMBOLS 3
+2016-05-31 Debug Save CLOSED_CONTOURS 0
+2016-05-31 Debug Save STATION_SITUATION
+2016-05-31 Debug Save FILLAREA 0
+2016-05-31 Debug Save NOTES_SYMBOL 2
+2016-05-31 Debug Save WithProp_LINESYMBOLS 3
+2016-05-31 Debug End Save diamond 14 D:\MICAPS4.0\data\tmp\m14_13332.dat
+2016-05-31 Debug TaiFeng MapTool Mouse down:{103.708832812368 34.4778838635621}
+2016-05-31 Debug Start Save diamond 14 D:\MICAPS4.0\\data\tmp\m14_13332.dat
+2016-05-31 Debug Save LINES 0
+2016-05-31 Debug Save LINES_SYMBOL 3
+2016-05-31 Debug Save SYMBOLS 4
+2016-05-31 Debug Save CLOSED_CONTOURS 0
+2016-05-31 Debug Save STATION_SITUATION
+2016-05-31 Debug Save FILLAREA 0
+2016-05-31 Debug Save NOTES_SYMBOL 2
+2016-05-31 Debug Save WithProp_LINESYMBOLS 3
+2016-05-31 Debug End Save diamond 14 D:\MICAPS4.0\data\tmp\m14_13332.dat
+2016-05-31 Debug TaiFeng MapTool Mouse down:{104.581021578394 34.5957986215392}
+2016-05-31 Debug Start Save diamond 14 D:\MICAPS4.0\\data\tmp\m14_13332.dat
+2016-05-31 Debug Save LINES 0
+2016-05-31 Debug Save LINES_SYMBOL 3
+2016-05-31 Debug Save SYMBOLS 5
+2016-05-31 Debug Save CLOSED_CONTOURS 0
+2016-05-31 Debug Save STATION_SITUATION
+2016-05-31 Debug Save FILLAREA 0
+2016-05-31 Debug Save NOTES_SYMBOL 2
+2016-05-31 Debug Save WithProp_LINESYMBOLS 3
+2016-05-31 Debug End Save diamond 14 D:\MICAPS4.0\data\tmp\m14_13332.dat
+2016-05-31 Debug TaiFeng MapTool Mouse down:{106.499173949389 35.5454290168979}
+2016-05-31 Debug Start Save diamond 14 D:\MICAPS4.0\\data\tmp\m14_13332.dat
+2016-05-31 Debug Save LINES 0
+2016-05-31 Debug Save LINES_SYMBOL 3
+2016-05-31 Debug Save SYMBOLS 6
+2016-05-31 Debug Save CLOSED_CONTOURS 0
+2016-05-31 Debug Save STATION_SITUATION
+2016-05-31 Debug Save FILLAREA 0
+2016-05-31 Debug Save NOTES_SYMBOL 2
+2016-05-31 Debug Save WithProp_LINESYMBOLS 3
+2016-05-31 Debug End Save diamond 14 D:\MICAPS4.0\data\tmp\m14_13332.dat
+2016-05-31 Debug Start Save diamond 14 D:\MICAPS4.0\\data\tmp\m14_13332.dat
+2016-05-31 Debug Save LINES 0
+2016-05-31 Debug Save LINES_SYMBOL 1
+2016-05-31 Debug Save SYMBOLS 0
+2016-05-31 Debug Save CLOSED_CONTOURS 0
+2016-05-31 Debug Save STATION_SITUATION
+2016-05-31 Debug Save FILLAREA 0
+2016-05-31 Debug Save NOTES_SYMBOL 0
+2016-05-31 Debug Save WithProp_LINESYMBOLS 0
+2016-05-31 Debug End Save diamond 14 D:\MICAPS4.0\data\tmp\m14_13332.dat
+2016-05-31 Debug LengFeng_1MapTool action complete:{99.72646 39.67073 99.49706 38.94968 99.23619 38.25849 98.94453 37.59686 98.62263 36.96447 98.27095 36.36093 97.88986 35.78584 97.47966 35.23874 97.04055 34.71914 96.57268 34.22652 95.85239 33.56669 95.0732 32.95935 94.2349 32.40263 93.33704 31.89453 92.37902 31.4329 91.36005 31.01548 90.27919 30.63986 89.1354 30.30347 87.92751 30.0036 } line ID:1268864799
+2016-05-31 Debug Start Save diamond 14 D:\MICAPS4.0\\data\tmp\m14_13332.dat
+2016-05-31 Debug Save LINES 0
+2016-05-31 Debug Save LINES_SYMBOL 2
+2016-05-31 Debug Save SYMBOLS 0
+2016-05-31 Debug Save CLOSED_CONTOURS 0
+2016-05-31 Debug Save STATION_SITUATION
+2016-05-31 Debug Save FILLAREA 0
+2016-05-31 Debug Save NOTES_SYMBOL 0
+2016-05-31 Debug Save WithProp_LINESYMBOLS 0
+2016-05-31 Debug End Save diamond 14 D:\MICAPS4.0\data\tmp\m14_13332.dat
+2016-05-31 Debug LengFeng_1MapTool action complete:{111.5396 37.62876 111.3277 37.25993 111.1132 36.89197 110.8961 36.52486 110.6765 36.1586 110.4544 35.79316 110.2298 35.42853 110.0028 35.0647 109.7734 34.70166 109.5416 34.33939 109.2541 33.89667 108.9615 33.45709 108.6623 33.02265 108.355 32.59529 108.0381 32.17694 107.71 31.76946 107.3692 31.3747 107.0141 30.99446 106.643 30.63047 106.2748 30.30117 105.8907 29.98781 105.4908 29.69012 105.0749 29.40782 104.643 29.14061 104.1951 28.8882 103.7309 28.65029 103.2503 28.42654 102.7532 28.21664 } line ID:871597763
+2016-05-31 Debug Start Save diamond 14 D:\MICAPS4.0\\data\tmp\m14_13332.dat
+2016-05-31 Debug Save LINES 0
+2016-05-31 Debug Save LINES_SYMBOL 3
+2016-05-31 Debug Save SYMBOLS 0
+2016-05-31 Debug Save CLOSED_CONTOURS 0
+2016-05-31 Debug Save STATION_SITUATION
+2016-05-31 Debug Save FILLAREA 0
+2016-05-31 Debug Save NOTES_SYMBOL 0
+2016-05-31 Debug Save WithProp_LINESYMBOLS 0
+2016-05-31 Debug End Save diamond 14 D:\MICAPS4.0\data\tmp\m14_13332.dat
+2016-05-31 Debug LengFeng_1MapTool action complete:{120.9637 36.30188 120.8074 36.20288 120.6526 36.10266 120.4995 36.00124 120.3479 35.89863 120.1979 35.79483 120.0495 35.68985 119.9026 35.58371 119.7574 35.47639 119.6136 35.36792 118.9902 34.87024 118.3931 34.35458 117.8174 33.82578 117.258 33.28851 116.71 32.74728 116.1682 32.20647 115.6276 31.6703 115.0833 31.14287 114.5303 30.62809 114.158 30.29663 113.7797 29.97223 113.3954 29.65477 113.0051 29.34415 112.6086 29.04024 112.206 28.74292 111.7973 28.45207 111.3824 28.16757 110.9612 27.88928 } line ID:27443084
+2016-05-31 Debug NL MapTool Mouse down:{95.2241073411806 37.0840912535047}
+2016-05-31 Debug Start Save diamond 14 D:\MICAPS4.0\\data\tmp\m14_13332.dat
+2016-05-31 Debug Save LINES 0
+2016-05-31 Debug Save LINES_SYMBOL 3
+2016-05-31 Debug Save SYMBOLS 1
+2016-05-31 Debug Save CLOSED_CONTOURS 0
+2016-05-31 Debug Save STATION_SITUATION
+2016-05-31 Debug Save FILLAREA 0
+2016-05-31 Debug Save NOTES_SYMBOL 0
+2016-05-31 Debug Save WithProp_LINESYMBOLS 0
+2016-05-31 Debug End Save diamond 14 D:\MICAPS4.0\data\tmp\m14_13332.dat
+2016-05-31 Debug NL MapTool Mouse down:{95.2241073411806 37.0840912535047}
+2016-05-31 Debug Start Save diamond 14 D:\MICAPS4.0\\data\tmp\m14_13332.dat
+2016-05-31 Debug Save LINES 0
+2016-05-31 Debug Save LINES_SYMBOL 3
+2016-05-31 Debug Save SYMBOLS 2
+2016-05-31 Debug Save CLOSED_CONTOURS 0
+2016-05-31 Debug Save STATION_SITUATION
+2016-05-31 Debug Save FILLAREA 0
+2016-05-31 Debug Save NOTES_SYMBOL 0
+2016-05-31 Debug Save WithProp_LINESYMBOLS 0
+2016-05-31 Debug End Save diamond 14 D:\MICAPS4.0\data\tmp\m14_13332.dat
+2016-05-31 Debug NL MapTool Mouse down:{95.2797412767718 36.844953506977}
+2016-05-31 Debug Start Save diamond 14 D:\MICAPS4.0\\data\tmp\m14_13332.dat
+2016-05-31 Debug Save LINES 0
+2016-05-31 Debug Save LINES_SYMBOL 3
+2016-05-31 Debug Save SYMBOLS 3
+2016-05-31 Debug Save CLOSED_CONTOURS 0
+2016-05-31 Debug Save STATION_SITUATION
+2016-05-31 Debug Save FILLAREA 0
+2016-05-31 Debug Save NOTES_SYMBOL 0
+2016-05-31 Debug Save WithProp_LINESYMBOLS 0
+2016-05-31 Debug End Save diamond 14 D:\MICAPS4.0\data\tmp\m14_13332.dat
+2016-05-31 Debug NL MapTool Mouse down:{103.006314960073 31.6246651478786}
+2016-05-31 Debug Start Save diamond 14 D:\MICAPS4.0\\data\tmp\m14_13332.dat
+2016-05-31 Debug Save LINES 0
+2016-05-31 Debug Save LINES_SYMBOL 3
+2016-05-31 Debug Save SYMBOLS 4
+2016-05-31 Debug Save CLOSED_CONTOURS 0
+2016-05-31 Debug Save STATION_SITUATION
+2016-05-31 Debug Save FILLAREA 0
+2016-05-31 Debug Save NOTES_SYMBOL 0
+2016-05-31 Debug Save WithProp_LINESYMBOLS 0
+2016-05-31 Debug End Save diamond 14 D:\MICAPS4.0\data\tmp\m14_13332.dat
+2016-05-31 Debug NL MapTool Mouse down:{103.062040128025 31.6288325324124}
+2016-05-31 Debug Start Save diamond 14 D:\MICAPS4.0\\data\tmp\m14_13332.dat
+2016-05-31 Debug Save LINES 0
+2016-05-31 Debug Save LINES_SYMBOL 3
+2016-05-31 Debug Save SYMBOLS 5
+2016-05-31 Debug Save CLOSED_CONTOURS 0
+2016-05-31 Debug Save STATION_SITUATION
+2016-05-31 Debug Save FILLAREA 0
+2016-05-31 Debug Save NOTES_SYMBOL 0
+2016-05-31 Debug Save WithProp_LINESYMBOLS 0
+2016-05-31 Debug End Save diamond 14 D:\MICAPS4.0\data\tmp\m14_13332.dat
+2016-05-31 Debug NL MapTool Mouse down:{102.27214976825 30.1761084596829}
+2016-05-31 Debug Start Save diamond 14 D:\MICAPS4.0\\data\tmp\m14_13332.dat
+2016-05-31 Debug Save LINES 0
+2016-05-31 Debug Save LINES_SYMBOL 3
+2016-05-31 Debug Save SYMBOLS 6
+2016-05-31 Debug Save CLOSED_CONTOURS 0
+2016-05-31 Debug Save STATION_SITUATION
+2016-05-31 Debug Save FILLAREA 0
+2016-05-31 Debug Save NOTES_SYMBOL 0
+2016-05-31 Debug Save WithProp_LINESYMBOLS 0
+2016-05-31 Debug End Save diamond 14 D:\MICAPS4.0\data\tmp\m14_13332.dat
+2016-05-31 Debug NL MapTool Mouse down:{100.035759184674 32.7061984163724}
+2016-05-31 Debug Start Save diamond 14 D:\MICAPS4.0\\data\tmp\m14_13332.dat
+2016-05-31 Debug Save LINES 0
+2016-05-31 Debug Save LINES_SYMBOL 3
+2016-05-31 Debug Save SYMBOLS 7
+2016-05-31 Debug Save CLOSED_CONTOURS 0
+2016-05-31 Debug Save STATION_SITUATION
+2016-05-31 Debug Save FILLAREA 0
+2016-05-31 Debug Save NOTES_SYMBOL 0
+2016-05-31 Debug Save WithProp_LINESYMBOLS 0
+2016-05-31 Debug End Save diamond 14 D:\MICAPS4.0\data\tmp\m14_13332.dat
+2016-05-31 Debug NL MapTool Mouse down:{100.035759184674 32.7061984163724}
+2016-05-31 Debug Start Save diamond 14 D:\MICAPS4.0\\data\tmp\m14_13332.dat
+2016-05-31 Debug Save LINES 0
+2016-05-31 Debug Save LINES_SYMBOL 3
+2016-05-31 Debug Save SYMBOLS 8
+2016-05-31 Debug Save CLOSED_CONTOURS 0
+2016-05-31 Debug Save STATION_SITUATION
+2016-05-31 Debug Save FILLAREA 0
+2016-05-31 Debug Save NOTES_SYMBOL 0
+2016-05-31 Debug Save WithProp_LINESYMBOLS 0
+2016-05-31 Debug End Save diamond 14 D:\MICAPS4.0\data\tmp\m14_13332.dat
+2016-05-31 Debug NL MapTool Mouse down:{99.7290143095477 30.5978900961641}
+2016-05-31 Debug Start Save diamond 14 D:\MICAPS4.0\\data\tmp\m14_13332.dat
+2016-05-31 Debug Save LINES 0
+2016-05-31 Debug Save LINES_SYMBOL 3
+2016-05-31 Debug Save SYMBOLS 9
+2016-05-31 Debug Save CLOSED_CONTOURS 0
+2016-05-31 Debug Save STATION_SITUATION
+2016-05-31 Debug Save FILLAREA 0
+2016-05-31 Debug Save NOTES_SYMBOL 0
+2016-05-31 Debug Save WithProp_LINESYMBOLS 0
+2016-05-31 Debug End Save diamond 14 D:\MICAPS4.0\data\tmp\m14_13332.dat
+2016-05-31 Debug NL MapTool Mouse down:{96.4240480976425 31.8141243599816}
+2016-05-31 Debug Start Save diamond 14 D:\MICAPS4.0\\data\tmp\m14_13332.dat
+2016-05-31 Debug Save LINES 0
+2016-05-31 Debug Save LINES_SYMBOL 3
+2016-05-31 Debug Save SYMBOLS 10
+2016-05-31 Debug Save CLOSED_CONTOURS 0
+2016-05-31 Debug Save STATION_SITUATION
+2016-05-31 Debug Save FILLAREA 0
+2016-05-31 Debug Save NOTES_SYMBOL 0
+2016-05-31 Debug Save WithProp_LINESYMBOLS 0
+2016-05-31 Debug End Save diamond 14 D:\MICAPS4.0\data\tmp\m14_13332.dat
+2016-05-31 Debug NL MapTool Mouse down:{94.6925067799937 34.4340183759203}
+2016-05-31 Debug Start Save diamond 14 D:\MICAPS4.0\\data\tmp\m14_13332.dat
+2016-05-31 Debug Save LINES 0
+2016-05-31 Debug Save LINES_SYMBOL 3
+2016-05-31 Debug Save SYMBOLS 11
+2016-05-31 Debug Save CLOSED_CONTOURS 0
+2016-05-31 Debug Save STATION_SITUATION
+2016-05-31 Debug Save FILLAREA 0
+2016-05-31 Debug Save NOTES_SYMBOL 0
+2016-05-31 Debug Save WithProp_LINESYMBOLS 0
+2016-05-31 Debug End Save diamond 14 D:\MICAPS4.0\data\tmp\m14_13332.dat
+2016-05-31 Debug NL MapTool Mouse down:{93.1823408876319 35.9111998811388}
+2016-05-31 Debug Start Save diamond 14 D:\MICAPS4.0\\data\tmp\m14_13332.dat
+2016-05-31 Debug Save LINES 0
+2016-05-31 Debug Save LINES_SYMBOL 3
+2016-05-31 Debug Save SYMBOLS 12
+2016-05-31 Debug Save CLOSED_CONTOURS 0
+2016-05-31 Debug Save STATION_SITUATION
+2016-05-31 Debug Save FILLAREA 0
+2016-05-31 Debug Save NOTES_SYMBOL 0
+2016-05-31 Debug Save WithProp_LINESYMBOLS 0
+2016-05-31 Debug End Save diamond 14 D:\MICAPS4.0\data\tmp\m14_13332.dat
+2016-05-31 Debug Start Save diamond 14 D:\MICAPS4.0\\data\tmp\m14_13332.dat
+2016-05-31 Debug Save LINES 0
+2016-05-31 Debug Save LINES_SYMBOL 0
+2016-05-31 Debug Save SYMBOLS 1
+2016-05-31 Debug Save CLOSED_CONTOURS 0
+2016-05-31 Debug Save STATION_SITUATION
+2016-05-31 Debug Save FILLAREA 0
+2016-05-31 Debug Save NOTES_SYMBOL 1
+2016-05-31 Debug Save WithProp_LINESYMBOLS 0
+2016-05-31 Debug End Save diamond 14 D:\MICAPS4.0\data\tmp\m14_13332.dat
+2016-05-31 Debug ZhuShiText added,Content:ABC pos:{ 98.7494325283444,38.7292136130974}
+2016-05-31 Debug Loading module MicapsDataBinding...
+2016-05-31 Debug Module MicapsDataBinding loaded, elapsed 34 ms
+2016-05-31 Debug Loading module Typhoon...
+2016-05-31 Debug Module Typhoon loaded, elapsed 11 ms
+2016-05-31 Debug Start test file format D:/MICAPS4.0/zht/云图/image/equal/ir1.txt, Diamond14DataBinding
+2016-05-31 Debug End test file format D:/MICAPS4.0/zht/云图/image/equal/ir1.txt, elapsed 63 ms
+2016-05-31 Debug Start test file format D:/MICAPS4.0/zht/云图/image/equal/ir1.txt, RadarDataBinding
+2016-05-31 Debug End test file format D:/MICAPS4.0/zht/云图/image/equal/ir1.txt, elapsed 3 ms
+2016-05-31 Debug Start test file format D:/MICAPS4.0/zht/云图/image/equal/ir1.txt, EnsembleForecastDataBinding
+2016-05-31 Debug End test file format D:/MICAPS4.0/zht/云图/image/equal/ir1.txt, elapsed 1 ms
+2016-05-31 Debug Start test file format D:/MICAPS4.0/zht/云图/image/equal/ir1.txt, MicapsDataBinding
+2016-05-31 Debug End test file format D:/MICAPS4.0/zht/云图/image/equal/ir1.txt, elapsed 4 ms
+2016-05-31 Debug Start create layer for file D:/MICAPS4.0/zht/云图/image/equal/ir1.txt
+2016-05-31 Debug Find configuration node Satellite/Image/Equal/IR1 failed, rollback using raw file system api
+2016-05-31 Debug Start test file format g:/micaps/Satellite/Image/Equal/IR1/ANI_IR1_R04_20160531_1345_FY2E.AWX, Diamond14DataBinding
+2016-05-31 Debug End test file format g:/micaps/Satellite/Image/Equal/IR1/ANI_IR1_R04_20160531_1345_FY2E.AWX, elapsed 235 ms
+2016-05-31 Debug Start test file format g:/micaps/Satellite/Image/Equal/IR1/ANI_IR1_R04_20160531_1345_FY2E.AWX, RadarDataBinding
+2016-05-31 Debug End test file format g:/micaps/Satellite/Image/Equal/IR1/ANI_IR1_R04_20160531_1345_FY2E.AWX, elapsed 1 ms
+2016-05-31 Debug Start test file format g:/micaps/Satellite/Image/Equal/IR1/ANI_IR1_R04_20160531_1345_FY2E.AWX, EnsembleForecastDataBinding
+2016-05-31 Debug End test file format g:/micaps/Satellite/Image/Equal/IR1/ANI_IR1_R04_20160531_1345_FY2E.AWX, elapsed 0 ms
+2016-05-31 Debug Start test file format g:/micaps/Satellite/Image/Equal/IR1/ANI_IR1_R04_20160531_1345_FY2E.AWX, MicapsDataBinding
+2016-05-31 Debug End test file format g:/micaps/Satellite/Image/Equal/IR1/ANI_IR1_R04_20160531_1345_FY2E.AWX, elapsed 80 ms
+2016-05-31 Debug Start create layer for file g:/micaps/Satellite/Image/Equal/IR1/ANI_IR1_R04_20160531_1345_FY2E.AWX
+2016-05-31 Debug Find configuration node Satellite/Image/Equal/IR1 failed, rollback using raw file system api
+2016-05-31 Debug Open layer 2016年05月31日 13:45 FY2E, with style key Cloud/AwxProduct1
+2016-05-31 Debug End create layer for file g:/micaps/Satellite/Image/Equal/IR1/ANI_IR1_R04_20160531_1345_FY2E.AWX, elapsed 165 ms
+2016-05-31 Debug User opened file:g:/micaps/Satellite/Image/Equal/IR1/ANI_IR1_R04_20160531_1345_FY2E.AWX, through zht file: D:/MICAPS4.0/zht/云图/image/equal/ir1.txt
+2016-05-31 Debug End create layer for file D:/MICAPS4.0/zht/云图/image/equal/ir1.txt, elapsed 747 ms
+2016-05-31 Debug Begin loading file and rendering layer 2016年05月31日 13:45 FY2E
+2016-05-31 Debug End loading and rendering layer 2016年05月31日 13:45 FY2E, elapsed 306 ms
+2016-05-31 Debug Find configuration node Satellite/Image/Equal/IR1 failed, rollback using raw file system api
+2016-05-31 Debug Find configuration node Satellite/Image/Equal/IR1 failed, rollback using raw file system api
+2016-05-31 Debug Find configuration node Satellite/Image/Equal/IR1 failed, rollback using raw file system api
+2016-05-31 Debug Find configuration node Satellite/Image/Equal/IR1 failed, rollback using raw file system api
+2016-05-31 Debug Find configuration node Satellite/Image/Equal/IR1 failed, rollback using raw file system api
+2016-05-31 Debug Begin loading file and rendering layer 
+2016-05-31 Debug End loading and rendering layer 2016年05月31日 06:00 FY2G, elapsed 123 ms
+2016-05-31 Debug Find configuration node Satellite/Image/Equal/IR1 failed, rollback using raw file system api
+2016-05-31 Debug Begin loading file and rendering layer 
+2016-05-31 Debug End loading and rendering layer 2016年05月31日 04:00 FY2G, elapsed 121 ms
+2016-05-31 Debug Find configuration node Satellite/Image/Equal/IR1 failed, rollback using raw file system api
+2016-05-31 Debug Find configuration node Satellite/Image/Equal/IR1 failed, rollback using raw file system api
+2016-05-31 Debug Find configuration node Satellite/Image/Equal/IR1 failed, rollback using raw file system api
+2016-05-31 Debug Find configuration node Satellite/Image/Equal/IR1 failed, rollback using raw file system api
+2016-05-31 Debug Begin loading file and rendering layer 
+2016-05-31 Debug End loading and rendering layer 2016年05月31日 03:00 FY2G, elapsed 104 ms
+2016-05-31 Debug Find configuration node Satellite/Image/Equal/IR1 failed, rollback using raw file system api
+2016-05-31 Debug Find configuration node Satellite/Image/Equal/IR1 failed, rollback using raw file system api
+2016-05-31 Debug Find configuration node Satellite/Image/Equal/IR1 failed, rollback using raw file system api
+2016-05-31 Debug Find configuration node Satellite/Image/Equal/IR1 failed, rollback using raw file system api
+2016-05-31 Debug Begin loading file and rendering layer 
+2016-05-31 Debug End loading and rendering layer 2016年05月30日 23:00 FY2G, elapsed 107 ms
+2016-05-31 Debug Find configuration node Satellite/Image/Equal/IR1 failed, rollback using raw file system api
+2016-05-31 Debug Find configuration node Satellite/Image/Equal/IR1 failed, rollback using raw file system api
+2016-05-31 Debug Find configuration node Satellite/Image/Equal/IR1 failed, rollback using raw file system api
+2016-05-31 Debug Begin loading file and rendering layer 
+2016-05-31 Debug End loading and rendering layer 2016年05月31日 00:00 FY2G, elapsed 136 ms
+2016-05-31 Debug Find configuration node Satellite/Image/Equal/IR1 failed, rollback using raw file system api
+2016-05-31 Debug Find configuration node Satellite/Image/Equal/IR1 failed, rollback using raw file system api
+2016-05-31 Debug Find configuration node Satellite/Image/Equal/IR1 failed, rollback using raw file system api
+2016-05-31 Debug Find configuration node Satellite/Image/Equal/IR1 failed, rollback using raw file system api
+2016-05-31 Debug Find configuration node Satellite/Image/Equal/IR1 failed, rollback using raw file system api
+2016-05-31 Debug Find configuration node Satellite/Image/Equal/IR1 failed, rollback using raw file system api
+2016-05-31 Debug Find configuration node Satellite/Image/Equal/IR1 failed, rollback using raw file system api
+2016-05-31 Debug Find configuration node Satellite/Image/Equal/IR1 failed, rollback using raw file system api
+2016-05-31 Debug Find configuration node Satellite/Image/Equal/IR1 failed, rollback using raw file system api
+2016-05-31 Debug Begin loading file and rendering layer 
+2016-05-31 Debug End loading and rendering layer 2016年05月31日 01:00 FY2G, elapsed 94 ms
+2016-05-31 Debug Find configuration node Satellite/Image/Equal/IR1 failed, rollback using raw file system api
+2016-05-31 Debug Find configuration node Satellite/Image/Equal/IR1 failed, rollback using raw file system api
+2016-05-31 Debug Find configuration node Satellite/Image/Equal/IR1 failed, rollback using raw file system api
+2016-05-31 Debug Find configuration node Satellite/Image/Equal/IR1 failed, rollback using raw file system api
+2016-05-31 Debug Begin loading file and rendering layer 
+2016-05-31 Debug End loading and rendering layer 2016年05月30日 22:00 FY2G, elapsed 103 ms
+2016-05-31 Debug Find configuration node Satellite/Image/Equal/IR1 failed, rollback using raw file system api
+2016-05-31 Debug Find configuration node Satellite/Image/Equal/IR1 failed, rollback using raw file system api
+2016-05-31 Debug Begin loading file and rendering layer 
+2016-05-31 Debug End loading and rendering layer 2016年05月30日 22:30 FY2E, elapsed 117 ms
+2016-05-31 Debug Find configuration node Satellite/Image/Equal/IR1 failed, rollback using raw file system api
+2016-05-31 Debug Find configuration node Satellite/Image/Equal/IR1 failed, rollback using raw file system api
+2016-05-31 Debug Begin loading file and rendering layer 
+2016-05-31 Debug End loading and rendering layer 2016年05月30日 23:00 FY2G, elapsed 104 ms
+2016-05-31 Debug Find configuration node Satellite/Image/Equal/IR1 failed, rollback using raw file system api
+2016-05-31 Debug Find configuration node Satellite/Image/Equal/IR1 failed, rollback using raw file system api
+2016-05-31 Debug Begin loading file and rendering layer 
+2016-05-31 Debug End loading and rendering layer 2016年05月30日 23:30 FY2E, elapsed 103 ms
+2016-05-31 Debug Find configuration node Satellite/Image/Equal/IR1 failed, rollback using raw file system api
+2016-05-31 Debug Find configuration node Satellite/Image/Equal/IR1 failed, rollback using raw file system api
+2016-05-31 Debug Begin loading file and rendering layer 
+2016-05-31 Debug End loading and rendering layer 2016年05月31日 00:00 FY2G, elapsed 146 ms
+2016-05-31 Debug Find configuration node Satellite/Image/Equal/IR1 failed, rollback using raw file system api
+2016-05-31 Debug Find configuration node Satellite/Image/Equal/IR1 failed, rollback using raw file system api
+2016-05-31 Debug Begin loading file and rendering layer 
+2016-05-31 Debug End loading and rendering layer 2016年05月31日 00:30 FY2E, elapsed 101 ms
+2016-05-31 Debug Find configuration node Satellite/Image/Equal/IR1 failed, rollback using raw file system api
+2016-05-31 Debug Find configuration node Satellite/Image/Equal/IR1 failed, rollback using raw file system api
+2016-05-31 Debug Begin loading file and rendering layer 
+2016-05-31 Debug End loading and rendering layer 2016年05月31日 01:00 FY2G, elapsed 102 ms
+2016-05-31 Debug Find configuration node Satellite/Image/Equal/IR1 failed, rollback using raw file system api
+2016-05-31 Debug Find configuration node Satellite/Image/Equal/IR1 failed, rollback using raw file system api
+2016-05-31 Debug Begin loading file and rendering layer 
+2016-05-31 Debug End loading and rendering layer 2016年05月31日 01:30 FY2E, elapsed 99 ms
+2016-05-31 Debug Find configuration node Satellite/Image/Equal/IR1 failed, rollback using raw file system api
+2016-05-31 Debug Find configuration node Satellite/Image/Equal/IR1 failed, rollback using raw file system api
+2016-05-31 Debug Begin loading file and rendering layer 
+2016-05-31 Debug End loading and rendering layer 2016年05月31日 02:00 FY2G, elapsed 116 ms
+2016-05-31 Debug Find configuration node Satellite/Image/Equal/IR1 failed, rollback using raw file system api
+2016-05-31 Debug Find configuration node Satellite/Image/Equal/IR1 failed, rollback using raw file system api
+2016-05-31 Debug Begin loading file and rendering layer 
+2016-05-31 Debug End loading and rendering layer 2016年05月31日 02:30 FY2E, elapsed 110 ms
+2016-05-31 Debug Find configuration node Satellite/Image/Equal/IR1 failed, rollback using raw file system api
+2016-05-31 Debug Find configuration node Satellite/Image/Equal/IR1 failed, rollback using raw file system api
+2016-05-31 Debug Begin loading file and rendering layer 
+2016-05-31 Debug End loading and rendering layer 2016年05月31日 03:00 FY2G, elapsed 111 ms
+2016-05-31 Debug Find configuration node Satellite/Image/Equal/IR1 failed, rollback using raw file system api
+2016-05-31 Debug Find configuration node Satellite/Image/Equal/IR1 failed, rollback using raw file system api
+2016-05-31 Debug Begin loading file and rendering layer 
+2016-05-31 Debug End loading and rendering layer 2016年05月31日 03:30 FY2E, elapsed 97 ms
+2016-05-31 Debug Find configuration node Satellite/Image/Equal/IR1 failed, rollback using raw file system api
+2016-05-31 Debug Find configuration node Satellite/Image/Equal/IR1 failed, rollback using raw file system api
+2016-05-31 Debug Begin loading file and rendering layer 
+2016-05-31 Debug End loading and rendering layer 2016年05月31日 04:00 FY2G, elapsed 99 ms
+2016-05-31 Debug Find configuration node Satellite/Image/Equal/IR1 failed, rollback using raw file system api
+2016-05-31 Debug Find configuration node Satellite/Image/Equal/IR1 failed, rollback using raw file system api
+2016-05-31 Debug Begin loading file and rendering layer 
+2016-05-31 Debug End loading and rendering layer 2016年05月31日 04:30 FY2E, elapsed 95 ms
+2016-05-31 Debug Find configuration node Satellite/Image/Equal/IR1 failed, rollback using raw file system api
+2016-05-31 Debug Find configuration node Satellite/Image/Equal/IR1 failed, rollback using raw file system api
+2016-05-31 Debug Begin loading file and rendering layer 
+2016-05-31 Debug End loading and rendering layer 2016年05月31日 05:00 FY2G, elapsed 106 ms
+2016-05-31 Debug Find configuration node Satellite/Image/Equal/IR1 failed, rollback using raw file system api
+2016-05-31 Debug Find configuration node Satellite/Image/Equal/IR1 failed, rollback using raw file system api
+2016-05-31 Debug Begin loading file and rendering layer 
+2016-05-31 Debug End loading and rendering layer 2016年05月31日 05:30 FY2E, elapsed 102 ms
+2016-05-31 Debug Find configuration node Satellite/Image/Equal/IR1 failed, rollback using raw file system api
+2016-05-31 Debug Find configuration node Satellite/Image/Equal/IR1 failed, rollback using raw file system api
+2016-05-31 Debug Begin loading file and rendering layer 
+2016-05-31 Debug End loading and rendering layer 2016年05月31日 06:00 FY2G, elapsed 99 ms
+2016-05-31 Debug Find configuration node Satellite/Image/Equal/IR1 failed, rollback using raw file system api
+2016-05-31 Debug Find configuration node Satellite/Image/Equal/IR1 failed, rollback using raw file system api
+2016-05-31 Debug Find configuration node Satellite/Image/Equal/IR1 failed, rollback using raw file system api
+2016-05-31 Debug Find configuration node Satellite/Image/Equal/IR1 failed, rollback using raw file system api
+2016-05-31 Debug Begin loading file and rendering layer 
+2016-05-31 Debug End loading and rendering layer 2016年05月31日 05:00 FY2G, elapsed 120 ms
+2016-05-31 Debug Find configuration node Satellite/Image/Equal/IR1 failed, rollback using raw file system api
+2016-05-31 Debug Find configuration node Satellite/Image/Equal/IR1 failed, rollback using raw file system api
+2016-05-31 Debug Find configuration node Satellite/Image/Equal/IR1 failed, rollback using raw file system api
+2016-05-31 Debug Begin loading file and rendering layer 
+2016-05-31 Debug End loading and rendering layer 2016年05月31日 06:00 FY2G, elapsed 102 ms
+2016-05-31 Debug Find configuration node Satellite/Image/Equal/IR1 failed, rollback using raw file system api
+2016-05-31 Debug Find configuration node Satellite/Image/Equal/IR1 failed, rollback using raw file system api
+2016-05-31 Debug Start test file format D:/MICAPS4.0/zht/云图/image/equal/ir1.txt, Diamond14DataBinding
+2016-05-31 Debug End test file format D:/MICAPS4.0/zht/云图/image/equal/ir1.txt, elapsed 1 ms
+2016-05-31 Debug Start test file format D:/MICAPS4.0/zht/云图/image/equal/ir1.txt, RadarDataBinding
+2016-05-31 Debug End test file format D:/MICAPS4.0/zht/云图/image/equal/ir1.txt, elapsed 0 ms
+2016-05-31 Debug Start test file format D:/MICAPS4.0/zht/云图/image/equal/ir1.txt, EnsembleForecastDataBinding
+2016-05-31 Debug End test file format D:/MICAPS4.0/zht/云图/image/equal/ir1.txt, elapsed 0 ms
+2016-05-31 Debug Start test file format D:/MICAPS4.0/zht/云图/image/equal/ir1.txt, MicapsDataBinding
+2016-05-31 Debug End test file format D:/MICAPS4.0/zht/云图/image/equal/ir1.txt, elapsed 0 ms
+2016-05-31 Debug Start create layer for file D:/MICAPS4.0/zht/云图/image/equal/ir1.txt
+2016-05-31 Debug Find configuration node Satellite/Image/Equal/IR1 failed, rollback using raw file system api
+2016-05-31 Debug Start test file format g:/micaps/Satellite/Image/Equal/IR1/ANI_IR1_R04_20160531_1400_FY2G.AWX, Diamond14DataBinding
+2016-05-31 Debug End test file format g:/micaps/Satellite/Image/Equal/IR1/ANI_IR1_R04_20160531_1400_FY2G.AWX, elapsed 235 ms
+2016-05-31 Debug Start test file format g:/micaps/Satellite/Image/Equal/IR1/ANI_IR1_R04_20160531_1400_FY2G.AWX, RadarDataBinding
+2016-05-31 Debug End test file format g:/micaps/Satellite/Image/Equal/IR1/ANI_IR1_R04_20160531_1400_FY2G.AWX, elapsed 1 ms
+2016-05-31 Debug Start test file format g:/micaps/Satellite/Image/Equal/IR1/ANI_IR1_R04_20160531_1400_FY2G.AWX, EnsembleForecastDataBinding
+2016-05-31 Debug End test file format g:/micaps/Satellite/Image/Equal/IR1/ANI_IR1_R04_20160531_1400_FY2G.AWX, elapsed 0 ms
+2016-05-31 Debug Start test file format g:/micaps/Satellite/Image/Equal/IR1/ANI_IR1_R04_20160531_1400_FY2G.AWX, MicapsDataBinding
+2016-05-31 Debug End test file format g:/micaps/Satellite/Image/Equal/IR1/ANI_IR1_R04_20160531_1400_FY2G.AWX, elapsed 0 ms
+2016-05-31 Debug Start create layer for file g:/micaps/Satellite/Image/Equal/IR1/ANI_IR1_R04_20160531_1400_FY2G.AWX
+2016-05-31 Debug Find configuration node Satellite/Image/Equal/IR1 failed, rollback using raw file system api
+2016-05-31 Debug Open layer 2016年05月31日 14:00 FY2G, with style key Cloud/AwxProduct1
+2016-05-31 Debug End create layer for file g:/micaps/Satellite/Image/Equal/IR1/ANI_IR1_R04_20160531_1400_FY2G.AWX, elapsed 42 ms
+2016-05-31 Debug User opened file:g:/micaps/Satellite/Image/Equal/IR1/ANI_IR1_R04_20160531_1400_FY2G.AWX, through zht file: D:/MICAPS4.0/zht/云图/image/equal/ir1.txt
+2016-05-31 Debug End create layer for file D:/MICAPS4.0/zht/云图/image/equal/ir1.txt, elapsed 394 ms
+2016-05-31 Debug Begin loading file and rendering layer 2016年05月31日 14:00 FY2G
+2016-05-31 Debug End loading and rendering layer 2016年05月31日 14:00 FY2G, elapsed 99 ms
+2016-05-31 Debug Find configuration node Satellite/Image/Equal/IR1 failed, rollback using raw file system api
+2016-05-31 Debug Begin loading file and rendering layer 
+2016-05-31 Debug End loading and rendering layer 2016年05月31日 13:45 FY2E, elapsed 134 ms
+2016-05-31 Debug Find configuration node Satellite/Image/Equal/IR1 failed, rollback using raw file system api
+2016-05-31 Debug Begin loading file and rendering layer 
+2016-05-31 Debug End loading and rendering layer 2016年05月31日 13:15 FY2E, elapsed 104 ms
+2016-05-31 Debug Find configuration node Satellite/Image/Equal/IR1 failed, rollback using raw file system api
+2016-05-31 Debug Begin loading file and rendering layer 
+2016-05-31 Debug End loading and rendering layer 2016年05月31日 13:00 FY2G, elapsed 109 ms
+2016-05-31 Debug Find configuration node Satellite/Image/Equal/IR1 failed, rollback using raw file system api
+2016-05-31 Debug Begin loading file and rendering layer 
+2016-05-31 Debug End loading and rendering layer 2016年05月31日 12:45 FY2E, elapsed 101 ms
+2016-05-31 Debug Find configuration node Satellite/Image/Equal/IR1 failed, rollback using raw file system api
+2016-05-31 Debug Begin loading file and rendering layer 
+2016-05-31 Debug End loading and rendering layer 2016年05月31日 12:30 FY2G, elapsed 106 ms
+2016-05-31 Debug Find configuration node Satellite/Image/Equal/IR1 failed, rollback using raw file system api
+2016-05-31 Debug Begin loading file and rendering layer 
+2016-05-31 Debug End loading and rendering layer 2016年05月31日 12:15 FY2E, elapsed 100 ms
+2016-05-31 Debug Start test file format D:/MICAPS4.0/zht/地面观测/地面填图/地面天气图客观分析.txt, Diamond14DataBinding
+2016-05-31 Debug End test file format D:/MICAPS4.0/zht/地面观测/地面填图/地面天气图客观分析.txt, elapsed 24 ms
+2016-05-31 Debug Start test file format D:/MICAPS4.0/zht/地面观测/地面填图/地面天气图客观分析.txt, RadarDataBinding
+2016-05-31 Debug End test file format D:/MICAPS4.0/zht/地面观测/地面填图/地面天气图客观分析.txt, elapsed 1 ms
+2016-05-31 Debug Start test file format D:/MICAPS4.0/zht/地面观测/地面填图/地面天气图客观分析.txt, EnsembleForecastDataBinding
+2016-05-31 Debug End test file format D:/MICAPS4.0/zht/地面观测/地面填图/地面天气图客观分析.txt, elapsed 0 ms
+2016-05-31 Debug Start test file format D:/MICAPS4.0/zht/地面观测/地面填图/地面天气图客观分析.txt, MicapsDataBinding
+2016-05-31 Debug End test file format D:/MICAPS4.0/zht/地面观测/地面填图/地面天气图客观分析.txt, elapsed 0 ms
+2016-05-31 Debug Start create layer for file D:/MICAPS4.0/zht/地面观测/地面填图/地面天气图客观分析.txt
+2016-05-31 Debug Start test file format g:/micaps/SURFACE/PLOT/16053114.000, Diamond14DataBinding
+2016-05-31 Debug End test file format g:/micaps/SURFACE/PLOT/16053114.000, elapsed 97 ms
+2016-05-31 Debug Start test file format g:/micaps/SURFACE/PLOT/16053114.000, RadarDataBinding
+2016-05-31 Debug End test file format g:/micaps/SURFACE/PLOT/16053114.000, elapsed 1 ms
+2016-05-31 Debug Start test file format g:/micaps/SURFACE/PLOT/16053114.000, EnsembleForecastDataBinding
+2016-05-31 Debug End test file format g:/micaps/SURFACE/PLOT/16053114.000, elapsed 0 ms
+2016-05-31 Debug Start test file format g:/micaps/SURFACE/PLOT/16053114.000, MicapsDataBinding
+2016-05-31 Debug End test file format g:/micaps/SURFACE/PLOT/16053114.000, elapsed 30 ms
+2016-05-31 Debug Start create layer for file g:/micaps/SURFACE/PLOT/16053114.000
+2016-05-31 Debug Open layer 16053114.000, with style key Station/Diamond1
+2016-05-31 Debug End create layer for file g:/micaps/SURFACE/PLOT/16053114.000, elapsed 80 ms
+2016-05-31 Debug User opened file:g:/micaps/SURFACE/PLOT/16053114.000, through zht file: D:/MICAPS4.0/zht/地面观测/地面填图/地面天气图客观分析.txt
+2016-05-31 Debug Find configuration node surface/p0/ failed, rollback using raw file system api
+2016-05-31 Debug Start test file format g:/micaps/surface/p0/16053114.000, Diamond14DataBinding
+2016-05-31 Debug End test file format g:/micaps/surface/p0/16053114.000, elapsed 4 ms
+2016-05-31 Debug Start test file format g:/micaps/surface/p0/16053114.000, RadarDataBinding
+2016-05-31 Debug End test file format g:/micaps/surface/p0/16053114.000, elapsed 0 ms
+2016-05-31 Debug Start test file format g:/micaps/surface/p0/16053114.000, EnsembleForecastDataBinding
+2016-05-31 Debug End test file format g:/micaps/surface/p0/16053114.000, elapsed 0 ms
+2016-05-31 Debug Start test file format g:/micaps/surface/p0/16053114.000, MicapsDataBinding
+2016-05-31 Debug End test file format g:/micaps/surface/p0/16053114.000, elapsed 0 ms
+2016-05-31 Debug Start create layer for file g:/micaps/surface/p0/16053114.000
+2016-05-31 Debug Open layer 16年05月31日14时海平面气压场, with style key Grid/Grid
+2016-05-31 Debug End create layer for file g:/micaps/surface/p0/16053114.000, elapsed 32 ms
+2016-05-31 Debug User opened file:g:/micaps/surface/p0/16053114.000, through zht file: D:/MICAPS4.0/zht/地面观测/地面填图/地面天气图客观分析.txt
+2016-05-31 Debug End create layer for file D:/MICAPS4.0/zht/地面观测/地面填图/地面天气图客观分析.txt, elapsed 1870 ms
+2016-05-31 Debug Begin loading file and rendering layer 16053114.000
+2016-05-31 Debug End loading and rendering layer 16年05月31日14时地面填图, elapsed 566 ms
+2016-05-31 Debug Begin loading file and rendering layer 16年05月31日14时海平面气压场
+2016-05-31 Debug End loading and rendering layer 16年05月31日14时海平面气压场, elapsed 225 ms
+2016-05-31 Debug Start test file format g:/micaps/SURFACE/PLOT/16053114.000, Diamond14DataBinding
+2016-05-31 Debug Start test file format g:/micaps/SURFACE/PLOT/16053108.000, Diamond14DataBinding
+2016-05-31 Debug Start test file format g:/micaps/SURFACE/PLOT/16053102.000, Diamond14DataBinding
+2016-05-31 Debug Start test file format g:/micaps/SURFACE/PLOT/16053020.000, Diamond14DataBinding
+2016-05-31 Debug Start test file format g:/micaps/SURFACE/PLOT/16053014.000, Diamond14DataBinding
+2016-05-31 Debug Start test file format g:/micaps/SURFACE/PLOT/16053008.000, Diamond14DataBinding
+2016-05-31 Debug Start test file format g:/micaps/SURFACE/PLOT/16053002.000, Diamond14DataBinding
+2016-05-31 Debug Start test file format g:/micaps/SURFACE/PLOT/16052920.000, Diamond14DataBinding
+2016-05-31 Debug End test file format g:/micaps/SURFACE/PLOT/16053102.000, elapsed 242 ms
+2016-05-31 Debug End test file format g:/micaps/SURFACE/PLOT/16053114.000, elapsed 266 ms
+2016-05-31 Debug End test file format g:/micaps/SURFACE/PLOT/16053108.000, elapsed 290 ms
+2016-05-31 Debug End test file format g:/micaps/SURFACE/PLOT/16053014.000, elapsed 325 ms
+2016-05-31 Debug Start test file format g:/micaps/SURFACE/PLOT/16053102.000, RadarDataBinding
+2016-05-31 Debug Start test file format g:/micaps/SURFACE/PLOT/16053114.000, RadarDataBinding
+2016-05-31 Debug Start test file format g:/micaps/SURFACE/PLOT/16053108.000, RadarDataBinding
+2016-05-31 Debug Start test file format g:/micaps/SURFACE/PLOT/16053014.000, RadarDataBinding
+2016-05-31 Debug End test file format g:/micaps/SURFACE/PLOT/16053108.000, elapsed 1 ms
+2016-05-31 Debug End test file format g:/micaps/SURFACE/PLOT/16053102.000, elapsed 2 ms
+2016-05-31 Debug Start test file format g:/micaps/SURFACE/PLOT/16053108.000, EnsembleForecastDataBinding
+2016-05-31 Debug End test file format g:/micaps/SURFACE/PLOT/16053014.000, elapsed 3 ms
+2016-05-31 Debug End test file format g:/micaps/SURFACE/PLOT/16053108.000, elapsed 0 ms
+2016-05-31 Debug Start test file format g:/micaps/SURFACE/PLOT/16053014.000, EnsembleForecastDataBinding
+2016-05-31 Debug End test file format g:/micaps/SURFACE/PLOT/16053014.000, elapsed 0 ms
+2016-05-31 Debug End test file format g:/micaps/SURFACE/PLOT/16053114.000, elapsed 9 ms
+2016-05-31 Debug Start test file format g:/micaps/SURFACE/PLOT/16053108.000, MicapsDataBinding
+2016-05-31 Debug Start test file format g:/micaps/SURFACE/PLOT/16053114.000, EnsembleForecastDataBinding
+2016-05-31 Debug End test file format g:/micaps/SURFACE/PLOT/16053114.000, elapsed 0 ms
+2016-05-31 Debug Start test file format g:/micaps/SURFACE/PLOT/16053114.000, MicapsDataBinding
+2016-05-31 Debug Start test file format g:/micaps/SURFACE/PLOT/16053014.000, MicapsDataBinding
+2016-05-31 Debug End test file format g:/micaps/SURFACE/PLOT/16053108.000, elapsed 12 ms
+2016-05-31 Debug End test file format g:/micaps/SURFACE/PLOT/16053114.000, elapsed 11 ms
+2016-05-31 Debug Start test file format g:/micaps/SURFACE/PLOT/16053102.000, EnsembleForecastDataBinding
+2016-05-31 Debug Start create layer for file g:/micaps/SURFACE/PLOT/16053108.000
+2016-05-31 Debug End test file format g:/micaps/SURFACE/PLOT/16053014.000, elapsed 21 ms
+2016-05-31 Debug Start create layer for file g:/micaps/SURFACE/PLOT/16053114.000
+2016-05-31 Debug End test file format g:/micaps/SURFACE/PLOT/16053102.000, elapsed 16 ms
+2016-05-31 Debug Start create layer for file g:/micaps/SURFACE/PLOT/16053014.000
+2016-05-31 Debug Open layer 16053108.000, with style key Station/Diamond1
+2016-05-31 Debug Start test file format g:/micaps/SURFACE/PLOT/16053102.000, MicapsDataBinding
+2016-05-31 Debug Open layer 16053114.000, with style key Station/Diamond1
+2016-05-31 Debug End create layer for file g:/micaps/SURFACE/PLOT/16053108.000, elapsed 28 ms
+2016-05-31 Debug End create layer for file g:/micaps/SURFACE/PLOT/16053114.000, elapsed 18 ms
+2016-05-31 Debug Open layer 16053014.000, with style key Station/Diamond1
+2016-05-31 Debug End create layer for file g:/micaps/SURFACE/PLOT/16053014.000, elapsed 8 ms
+2016-05-31 Debug End test file format g:/micaps/SURFACE/PLOT/16053102.000, elapsed 21 ms
+2016-05-31 Debug Start create layer for file g:/micaps/SURFACE/PLOT/16053102.000
+2016-05-31 Debug Open layer 16053102.000, with style key Station/Diamond1
+2016-05-31 Debug End create layer for file g:/micaps/SURFACE/PLOT/16053102.000, elapsed 17 ms
+2016-05-31 Debug Start test file format g:/micaps/SURFACE/PLOT/16052914.000, Diamond14DataBinding
+2016-05-31 Debug End test file format g:/micaps/SURFACE/PLOT/16053002.000, elapsed 999 ms
+2016-05-31 Debug Start test file format g:/micaps/SURFACE/PLOT/16053002.000, RadarDataBinding
+2016-05-31 Debug End test file format g:/micaps/SURFACE/PLOT/16053002.000, elapsed 2 ms
+2016-05-31 Debug Start test file format g:/micaps/SURFACE/PLOT/16053002.000, EnsembleForecastDataBinding
+2016-05-31 Debug End test file format g:/micaps/SURFACE/PLOT/16053002.000, elapsed 3 ms
+2016-05-31 Debug Start test file format g:/micaps/SURFACE/PLOT/16053002.000, MicapsDataBinding
+2016-05-31 Debug End test file format g:/micaps/SURFACE/PLOT/16053002.000, elapsed 23 ms
+2016-05-31 Debug Start create layer for file g:/micaps/SURFACE/PLOT/16053002.000
+2016-05-31 Debug Open layer 16053002.000, with style key Station/Diamond1
+2016-05-31 Debug End create layer for file g:/micaps/SURFACE/PLOT/16053002.000, elapsed 15 ms
+2016-05-31 Debug End test file format g:/micaps/SURFACE/PLOT/16052920.000, elapsed 1158 ms
+2016-05-31 Debug End test file format g:/micaps/SURFACE/PLOT/16053020.000, elapsed 1160 ms
+2016-05-31 Debug Start test file format g:/micaps/SURFACE/PLOT/16052920.000, RadarDataBinding
+2016-05-31 Debug Start test file format g:/micaps/SURFACE/PLOT/16053020.000, RadarDataBinding
+2016-05-31 Debug End test file format g:/micaps/SURFACE/PLOT/16053020.000, elapsed 0 ms
+2016-05-31 Debug End test file format g:/micaps/SURFACE/PLOT/16052920.000, elapsed 0 ms
+2016-05-31 Debug Start test file format g:/micaps/SURFACE/PLOT/16053020.000, EnsembleForecastDataBinding
+2016-05-31 Debug End test file format g:/micaps/SURFACE/PLOT/16053020.000, elapsed 0 ms
+2016-05-31 Debug Start test file format g:/micaps/SURFACE/PLOT/16052920.000, EnsembleForecastDataBinding
+2016-05-31 Debug End test file format g:/micaps/SURFACE/PLOT/16052920.000, elapsed 14 ms
+2016-05-31 Debug Start test file format g:/micaps/SURFACE/PLOT/16053020.000, MicapsDataBinding
+2016-05-31 Debug Start test file format g:/micaps/SURFACE/PLOT/16052920.000, MicapsDataBinding
+2016-05-31 Debug End test file format g:/micaps/SURFACE/PLOT/16053020.000, elapsed 19 ms
+2016-05-31 Debug End test file format g:/micaps/SURFACE/PLOT/16052920.000, elapsed 11 ms
+2016-05-31 Debug Start create layer for file g:/micaps/SURFACE/PLOT/16053020.000
+2016-05-31 Debug Start create layer for file g:/micaps/SURFACE/PLOT/16052920.000
+2016-05-31 Debug Open layer 16052920.000, with style key Station/Diamond1
+2016-05-31 Debug Open layer 16053020.000, with style key Station/Diamond1
+2016-05-31 Debug End create layer for file g:/micaps/SURFACE/PLOT/16052920.000, elapsed 30 ms
+2016-05-31 Debug End create layer for file g:/micaps/SURFACE/PLOT/16053020.000, elapsed 31 ms
+2016-05-31 Debug End test file format g:/micaps/SURFACE/PLOT/16053008.000, elapsed 1586 ms
+2016-05-31 Debug Start test file format g:/micaps/SURFACE/PLOT/16053008.000, RadarDataBinding
+2016-05-31 Debug End test file format g:/micaps/SURFACE/PLOT/16053008.000, elapsed 3 ms
+2016-05-31 Debug Start test file format g:/micaps/SURFACE/PLOT/16053008.000, EnsembleForecastDataBinding
+2016-05-31 Debug End test file format g:/micaps/SURFACE/PLOT/16053008.000, elapsed 0 ms
+2016-05-31 Debug Start test file format g:/micaps/SURFACE/PLOT/16053008.000, MicapsDataBinding
+2016-05-31 Debug End test file format g:/micaps/SURFACE/PLOT/16053008.000, elapsed 23 ms
+2016-05-31 Debug Start create layer for file g:/micaps/SURFACE/PLOT/16053008.000
+2016-05-31 Debug Open layer 16053008.000, with style key Station/Diamond1
+2016-05-31 Debug End create layer for file g:/micaps/SURFACE/PLOT/16053008.000, elapsed 15 ms
+2016-05-31 Debug End test file format g:/micaps/SURFACE/PLOT/16052914.000, elapsed 1487 ms
+2016-05-31 Debug Start test file format g:/micaps/SURFACE/PLOT/16052914.000, RadarDataBinding
+2016-05-31 Debug End test file format g:/micaps/SURFACE/PLOT/16052914.000, elapsed 4 ms
+2016-05-31 Debug Start test file format g:/micaps/SURFACE/PLOT/16052914.000, EnsembleForecastDataBinding
+2016-05-31 Debug End test file format g:/micaps/SURFACE/PLOT/16052914.000, elapsed 2 ms
+2016-05-31 Debug Start test file format g:/micaps/SURFACE/PLOT/16052914.000, MicapsDataBinding
+2016-05-31 Debug End test file format g:/micaps/SURFACE/PLOT/16052914.000, elapsed 21 ms
+2016-05-31 Debug Start create layer for file g:/micaps/SURFACE/PLOT/16052914.000
+2016-05-31 Debug Open layer 16052914.000, with style key Station/Diamond1
+2016-05-31 Debug End create layer for file g:/micaps/SURFACE/PLOT/16052914.000, elapsed 15 ms
+2016-05-31 Debug Start test file format g:/micaps/SURFACE/PLOT/16053114.000, Diamond14DataBinding
+2016-05-31 Debug Start test file format g:/micaps/SURFACE/PLOT/16053108.000, Diamond14DataBinding
+2016-05-31 Debug Start test file format g:/micaps/SURFACE/PLOT/16053102.000, Diamond14DataBinding
+2016-05-31 Debug Start test file format g:/micaps/SURFACE/PLOT/16053020.000, Diamond14DataBinding
+2016-05-31 Debug Start test file format g:/micaps/SURFACE/PLOT/16053014.000, Diamond14DataBinding
+2016-05-31 Debug Start test file format g:/micaps/SURFACE/PLOT/16053008.000, Diamond14DataBinding
+2016-05-31 Debug Start test file format g:/micaps/SURFACE/PLOT/16053002.000, Diamond14DataBinding
+2016-05-31 Debug Start test file format g:/micaps/SURFACE/PLOT/16052920.000, Diamond14DataBinding
+2016-05-31 Debug End test file format g:/micaps/SURFACE/PLOT/16053114.000, elapsed 490 ms
+2016-05-31 Debug Start test file format g:/micaps/SURFACE/PLOT/16053114.000, RadarDataBinding
+2016-05-31 Debug End test file format g:/micaps/SURFACE/PLOT/16053114.000, elapsed 1 ms
+2016-05-31 Debug End test file format g:/micaps/SURFACE/PLOT/16053102.000, elapsed 518 ms
+2016-05-31 Debug Start test file format g:/micaps/SURFACE/PLOT/16053114.000, EnsembleForecastDataBinding
+2016-05-31 Debug End test file format g:/micaps/SURFACE/PLOT/16053114.000, elapsed 1 ms
+2016-05-31 Debug Start test file format g:/micaps/SURFACE/PLOT/16053102.000, RadarDataBinding
+2016-05-31 Debug Start test file format g:/micaps/SURFACE/PLOT/16053114.000, MicapsDataBinding
+2016-05-31 Debug End test file format g:/micaps/SURFACE/PLOT/16053102.000, elapsed 0 ms
+2016-05-31 Debug End test file format g:/micaps/SURFACE/PLOT/16053002.000, elapsed 522 ms
+2016-05-31 Debug Start test file format g:/micaps/SURFACE/PLOT/16053102.000, EnsembleForecastDataBinding
+2016-05-31 Debug End test file format g:/micaps/SURFACE/PLOT/16053102.000, elapsed 0 ms
+2016-05-31 Debug Start test file format g:/micaps/SURFACE/PLOT/16053002.000, RadarDataBinding
+2016-05-31 Debug Start test file format g:/micaps/SURFACE/PLOT/16053102.000, MicapsDataBinding
+2016-05-31 Debug End test file format g:/micaps/SURFACE/PLOT/16053002.000, elapsed 1 ms
+2016-05-31 Debug End test file format g:/micaps/SURFACE/PLOT/16053114.000, elapsed 19 ms
+2016-05-31 Debug End test file format g:/micaps/SURFACE/PLOT/16053102.000, elapsed 14 ms
+2016-05-31 Debug Start test file format g:/micaps/SURFACE/PLOT/16053002.000, EnsembleForecastDataBinding
+2016-05-31 Debug Start create layer for file g:/micaps/SURFACE/PLOT/16053114.000
+2016-05-31 Debug End test file format g:/micaps/SURFACE/PLOT/16053002.000, elapsed 0 ms
+2016-05-31 Debug Start create layer for file g:/micaps/SURFACE/PLOT/16053102.000
+2016-05-31 Debug Start test file format g:/micaps/SURFACE/PLOT/16053002.000, MicapsDataBinding
+2016-05-31 Debug End test file format g:/micaps/SURFACE/PLOT/16053002.000, elapsed 22 ms
+2016-05-31 Debug Open layer 16053114.000, with style key Station/Diamond1
+2016-05-31 Debug Open layer 16053102.000, with style key Station/Diamond1
+2016-05-31 Debug End test file format g:/micaps/SURFACE/PLOT/16053008.000, elapsed 595 ms
+2016-05-31 Debug Start create layer for file g:/micaps/SURFACE/PLOT/16053002.000
+2016-05-31 Debug End create layer for file g:/micaps/SURFACE/PLOT/16053102.000, elapsed 49 ms
+2016-05-31 Debug End create layer for file g:/micaps/SURFACE/PLOT/16053114.000, elapsed 62 ms
+2016-05-31 Debug Start test file format g:/micaps/SURFACE/PLOT/16053008.000, RadarDataBinding
+2016-05-31 Debug End test file format g:/micaps/SURFACE/PLOT/16053108.000, elapsed 622 ms
+2016-05-31 Debug End test file format g:/micaps/SURFACE/PLOT/16053014.000, elapsed 622 ms
+2016-05-31 Debug Open layer 16053002.000, with style key Station/Diamond1
+2016-05-31 Debug End test file format g:/micaps/SURFACE/PLOT/16052920.000, elapsed 622 ms
+2016-05-31 Debug End test file format g:/micaps/SURFACE/PLOT/16053020.000, elapsed 624 ms
+2016-05-31 Debug End test file format g:/micaps/SURFACE/PLOT/16053008.000, elapsed 35 ms
+2016-05-31 Debug Start test file format g:/micaps/SURFACE/PLOT/16053108.000, RadarDataBinding
+2016-05-31 Debug Start test file format g:/micaps/SURFACE/PLOT/16053014.000, RadarDataBinding
+2016-05-31 Debug Start test file format g:/micaps/SURFACE/PLOT/16052920.000, RadarDataBinding
+2016-05-31 Debug Start test file format g:/micaps/SURFACE/PLOT/16053020.000, RadarDataBinding
+2016-05-31 Debug End create layer for file g:/micaps/SURFACE/PLOT/16053002.000, elapsed 124 ms
+2016-05-31 Debug Start test file format g:/micaps/SURFACE/PLOT/16053008.000, EnsembleForecastDataBinding
+2016-05-31 Debug End test file format g:/micaps/SURFACE/PLOT/16053108.000, elapsed 100 ms
+2016-05-31 Debug Start test file format g:/micaps/SURFACE/PLOT/16053023.000, Diamond14DataBinding
+2016-05-31 Debug End test file format g:/micaps/SURFACE/PLOT/16053014.000, elapsed 93 ms
+2016-05-31 Debug Start test file format g:/micaps/SURFACE/PLOT/16053111.000, Diamond14DataBinding
+2016-05-31 Debug End test file format g:/micaps/SURFACE/PLOT/16052920.000, elapsed 118 ms
+2016-05-31 Debug End test file format g:/micaps/SURFACE/PLOT/16053020.000, elapsed 105 ms
+2016-05-31 Debug End test file format g:/micaps/SURFACE/PLOT/16053008.000, elapsed 54 ms
+2016-05-31 Debug Start test file format g:/micaps/SURFACE/PLOT/16053108.000, EnsembleForecastDataBinding
+2016-05-31 Debug Start test file format g:/micaps/SURFACE/PLOT/16053014.000, EnsembleForecastDataBinding
+2016-05-31 Debug Start test file format g:/micaps/SURFACE/PLOT/16052920.000, EnsembleForecastDataBinding
+2016-05-31 Debug Start test file format g:/micaps/SURFACE/PLOT/16053020.000, EnsembleForecastDataBinding
+2016-05-31 Debug End test file format g:/micaps/SURFACE/PLOT/16053108.000, elapsed 65 ms
+2016-05-31 Debug Start test file format g:/micaps/SURFACE/PLOT/16053008.000, MicapsDataBinding
+2016-05-31 Debug Start test file format g:/micaps/SURFACE/PLOT/16052923.000, Diamond14DataBinding
+2016-05-31 Debug End test file format g:/micaps/SURFACE/PLOT/16053111.000, elapsed 92 ms
+2016-05-31 Debug End test file format g:/micaps/SURFACE/PLOT/16053014.000, elapsed 60 ms
+2016-05-31 Debug End test file format g:/micaps/SURFACE/PLOT/16053020.000, elapsed 48 ms
+2016-05-31 Debug End test file format g:/micaps/SURFACE/PLOT/16052920.000, elapsed 48 ms
+2016-05-31 Debug Start test file format g:/micaps/SURFACE/PLOT/16053108.000, MicapsDataBinding
+2016-05-31 Debug End test file format g:/micaps/SURFACE/PLOT/16053008.000, elapsed 37 ms
+2016-05-31 Debug Start test file format g:/micaps/SURFACE/PLOT/16053111.000, RadarDataBinding
+2016-05-31 Debug Start test file format g:/micaps/SURFACE/PLOT/16053014.000, MicapsDataBinding
+2016-05-31 Debug Start test file format g:/micaps/SURFACE/PLOT/16053020.000, MicapsDataBinding
+2016-05-31 Debug Start test file format g:/micaps/SURFACE/PLOT/16052920.000, MicapsDataBinding
+2016-05-31 Debug Start create layer for file g:/micaps/SURFACE/PLOT/16053008.000
+2016-05-31 Debug End test file format g:/micaps/SURFACE/PLOT/16053108.000, elapsed 38 ms
+2016-05-31 Debug End test file format g:/micaps/SURFACE/PLOT/16053111.000, elapsed 31 ms
+2016-05-31 Debug End test file format g:/micaps/SURFACE/PLOT/16052923.000, elapsed 83 ms
+2016-05-31 Debug End test file format g:/micaps/SURFACE/PLOT/16053014.000, elapsed 38 ms
+2016-05-31 Debug End test file format g:/micaps/SURFACE/PLOT/16053020.000, elapsed 38 ms
+2016-05-31 Debug Start create layer for file g:/micaps/SURFACE/PLOT/16053108.000
+2016-05-31 Debug Open layer 16053008.000, with style key Station/Diamond1
+2016-05-31 Debug End test file format g:/micaps/SURFACE/PLOT/16052920.000, elapsed 38 ms
+2016-05-31 Debug Start test file format g:/micaps/SURFACE/PLOT/16053111.000, EnsembleForecastDataBinding
+2016-05-31 Debug Start test file format g:/micaps/SURFACE/PLOT/16052923.000, RadarDataBinding
+2016-05-31 Debug Start create layer for file g:/micaps/SURFACE/PLOT/16053014.000
+2016-05-31 Debug Start create layer for file g:/micaps/SURFACE/PLOT/16053020.000
+2016-05-31 Debug End create layer for file g:/micaps/SURFACE/PLOT/16053008.000, elapsed 62 ms
+2016-05-31 Debug Start create layer for file g:/micaps/SURFACE/PLOT/16052920.000
+2016-05-31 Debug Open layer 16053108.000, with style key Station/Diamond1
+2016-05-31 Debug End test file format g:/micaps/SURFACE/PLOT/16053111.000, elapsed 31 ms
+2016-05-31 Debug End test file format g:/micaps/SURFACE/PLOT/16052923.000, elapsed 31 ms
+2016-05-31 Debug Open layer 16053014.000, with style key Station/Diamond1
+2016-05-31 Debug Open layer 16053020.000, with style key Station/Diamond1
+2016-05-31 Debug End create layer for file g:/micaps/SURFACE/PLOT/16053108.000, elapsed 61 ms
+2016-05-31 Debug Start test file format g:/micaps/SURFACE/PLOT/16053111.000, MicapsDataBinding
+2016-05-31 Debug Open layer 16052920.000, with style key Station/Diamond1
+2016-05-31 Debug Start test file format g:/micaps/SURFACE/PLOT/16052923.000, EnsembleForecastDataBinding
+2016-05-31 Debug End create layer for file g:/micaps/SURFACE/PLOT/16053014.000, elapsed 70 ms
+2016-05-31 Debug End create layer for file g:/micaps/SURFACE/PLOT/16053020.000, elapsed 55 ms
+2016-05-31 Debug End test file format g:/micaps/SURFACE/PLOT/16053111.000, elapsed 34 ms
+2016-05-31 Debug End test file format g:/micaps/SURFACE/PLOT/16052923.000, elapsed 45 ms
+2016-05-31 Debug End create layer for file g:/micaps/SURFACE/PLOT/16052920.000, elapsed 93 ms
+2016-05-31 Debug Start create layer for file g:/micaps/SURFACE/PLOT/16053111.000
+2016-05-31 Debug Start test file format g:/micaps/SURFACE/PLOT/16052923.000, MicapsDataBinding
+2016-05-31 Debug End test file format g:/micaps/SURFACE/PLOT/16052923.000, elapsed 27 ms
+2016-05-31 Debug Start create layer for file g:/micaps/SURFACE/PLOT/16052923.000
+2016-05-31 Debug Open layer 16053111.000, with style key Station/Diamond1
+2016-05-31 Debug Open layer 16052923.000, with style key Station/Diamond1
+2016-05-31 Debug End create layer for file g:/micaps/SURFACE/PLOT/16053111.000, elapsed 67 ms
+2016-05-31 Debug End create layer for file g:/micaps/SURFACE/PLOT/16052923.000, elapsed 42 ms
+2016-05-31 Debug Start test file format g:/micaps/SURFACE/PLOT/16052917.000, Diamond14DataBinding
+2016-05-31 Debug Start test file format g:/micaps/SURFACE/PLOT/16053005.000, Diamond14DataBinding
+2016-05-31 Debug Start test file format g:/micaps/SURFACE/PLOT/16053105.000, Diamond14DataBinding
+2016-05-31 Debug End test file format g:/micaps/SURFACE/PLOT/16053023.000, elapsed 707 ms
+2016-05-31 Debug Start test file format g:/micaps/SURFACE/PLOT/16053017.000, Diamond14DataBinding
+2016-05-31 Debug End test file format g:/micaps/SURFACE/PLOT/16053105.000, elapsed 122 ms
+2016-05-31 Debug Start test file format g:/micaps/SURFACE/PLOT/16053011.000, Diamond14DataBinding
+2016-05-31 Debug Start test file format g:/micaps/SURFACE/PLOT/16053023.000, RadarDataBinding
+2016-05-31 Debug Start test file format g:/micaps/SURFACE/PLOT/16052914.000, Diamond14DataBinding
+2016-05-31 Debug Start test file format g:/micaps/SURFACE/PLOT/16053105.000, RadarDataBinding
+2016-05-31 Debug End test file format g:/micaps/SURFACE/PLOT/16053023.000, elapsed 58 ms
+2016-05-31 Debug End test file format g:/micaps/SURFACE/PLOT/16053105.000, elapsed 19 ms
+2016-05-31 Debug Start test file format g:/micaps/SURFACE/PLOT/16053023.000, EnsembleForecastDataBinding
+2016-05-31 Debug Start test file format g:/micaps/SURFACE/PLOT/16053105.000, EnsembleForecastDataBinding
+2016-05-31 Debug End test file format g:/micaps/SURFACE/PLOT/16053023.000, elapsed 0 ms
+2016-05-31 Debug End test file format g:/micaps/SURFACE/PLOT/16053105.000, elapsed 0 ms
+2016-05-31 Debug Start test file format g:/micaps/SURFACE/PLOT/16053023.000, MicapsDataBinding
+2016-05-31 Debug Start test file format g:/micaps/SURFACE/PLOT/16053105.000, MicapsDataBinding
+2016-05-31 Debug End test file format g:/micaps/SURFACE/PLOT/16053105.000, elapsed 3 ms
+2016-05-31 Debug End test file format g:/micaps/SURFACE/PLOT/16053023.000, elapsed 3 ms
+2016-05-31 Debug Start create layer for file g:/micaps/SURFACE/PLOT/16053105.000
+2016-05-31 Debug Start create layer for file g:/micaps/SURFACE/PLOT/16053023.000
+2016-05-31 Debug Open layer 16053023.000, with style key Station/Diamond1
+2016-05-31 Debug End create layer for file g:/micaps/SURFACE/PLOT/16053023.000, elapsed 15 ms
+2016-05-31 Debug Open layer 16053105.000, with style key Station/Diamond1
+2016-05-31 Debug End create layer for file g:/micaps/SURFACE/PLOT/16053105.000, elapsed 62 ms
+2016-05-31 Debug End test file format g:/micaps/SURFACE/PLOT/16052914.000, elapsed 130 ms
+2016-05-31 Debug Start test file format g:/micaps/SURFACE/PLOT/16052914.000, RadarDataBinding
+2016-05-31 Debug End test file format g:/micaps/SURFACE/PLOT/16052914.000, elapsed 0 ms
+2016-05-31 Debug Start test file format g:/micaps/SURFACE/PLOT/16052914.000, EnsembleForecastDataBinding
+2016-05-31 Debug End test file format g:/micaps/SURFACE/PLOT/16052914.000, elapsed 33 ms
+2016-05-31 Debug Start test file format g:/micaps/SURFACE/PLOT/16052914.000, MicapsDataBinding
+2016-05-31 Debug End test file format g:/micaps/SURFACE/PLOT/16052914.000, elapsed 7 ms
+2016-05-31 Debug Start create layer for file g:/micaps/SURFACE/PLOT/16052914.000
+2016-05-31 Debug Open layer 16052914.000, with style key Station/Diamond1
+2016-05-31 Debug End create layer for file g:/micaps/SURFACE/PLOT/16052914.000, elapsed 32 ms
+2016-05-31 Debug End test file format g:/micaps/SURFACE/PLOT/16053005.000, elapsed 891 ms
+2016-05-31 Debug End test file format g:/micaps/SURFACE/PLOT/16053017.000, elapsed 659 ms
+2016-05-31 Debug Start test file format g:/micaps/SURFACE/PLOT/16053005.000, RadarDataBinding
+2016-05-31 Debug End test file format g:/micaps/SURFACE/PLOT/16053005.000, elapsed 0 ms
+2016-05-31 Debug Start test file format g:/micaps/SURFACE/PLOT/16053017.000, RadarDataBinding
+2016-05-31 Debug Start test file format g:/micaps/SURFACE/PLOT/16053005.000, EnsembleForecastDataBinding
+2016-05-31 Debug End test file format g:/micaps/SURFACE/PLOT/16053005.000, elapsed 14 ms
+2016-05-31 Debug Start test file format g:/micaps/SURFACE/PLOT/16053005.000, MicapsDataBinding
+2016-05-31 Debug End test file format g:/micaps/SURFACE/PLOT/16053017.000, elapsed 17 ms
+2016-05-31 Debug Start test file format g:/micaps/SURFACE/PLOT/16053017.000, EnsembleForecastDataBinding
+2016-05-31 Debug End test file format g:/micaps/SURFACE/PLOT/16053005.000, elapsed 20 ms
+2016-05-31 Debug End test file format g:/micaps/SURFACE/PLOT/16052917.000, elapsed 967 ms
+2016-05-31 Debug End test file format g:/micaps/SURFACE/PLOT/16053017.000, elapsed 14 ms
+2016-05-31 Debug Start test file format g:/micaps/SURFACE/PLOT/16053017.000, MicapsDataBinding
+2016-05-31 Debug End test file format g:/micaps/SURFACE/PLOT/16053017.000, elapsed 6 ms
+2016-05-31 Debug Start test file format g:/micaps/SURFACE/PLOT/16052917.000, RadarDataBinding
+2016-05-31 Debug Start create layer for file g:/micaps/SURFACE/PLOT/16053005.000
+2016-05-31 Debug Start create layer for file g:/micaps/SURFACE/PLOT/16053017.000
+2016-05-31 Debug Open layer 16053005.000, with style key Station/Diamond1
+2016-05-31 Debug End create layer for file g:/micaps/SURFACE/PLOT/16053005.000, elapsed 17 ms
+2016-05-31 Debug End test file format g:/micaps/SURFACE/PLOT/16052917.000, elapsed 17 ms
+2016-05-31 Debug Open layer 16053017.000, with style key Station/Diamond1
+2016-05-31 Debug Start test file format g:/micaps/SURFACE/PLOT/16052917.000, EnsembleForecastDataBinding
+2016-05-31 Debug End create layer for file g:/micaps/SURFACE/PLOT/16053017.000, elapsed 46 ms
+2016-05-31 Debug End test file format g:/micaps/SURFACE/PLOT/16052917.000, elapsed 15 ms
+2016-05-31 Debug Start test file format g:/micaps/SURFACE/PLOT/16052917.000, MicapsDataBinding
+2016-05-31 Debug End test file format g:/micaps/SURFACE/PLOT/16052917.000, elapsed 18 ms
+2016-05-31 Debug Start create layer for file g:/micaps/SURFACE/PLOT/16052917.000
+2016-05-31 Debug Open layer 16052917.000, with style key Station/Diamond1
+2016-05-31 Debug End create layer for file g:/micaps/SURFACE/PLOT/16052917.000, elapsed 31 ms
+2016-05-31 Debug End test file format g:/micaps/SURFACE/PLOT/16053011.000, elapsed 1188 ms
+2016-05-31 Debug Start test file format g:/micaps/SURFACE/PLOT/16053011.000, RadarDataBinding
+2016-05-31 Debug End test file format g:/micaps/SURFACE/PLOT/16053011.000, elapsed 3 ms
+2016-05-31 Debug Start test file format g:/micaps/SURFACE/PLOT/16053011.000, EnsembleForecastDataBinding
+2016-05-31 Debug End test file format g:/micaps/SURFACE/PLOT/16053011.000, elapsed 3 ms
+2016-05-31 Debug Start test file format g:/micaps/SURFACE/PLOT/16053011.000, MicapsDataBinding
+2016-05-31 Debug End test file format g:/micaps/SURFACE/PLOT/16053011.000, elapsed 16 ms
+2016-05-31 Debug Start create layer for file g:/micaps/SURFACE/PLOT/16053011.000
+2016-05-31 Debug Open layer 16053011.000, with style key Station/Diamond1
+2016-05-31 Debug End create layer for file g:/micaps/SURFACE/PLOT/16053011.000, elapsed 16 ms
+2016-05-31 Debug Start test file format g:/micaps/SURFACE/PLOT/16053114.000, Diamond14DataBinding
+2016-05-31 Debug Start test file format g:/micaps/SURFACE/PLOT/16053102.000, Diamond14DataBinding
+2016-05-31 Debug Start test file format g:/micaps/SURFACE/PLOT/16053020.000, Diamond14DataBinding
+2016-05-31 Debug Start test file format g:/micaps/SURFACE/PLOT/16053014.000, Diamond14DataBinding
+2016-05-31 Debug Start test file format g:/micaps/SURFACE/PLOT/16053108.000, Diamond14DataBinding
+2016-05-31 Debug Start test file format g:/micaps/SURFACE/PLOT/16053008.000, Diamond14DataBinding
+2016-05-31 Debug Start test file format g:/micaps/SURFACE/PLOT/16053002.000, Diamond14DataBinding
+2016-05-31 Debug Start test file format g:/micaps/SURFACE/PLOT/16052920.000, Diamond14DataBinding
+2016-05-31 Debug Start test file format g:/micaps/SURFACE/PLOT/16052914.000, Diamond14DataBinding
+2016-05-31 Debug End test file format g:/micaps/SURFACE/PLOT/16052914.000, elapsed 38 ms
+2016-05-31 Debug Start test file format g:/micaps/SURFACE/PLOT/16052914.000, RadarDataBinding
+2016-05-31 Debug End test file format g:/micaps/SURFACE/PLOT/16052914.000, elapsed 3 ms
+2016-05-31 Debug Start test file format g:/micaps/SURFACE/PLOT/16052914.000, EnsembleForecastDataBinding
+2016-05-31 Debug End test file format g:/micaps/SURFACE/PLOT/16052914.000, elapsed 4 ms
+2016-05-31 Debug Start test file format g:/micaps/SURFACE/PLOT/16052914.000, MicapsDataBinding
+2016-05-31 Debug End test file format g:/micaps/SURFACE/PLOT/16052914.000, elapsed 28 ms
+2016-05-31 Debug Start create layer for file g:/micaps/SURFACE/PLOT/16052914.000
+2016-05-31 Debug Open layer 16052914.000, with style key Station/Diamond1
+2016-05-31 Debug End create layer for file g:/micaps/SURFACE/PLOT/16052914.000, elapsed 46 ms
+2016-05-31 Debug End test file format g:/micaps/SURFACE/PLOT/16053102.000, elapsed 533 ms
+2016-05-31 Debug End test file format g:/micaps/SURFACE/PLOT/16053002.000, elapsed 532 ms
+2016-05-31 Debug Start test file format g:/micaps/SURFACE/PLOT/16053102.000, RadarDataBinding
+2016-05-31 Debug End test file format g:/micaps/SURFACE/PLOT/16053102.000, elapsed 3 ms
+2016-05-31 Debug Start test file format g:/micaps/SURFACE/PLOT/16053002.000, RadarDataBinding
+2016-05-31 Debug Start test file format g:/micaps/SURFACE/PLOT/16053102.000, EnsembleForecastDataBinding
+2016-05-31 Debug End test file format g:/micaps/SURFACE/PLOT/16053002.000, elapsed 1 ms
+2016-05-31 Debug End test file format g:/micaps/SURFACE/PLOT/16053102.000, elapsed 14 ms
+2016-05-31 Debug Start test file format g:/micaps/SURFACE/PLOT/16053102.000, MicapsDataBinding
+2016-05-31 Debug Start test file format g:/micaps/SURFACE/PLOT/16053002.000, EnsembleForecastDataBinding
+2016-05-31 Debug End test file format g:/micaps/SURFACE/PLOT/16053102.000, elapsed 14 ms
+2016-05-31 Debug End test file format g:/micaps/SURFACE/PLOT/16053002.000, elapsed 1 ms
+2016-05-31 Debug End test file format g:/micaps/SURFACE/PLOT/16053114.000, elapsed 588 ms
+2016-05-31 Debug Start test file format g:/micaps/SURFACE/PLOT/16053002.000, MicapsDataBinding
+2016-05-31 Debug Start create layer for file g:/micaps/SURFACE/PLOT/16053102.000
+2016-05-31 Debug Start test file format g:/micaps/SURFACE/PLOT/16053114.000, RadarDataBinding
+2016-05-31 Debug End test file format g:/micaps/SURFACE/PLOT/16053108.000, elapsed 613 ms
+2016-05-31 Debug End test file format g:/micaps/SURFACE/PLOT/16053014.000, elapsed 613 ms
+2016-05-31 Debug End test file format g:/micaps/SURFACE/PLOT/16053114.000, elapsed 15 ms
+2016-05-31 Debug End test file format g:/micaps/SURFACE/PLOT/16053008.000, elapsed 619 ms
+2016-05-31 Debug Open layer 16053102.000, with style key Station/Diamond1
+2016-05-31 Debug End test file format g:/micaps/SURFACE/PLOT/16053002.000, elapsed 24 ms
+2016-05-31 Debug End test file format g:/micaps/SURFACE/PLOT/16053020.000, elapsed 630 ms
+2016-05-31 Debug End test file format g:/micaps/SURFACE/PLOT/16052920.000, elapsed 630 ms
+2016-05-31 Debug Start test file format g:/micaps/SURFACE/PLOT/16053114.000, EnsembleForecastDataBinding
+2016-05-31 Debug Start test file format g:/micaps/SURFACE/PLOT/16053014.000, RadarDataBinding
+2016-05-31 Debug Start test file format g:/micaps/SURFACE/PLOT/16053108.000, RadarDataBinding
+2016-05-31 Debug Start test file format g:/micaps/SURFACE/PLOT/16053008.000, RadarDataBinding
+2016-05-31 Debug Start create layer for file g:/micaps/SURFACE/PLOT/16053002.000
+2016-05-31 Debug End create layer for file g:/micaps/SURFACE/PLOT/16053102.000, elapsed 62 ms
+2016-05-31 Debug Start test file format g:/micaps/SURFACE/PLOT/16052920.000, RadarDataBinding
+2016-05-31 Debug Start test file format g:/micaps/SURFACE/PLOT/16053020.000, RadarDataBinding
+2016-05-31 Debug End test file format g:/micaps/SURFACE/PLOT/16053114.000, elapsed 47 ms
+2016-05-31 Debug End test file format g:/micaps/SURFACE/PLOT/16053014.000, elapsed 46 ms
+2016-05-31 Debug End test file format g:/micaps/SURFACE/PLOT/16053108.000, elapsed 46 ms
+2016-05-31 Debug End test file format g:/micaps/SURFACE/PLOT/16053008.000, elapsed 46 ms
+2016-05-31 Debug Open layer 16053002.000, with style key Station/Diamond1
+2016-05-31 Debug End test file format g:/micaps/SURFACE/PLOT/16052920.000, elapsed 47 ms
+2016-05-31 Debug End test file format g:/micaps/SURFACE/PLOT/16053020.000, elapsed 32 ms
+2016-05-31 Debug Start test file format g:/micaps/SURFACE/PLOT/16053114.000, MicapsDataBinding
+2016-05-31 Debug Start test file format g:/micaps/SURFACE/PLOT/16053014.000, EnsembleForecastDataBinding
+2016-05-31 Debug Start test file format g:/micaps/SURFACE/PLOT/16053108.000, EnsembleForecastDataBinding
+2016-05-31 Debug End create layer for file g:/micaps/SURFACE/PLOT/16053002.000, elapsed 88 ms
+2016-05-31 Debug Start test file format g:/micaps/SURFACE/PLOT/16053008.000, EnsembleForecastDataBinding
+2016-05-31 Debug Start test file format g:/micaps/SURFACE/PLOT/16052920.000, EnsembleForecastDataBinding
+2016-05-31 Debug Start test file format g:/micaps/SURFACE/PLOT/16053020.000, EnsembleForecastDataBinding
+2016-05-31 Debug End test file format g:/micaps/SURFACE/PLOT/16053014.000, elapsed 46 ms
+2016-05-31 Debug End test file format g:/micaps/SURFACE/PLOT/16053108.000, elapsed 44 ms
+2016-05-31 Debug End test file format g:/micaps/SURFACE/PLOT/16053008.000, elapsed 26 ms
+2016-05-31 Debug End test file format g:/micaps/SURFACE/PLOT/16053114.000, elapsed 53 ms
+2016-05-31 Debug End test file format g:/micaps/SURFACE/PLOT/16052920.000, elapsed 27 ms
+2016-05-31 Debug End test file format g:/micaps/SURFACE/PLOT/16053020.000, elapsed 27 ms
+2016-05-31 Debug Start test file format g:/micaps/SURFACE/PLOT/16053014.000, MicapsDataBinding
+2016-05-31 Debug Start test file format g:/micaps/SURFACE/PLOT/16053108.000, MicapsDataBinding
+2016-05-31 Debug Start test file format g:/micaps/SURFACE/PLOT/16053008.000, MicapsDataBinding
+2016-05-31 Debug Start test file format g:/micaps/SURFACE/PLOT/16052920.000, MicapsDataBinding
+2016-05-31 Debug End test file format g:/micaps/SURFACE/PLOT/16053014.000, elapsed 23 ms
+2016-05-31 Debug Start create layer for file g:/micaps/SURFACE/PLOT/16053114.000
+2016-05-31 Debug Start test file format g:/micaps/SURFACE/PLOT/16053020.000, MicapsDataBinding
+2016-05-31 Debug End test file format g:/micaps/SURFACE/PLOT/16053008.000, elapsed 37 ms
+2016-05-31 Debug End test file format g:/micaps/SURFACE/PLOT/16053108.000, elapsed 51 ms
+2016-05-31 Debug End test file format g:/micaps/SURFACE/PLOT/16052920.000, elapsed 48 ms
+2016-05-31 Debug Start create layer for file g:/micaps/SURFACE/PLOT/16053014.000
+2016-05-31 Debug Open layer 16053114.000, with style key Station/Diamond1
+2016-05-31 Debug Start create layer for file g:/micaps/SURFACE/PLOT/16053008.000
+2016-05-31 Debug Start create layer for file g:/micaps/SURFACE/PLOT/16053108.000
+2016-05-31 Debug End test file format g:/micaps/SURFACE/PLOT/16053020.000, elapsed 106 ms
+2016-05-31 Debug Start create layer for file g:/micaps/SURFACE/PLOT/16052920.000
+2016-05-31 Debug End create layer for file g:/micaps/SURFACE/PLOT/16053114.000, elapsed 120 ms
+2016-05-31 Debug Open layer 16053014.000, with style key Station/Diamond1
+2016-05-31 Debug Open layer 16053008.000, with style key Station/Diamond1
+2016-05-31 Debug Open layer 16053108.000, with style key Station/Diamond1
+2016-05-31 Debug Start create layer for file g:/micaps/SURFACE/PLOT/16053020.000
+2016-05-31 Debug End create layer for file g:/micaps/SURFACE/PLOT/16053014.000, elapsed 62 ms
+2016-05-31 Debug Open layer 16052920.000, with style key Station/Diamond1
+2016-05-31 Debug End create layer for file g:/micaps/SURFACE/PLOT/16052920.000, elapsed 30 ms
+2016-05-31 Debug End create layer for file g:/micaps/SURFACE/PLOT/16053108.000, elapsed 65 ms
+2016-05-31 Debug Open layer 16053020.000, with style key Station/Diamond1
+2016-05-31 Debug End create layer for file g:/micaps/SURFACE/PLOT/16053008.000, elapsed 92 ms
+2016-05-31 Debug End create layer for file g:/micaps/SURFACE/PLOT/16053020.000, elapsed 155 ms
+2016-05-31 Debug Begin loading file and rendering layer 16年05月31日14时地面填图_客观分析
+2016-05-31 Debug End loading and rendering layer 16年05月31日14时地面填图_客观分析, elapsed 140 ms
+2016-05-31 Debug Begin loading file and rendering layer 16年05月31日14时地面填图
+2016-05-31 Debug End loading and rendering layer 16年05月31日14时地面填图, elapsed 111 ms
+2016-05-31 Debug Begin loading file and rendering layer 16年05月31日14时地面填图
+2016-05-31 Debug End loading and rendering layer 16年05月31日14时地面填图, elapsed 124 ms
+2016-05-31 Debug Begin loading file and rendering layer 16年05月31日14时地面填图
+2016-05-31 Debug End loading and rendering layer 16年05月31日14时地面填图, elapsed 101 ms
+2016-05-31 Debug Begin loading file and rendering layer 16年05月31日14时地面填图
+2016-05-31 Debug End loading and rendering layer 16年05月31日14时地面填图, elapsed 115 ms
+2016-05-31 Debug Start test file format D:/MICAPS4.0/zht/高空观测/500hpa天气图.txt, Diamond14DataBinding
+2016-05-31 Debug End test file format D:/MICAPS4.0/zht/高空观测/500hpa天气图.txt, elapsed 36 ms
+2016-05-31 Debug Start test file format D:/MICAPS4.0/zht/高空观测/500hpa天气图.txt, RadarDataBinding
+2016-05-31 Debug End test file format D:/MICAPS4.0/zht/高空观测/500hpa天气图.txt, elapsed 0 ms
+2016-05-31 Debug Start test file format D:/MICAPS4.0/zht/高空观测/500hpa天气图.txt, EnsembleForecastDataBinding
+2016-05-31 Debug End test file format D:/MICAPS4.0/zht/高空观测/500hpa天气图.txt, elapsed 0 ms
+2016-05-31 Debug Start test file format D:/MICAPS4.0/zht/高空观测/500hpa天气图.txt, MicapsDataBinding
+2016-05-31 Debug End test file format D:/MICAPS4.0/zht/高空观测/500hpa天气图.txt, elapsed 0 ms
+2016-05-31 Debug Start create layer for file D:/MICAPS4.0/zht/高空观测/500hpa天气图.txt
+2016-05-31 Debug Start test file format g:/micaps/high/plot/500/16053114.000, Diamond14DataBinding
+2016-05-31 Debug End test file format g:/micaps/high/plot/500/16053114.000, elapsed 3 ms
+2016-05-31 Debug Start test file format g:/micaps/high/plot/500/16053114.000, RadarDataBinding
+2016-05-31 Debug End test file format g:/micaps/high/plot/500/16053114.000, elapsed 0 ms
+2016-05-31 Debug Start test file format g:/micaps/high/plot/500/16053114.000, EnsembleForecastDataBinding
+2016-05-31 Debug End test file format g:/micaps/high/plot/500/16053114.000, elapsed 0 ms
+2016-05-31 Debug Start test file format g:/micaps/high/plot/500/16053114.000, MicapsDataBinding
+2016-05-31 Debug End test file format g:/micaps/high/plot/500/16053114.000, elapsed 0 ms
+2016-05-31 Debug Start create layer for file g:/micaps/high/plot/500/16053114.000
+2016-05-31 Debug Open layer 16年05月31日14时500百帕高空观测, with style key Station/Diamond2
+2016-05-31 Debug End create layer for file g:/micaps/high/plot/500/16053114.000, elapsed 146 ms
+2016-05-31 Debug User opened file:g:/micaps/high/plot/500/16053114.000, through zht file: D:/MICAPS4.0/zht/高空观测/500hpa天气图.txt
+2016-05-31 Debug Find configuration node high/height/500/ failed, rollback using raw file system api
+2016-05-31 Debug Start test file format g:/micaps/high/height/500/16053114.000, Diamond14DataBinding
+2016-05-31 Debug End test file format g:/micaps/high/height/500/16053114.000, elapsed 4 ms
+2016-05-31 Debug Start test file format g:/micaps/high/height/500/16053114.000, RadarDataBinding
+2016-05-31 Debug End test file format g:/micaps/high/height/500/16053114.000, elapsed 0 ms
+2016-05-31 Debug Start test file format g:/micaps/high/height/500/16053114.000, EnsembleForecastDataBinding
+2016-05-31 Debug End test file format g:/micaps/high/height/500/16053114.000, elapsed 0 ms
+2016-05-31 Debug Start test file format g:/micaps/high/height/500/16053114.000, MicapsDataBinding
+2016-05-31 Debug End test file format g:/micaps/high/height/500/16053114.000, elapsed 0 ms
+2016-05-31 Debug Start create layer for file g:/micaps/high/height/500/16053114.000
+2016-05-31 Debug Find configuration node high/height/500 failed, rollback using raw file system api
+2016-05-31 Debug Open layer 16年05月31日14时500百帕高度场, with style key Grid/Grid
+2016-05-31 Debug End create layer for file g:/micaps/high/height/500/16053114.000, elapsed 5 ms
+2016-05-31 Debug User opened file:g:/micaps/high/height/500/16053114.000, through zht file: D:/MICAPS4.0/zht/高空观测/500hpa天气图.txt
+2016-05-31 Debug Find configuration node high/temper/500/ failed, rollback using raw file system api
+2016-05-31 Debug Start test file format g:/micaps/high/temper/500/16053114.000, Diamond14DataBinding
+2016-05-31 Debug End test file format g:/micaps/high/temper/500/16053114.000, elapsed 3 ms
+2016-05-31 Debug Start test file format g:/micaps/high/temper/500/16053114.000, RadarDataBinding
+2016-05-31 Debug End test file format g:/micaps/high/temper/500/16053114.000, elapsed 0 ms
+2016-05-31 Debug Start test file format g:/micaps/high/temper/500/16053114.000, EnsembleForecastDataBinding
+2016-05-31 Debug End test file format g:/micaps/high/temper/500/16053114.000, elapsed 0 ms
+2016-05-31 Debug Start test file format g:/micaps/high/temper/500/16053114.000, MicapsDataBinding
+2016-05-31 Debug End test file format g:/micaps/high/temper/500/16053114.000, elapsed 0 ms
+2016-05-31 Debug Start create layer for file g:/micaps/high/temper/500/16053114.000
+2016-05-31 Debug Find configuration node high/temper/500 failed, rollback using raw file system api
+2016-05-31 Debug Open layer 16年05月31日14时500百帕温度场, with style key Grid/Grid
+2016-05-31 Debug End create layer for file g:/micaps/high/temper/500/16053114.000, elapsed 5 ms
+2016-05-31 Debug User opened file:g:/micaps/high/temper/500/16053114.000, through zht file: D:/MICAPS4.0/zht/高空观测/500hpa天气图.txt
+2016-05-31 Debug End create layer for file D:/MICAPS4.0/zht/高空观测/500hpa天气图.txt, elapsed 773 ms
+2016-05-31 Debug Begin loading file and rendering layer 16年05月31日14时500百帕高空观测
+2016-05-31 Debug End loading and rendering layer 16年05月31日14时500百帕高空观测, elapsed 83 ms
+2016-05-31 Debug Begin loading file and rendering layer 16年05月31日14时500百帕高度场
+2016-05-31 Debug End loading and rendering layer 16年05月31日14时500百帕高度场, elapsed 12 ms
+2016-05-31 Debug Begin loading file and rendering layer 16年05月31日14时500百帕温度场
+2016-05-31 Debug End loading and rendering layer 16年05月31日14时500百帕温度场, elapsed 12 ms
+2016-05-31 Debug Begin loading file and rendering layer 16年05月31日14时500百帕高空观测
+2016-05-31 Debug End loading and rendering layer 16年05月31日08时500百帕高空观测, elapsed 44 ms
+2016-05-31 Debug Find configuration node high/height/500 failed, rollback using raw file system api
+2016-05-31 Debug Begin loading file and rendering layer 16053108.000
+2016-05-31 Debug End loading and rendering layer 16年05月31日08时500百帕高度场, elapsed 16 ms
+2016-05-31 Debug Find configuration node high/temper/500 failed, rollback using raw file system api
+2016-05-31 Debug Begin loading file and rendering layer 16053108.000
+2016-05-31 Debug End loading and rendering layer 16年05月31日08时500百帕温度场, elapsed 45 ms
+2016-05-31 Debug Start test file format D:/MICAPS4.0/zht/高空观测/tlogp.txt, Diamond14DataBinding
+2016-05-31 Debug End test file format D:/MICAPS4.0/zht/高空观测/tlogp.txt, elapsed 19 ms
+2016-05-31 Debug Start test file format D:/MICAPS4.0/zht/高空观测/tlogp.txt, RadarDataBinding
+2016-05-31 Debug End test file format D:/MICAPS4.0/zht/高空观测/tlogp.txt, elapsed 0 ms
+2016-05-31 Debug Start test file format D:/MICAPS4.0/zht/高空观测/tlogp.txt, EnsembleForecastDataBinding
+2016-05-31 Debug End test file format D:/MICAPS4.0/zht/高空观测/tlogp.txt, elapsed 0 ms
+2016-05-31 Debug Start test file format D:/MICAPS4.0/zht/高空观测/tlogp.txt, MicapsDataBinding
+2016-05-31 Debug End test file format D:/MICAPS4.0/zht/高空观测/tlogp.txt, elapsed 0 ms
+2016-05-31 Debug Start create layer for file D:/MICAPS4.0/zht/高空观测/tlogp.txt
+2016-05-31 Debug Find configuration node high/tlogp failed, rollback using raw file system api
+2016-05-31 Debug Start test file format g:/micaps/high/tlogp/16053114.000, Diamond14DataBinding
+2016-05-31 Debug End test file format g:/micaps/high/tlogp/16053114.000, elapsed 3 ms
+2016-05-31 Debug Start test file format g:/micaps/high/tlogp/16053114.000, RadarDataBinding
+2016-05-31 Debug End test file format g:/micaps/high/tlogp/16053114.000, elapsed 0 ms
+2016-05-31 Debug Start test file format g:/micaps/high/tlogp/16053114.000, EnsembleForecastDataBinding
+2016-05-31 Debug End test file format g:/micaps/high/tlogp/16053114.000, elapsed 0 ms
+2016-05-31 Debug Start test file format g:/micaps/high/tlogp/16053114.000, MicapsDataBinding
+2016-05-31 Debug End test file format g:/micaps/high/tlogp/16053114.000, elapsed 0 ms
+2016-05-31 Debug Start create layer for file g:/micaps/high/tlogp/16053114.000
+2016-05-31 Debug Find configuration node high/tlogp failed, rollback using raw file system api
+2016-05-31 Debug Open layer 16053114.000, with style key Station/Diamond5
+2016-05-31 Debug End create layer for file g:/micaps/high/tlogp/16053114.000, elapsed 22 ms
+2016-05-31 Debug User opened file:g:/micaps/high/tlogp/16053114.000, through zht file: D:/MICAPS4.0/zht/高空观测/tlogp.txt
+2016-05-31 Debug End create layer for file D:/MICAPS4.0/zht/高空观测/tlogp.txt, elapsed 147 ms
+2016-05-31 Debug Begin loading file and rendering layer 16053114.000
+2016-05-31 Debug End loading and rendering layer 16年05月31日14时温度对数压力图, elapsed 30 ms
+2016-05-31 Debug Begin loading file and rendering layer 16年05月31日14时温度对数压力图
+2016-05-31 Debug End loading and rendering layer 16年05月31日14时温度对数压力图, elapsed 5 ms
+2016-05-31 Debug Begin loading file and rendering layer 16年05月31日14时温度对数压力图
+2016-05-31 Debug End loading and rendering layer 16年05月31日14时温度对数压力图, elapsed 6 ms
+2016-05-31 Debug Begin loading file and rendering layer 16年05月31日14时温度对数压力图
+2016-05-31 Debug End loading and rendering layer 16年05月31日14时温度对数压力图, elapsed 4 ms
+2016-05-31 Debug Begin loading file and rendering layer 16年05月31日14时温度对数压力图
+2016-05-31 Debug End loading and rendering layer 16年05月31日14时温度对数压力图, elapsed 5 ms
+2016-05-31 Debug Begin loading file and rendering layer 16年05月31日14时温度对数压力图
+2016-05-31 Debug End loading and rendering layer 16年05月31日14时温度对数压力图, elapsed 4 ms
+2016-05-31 Debug Begin loading file and rendering layer 16年05月31日14时温度对数压力图
+2016-05-31 Debug End loading and rendering layer 16年05月31日14时温度对数压力图, elapsed 4 ms
+2016-05-31 Debug Begin loading file and rendering layer 16年05月31日14时温度对数压力图
+2016-05-31 Debug End loading and rendering layer 16年05月31日14时温度对数压力图, elapsed 6 ms
+2016-05-31 Debug Begin loading file and rendering layer 16年05月31日14时温度对数压力图
+2016-05-31 Debug End loading and rendering layer 16年05月31日14时温度对数压力图, elapsed 4 ms
+2016-05-31 Debug Start test file format G:/MICAPS/HIGH/TLOGP/15022508.000, Diamond14DataBinding
+2016-05-31 Debug End test file format G:/MICAPS/HIGH/TLOGP/15022508.000, elapsed 484 ms
+2016-05-31 Debug Start test file format G:/MICAPS/HIGH/TLOGP/15022508.000, RadarDataBinding
+2016-05-31 Debug End test file format G:/MICAPS/HIGH/TLOGP/15022508.000, elapsed 0 ms
+2016-05-31 Debug Start test file format G:/MICAPS/HIGH/TLOGP/15022508.000, EnsembleForecastDataBinding
+2016-05-31 Debug End test file format G:/MICAPS/HIGH/TLOGP/15022508.000, elapsed 0 ms
+2016-05-31 Debug Start test file format G:/MICAPS/HIGH/TLOGP/15022508.000, MicapsDataBinding
+2016-05-31 Debug End test file format G:/MICAPS/HIGH/TLOGP/15022508.000, elapsed 9 ms
+2016-05-31 Debug Start create layer for file G:/MICAPS/HIGH/TLOGP/15022508.000
+2016-05-31 Debug Find configuration node HIGH/TLOGP failed, rollback using raw file system api
+2016-05-31 Debug Open layer 15022508.000, with style key Station/Diamond5
+2016-05-31 Debug End create layer for file G:/MICAPS/HIGH/TLOGP/15022508.000, elapsed 2 ms
+2016-05-31 Debug Begin loading file and rendering layer 15022508.000
+2016-05-31 Debug End loading and rendering layer 15年02月25日08时温度对数压力图, elapsed 77 ms
+2016-05-31 Debug Begin loading file and rendering layer 15年02月25日08时温度对数压力图
+2016-05-31 Debug End loading and rendering layer 15年02月25日08时温度对数压力图, elapsed 14 ms
+2016-05-31 Debug Begin loading file and rendering layer 15年02月25日08时温度对数压力图
+2016-05-31 Debug End loading and rendering layer 15年02月25日08时温度对数压力图, elapsed 13 ms
+2016-05-31 Debug Begin loading file and rendering layer 15年02月25日08时温度对数压力图
+2016-05-31 Debug End loading and rendering layer 15年02月25日08时温度对数压力图, elapsed 10 ms
+2016-05-31 Debug Begin loading file and rendering layer 15年02月25日08时温度对数压力图
+2016-05-31 Debug End loading and rendering layer 15年02月25日08时温度对数压力图, elapsed 7 ms
+2016-05-31 Debug Begin loading file and rendering layer 15年02月25日08时温度对数压力图
+2016-05-31 Debug End loading and rendering layer 15年02月25日08时温度对数压力图, elapsed 6 ms
+2016-05-31 Debug Begin loading file and rendering layer 15年02月25日08时温度对数压力图
+2016-05-31 Debug End loading and rendering layer 15年02月25日08时温度对数压力图, elapsed 10 ms
+2016-05-31 Debug Begin loading file and rendering layer 15年02月25日08时温度对数压力图
+2016-05-31 Debug End loading and rendering layer 15年02月25日08时温度对数压力图, elapsed 7 ms
+2016-05-31 Debug Begin loading file and rendering layer 15年02月25日08时温度对数压力图
+2016-05-31 Debug End loading and rendering layer 15年02月25日08时温度对数压力图, elapsed 7 ms
+2016-05-31 Debug Start test file format D:/MICAPS4.0/zht/高空观测/500hpa天气图.txt, Diamond14DataBinding
+2016-05-31 Debug End test file format D:/MICAPS4.0/zht/高空观测/500hpa天气图.txt, elapsed 1 ms
+2016-05-31 Debug Start test file format D:/MICAPS4.0/zht/高空观测/500hpa天气图.txt, RadarDataBinding
+2016-05-31 Debug End test file format D:/MICAPS4.0/zht/高空观测/500hpa天气图.txt, elapsed 0 ms
+2016-05-31 Debug Start test file format D:/MICAPS4.0/zht/高空观测/500hpa天气图.txt, EnsembleForecastDataBinding
+2016-05-31 Debug End test file format D:/MICAPS4.0/zht/高空观测/500hpa天气图.txt, elapsed 0 ms
+2016-05-31 Debug Start test file format D:/MICAPS4.0/zht/高空观测/500hpa天气图.txt, MicapsDataBinding
+2016-05-31 Debug End test file format D:/MICAPS4.0/zht/高空观测/500hpa天气图.txt, elapsed 0 ms
+2016-05-31 Debug Start create layer for file D:/MICAPS4.0/zht/高空观测/500hpa天气图.txt
+2016-05-31 Debug Start test file format g:/micaps/high/plot/500/16053114.000, Diamond14DataBinding
+2016-05-31 Debug End test file format g:/micaps/high/plot/500/16053114.000, elapsed 2 ms
+2016-05-31 Debug Start test file format g:/micaps/high/plot/500/16053114.000, RadarDataBinding
+2016-05-31 Debug End test file format g:/micaps/high/plot/500/16053114.000, elapsed 0 ms
+2016-05-31 Debug Start test file format g:/micaps/high/plot/500/16053114.000, EnsembleForecastDataBinding
+2016-05-31 Debug End test file format g:/micaps/high/plot/500/16053114.000, elapsed 0 ms
+2016-05-31 Debug Start test file format g:/micaps/high/plot/500/16053114.000, MicapsDataBinding
+2016-05-31 Debug End test file format g:/micaps/high/plot/500/16053114.000, elapsed 0 ms
+2016-05-31 Debug Start create layer for file g:/micaps/high/plot/500/16053114.000
+2016-05-31 Debug Open layer 16年05月31日14时500百帕高空观测, with style key Station/Diamond2
+2016-05-31 Debug End create layer for file g:/micaps/high/plot/500/16053114.000, elapsed 0 ms
+2016-05-31 Debug User opened file:g:/micaps/high/plot/500/16053114.000, through zht file: D:/MICAPS4.0/zht/高空观测/500hpa天气图.txt
+2016-05-31 Debug Find configuration node high/height/500/ failed, rollback using raw file system api
+2016-05-31 Debug Start test file format g:/micaps/high/height/500/16053114.000, Diamond14DataBinding
+2016-05-31 Debug End test file format g:/micaps/high/height/500/16053114.000, elapsed 2 ms
+2016-05-31 Debug Start test file format g:/micaps/high/height/500/16053114.000, RadarDataBinding
+2016-05-31 Debug End test file format g:/micaps/high/height/500/16053114.000, elapsed 0 ms
+2016-05-31 Debug Start test file format g:/micaps/high/height/500/16053114.000, EnsembleForecastDataBinding
+2016-05-31 Debug End test file format g:/micaps/high/height/500/16053114.000, elapsed 0 ms
+2016-05-31 Debug Start test file format g:/micaps/high/height/500/16053114.000, MicapsDataBinding
+2016-05-31 Debug End test file format g:/micaps/high/height/500/16053114.000, elapsed 0 ms
+2016-05-31 Debug Start create layer for file g:/micaps/high/height/500/16053114.000
+2016-05-31 Debug Find configuration node high/height/500 failed, rollback using raw file system api
+2016-05-31 Debug Open layer 16年05月31日14时500百帕高度场, with style key Grid/Grid
+2016-05-31 Debug End create layer for file g:/micaps/high/height/500/16053114.000, elapsed 4 ms
+2016-05-31 Debug User opened file:g:/micaps/high/height/500/16053114.000, through zht file: D:/MICAPS4.0/zht/高空观测/500hpa天气图.txt
+2016-05-31 Debug Find configuration node high/temper/500/ failed, rollback using raw file system api
+2016-05-31 Debug Start test file format g:/micaps/high/temper/500/16053114.000, Diamond14DataBinding
+2016-05-31 Debug End test file format g:/micaps/high/temper/500/16053114.000, elapsed 3 ms
+2016-05-31 Debug Start test file format g:/micaps/high/temper/500/16053114.000, RadarDataBinding
+2016-05-31 Debug End test file format g:/micaps/high/temper/500/16053114.000, elapsed 0 ms
+2016-05-31 Debug Start test file format g:/micaps/high/temper/500/16053114.000, EnsembleForecastDataBinding
+2016-05-31 Debug End test file format g:/micaps/high/temper/500/16053114.000, elapsed 0 ms
+2016-05-31 Debug Start test file format g:/micaps/high/temper/500/16053114.000, MicapsDataBinding
+2016-05-31 Debug End test file format g:/micaps/high/temper/500/16053114.000, elapsed 0 ms
+2016-05-31 Debug Start create layer for file g:/micaps/high/temper/500/16053114.000
+2016-05-31 Debug Find configuration node high/temper/500 failed, rollback using raw file system api
+2016-05-31 Debug Open layer 16年05月31日14时500百帕温度场, with style key Grid/Grid
+2016-05-31 Debug End create layer for file g:/micaps/high/temper/500/16053114.000, elapsed 5 ms
+2016-05-31 Debug User opened file:g:/micaps/high/temper/500/16053114.000, through zht file: D:/MICAPS4.0/zht/高空观测/500hpa天气图.txt
+2016-05-31 Debug End create layer for file D:/MICAPS4.0/zht/高空观测/500hpa天气图.txt, elapsed 543 ms
+2016-05-31 Debug Begin loading file and rendering layer 16年05月31日14时500百帕高空观测
+2016-05-31 Debug End loading and rendering layer 16年05月31日14时500百帕高空观测, elapsed 4 ms
+2016-05-31 Debug Begin loading file and rendering layer 16年05月31日14时500百帕高度场
+2016-05-31 Debug End loading and rendering layer 16年05月31日14时500百帕高度场, elapsed 3 ms
+2016-05-31 Debug Begin loading file and rendering layer 16年05月31日14时500百帕温度场
+2016-05-31 Debug End loading and rendering layer 16年05月31日14时500百帕温度场, elapsed 3 ms
+2016-05-31 Debug Begin loading file and rendering layer 16年05月31日14时500百帕高空观测
+2016-05-31 Debug End loading and rendering layer 16年05月31日08时500百帕高空观测, elapsed 53 ms
+2016-05-31 Debug Find configuration node high/height/500 failed, rollback using raw file system api
+2016-05-31 Debug Begin loading file and rendering layer 16053108.000
+2016-05-31 Debug End loading and rendering layer 16年05月31日08时500百帕高度场, elapsed 17 ms
+2016-05-31 Debug Find configuration node high/temper/500 failed, rollback using raw file system api
+2016-05-31 Debug Begin loading file and rendering layer 16053108.000
+2016-05-31 Debug End loading and rendering layer 16年05月31日08时500百帕温度场, elapsed 12 ms
+2016-05-31 Debug Start test file format g:/micaps/high/plot/500/16053108.000, Diamond14DataBinding
+2016-05-31 Debug Start test file format g:/micaps/high/plot/500/16053102.000, Diamond14DataBinding
+2016-05-31 Debug Start test file format g:/micaps/high/plot/500/16053020.000, Diamond14DataBinding
+2016-05-31 Debug Start test file format g:/micaps/high/plot/500/16053014.000, Diamond14DataBinding
+2016-05-31 Debug Start test file format g:/micaps/high/plot/500/16053008.000, Diamond14DataBinding
+2016-05-31 Debug Start test file format g:/micaps/high/plot/500/16053002.000, Diamond14DataBinding
+2016-05-31 Debug Start test file format g:/micaps/high/plot/500/16052920.000, Diamond14DataBinding
+2016-05-31 Debug Start test file format g:/micaps/high/plot/500/16052914.000, Diamond14DataBinding
+2016-05-31 Debug End test file format g:/micaps/high/plot/500/16053108.000, elapsed 11 ms
+2016-05-31 Debug End test file format g:/micaps/high/plot/500/16053102.000, elapsed 13 ms
+2016-05-31 Debug End test file format g:/micaps/high/plot/500/16053014.000, elapsed 14 ms
+2016-05-31 Debug Start test file format g:/micaps/high/plot/500/16053108.000, RadarDataBinding
+2016-05-31 Debug Start test file format g:/micaps/high/plot/500/16053102.000, RadarDataBinding
+2016-05-31 Debug Start test file format g:/micaps/high/plot/500/16053014.000, RadarDataBinding
+2016-05-31 Debug End test file format g:/micaps/high/plot/500/16053102.000, elapsed 0 ms
+2016-05-31 Debug End test file format g:/micaps/high/plot/500/16053014.000, elapsed 0 ms
+2016-05-31 Debug End test file format g:/micaps/high/plot/500/16053108.000, elapsed 0 ms
+2016-05-31 Debug End test file format g:/micaps/high/plot/500/16053020.000, elapsed 31 ms
+2016-05-31 Debug End test file format g:/micaps/high/plot/500/16053008.000, elapsed 39 ms
+2016-05-31 Debug Start test file format g:/micaps/high/plot/500/16053102.000, EnsembleForecastDataBinding
+2016-05-31 Debug Start test file format g:/micaps/high/plot/500/16053014.000, EnsembleForecastDataBinding
+2016-05-31 Debug End test file format g:/micaps/high/plot/500/16053002.000, elapsed 41 ms
+2016-05-31 Debug End test file format g:/micaps/high/plot/500/16052920.000, elapsed 42 ms
+2016-05-31 Debug End test file format g:/micaps/high/plot/500/16052914.000, elapsed 42 ms
+2016-05-31 Debug Start test file format g:/micaps/high/plot/500/16053108.000, EnsembleForecastDataBinding
+2016-05-31 Debug Start test file format g:/micaps/high/plot/500/16053020.000, RadarDataBinding
+2016-05-31 Debug Start test file format g:/micaps/high/plot/500/16053008.000, RadarDataBinding
+2016-05-31 Debug End test file format g:/micaps/high/plot/500/16053102.000, elapsed 30 ms
+2016-05-31 Debug End test file format g:/micaps/high/plot/500/16053014.000, elapsed 30 ms
+2016-05-31 Debug Start test file format g:/micaps/high/plot/500/16053002.000, RadarDataBinding
+2016-05-31 Debug Start test file format g:/micaps/high/plot/500/16052914.000, RadarDataBinding
+2016-05-31 Debug Start test file format g:/micaps/high/plot/500/16052920.000, RadarDataBinding
+2016-05-31 Debug End test file format g:/micaps/high/plot/500/16053108.000, elapsed 46 ms
+2016-05-31 Debug Start test file format g:/micaps/high/plot/500/16053102.000, MicapsDataBinding
+2016-05-31 Debug End test file format g:/micaps/high/plot/500/16053008.000, elapsed 46 ms
+2016-05-31 Debug End test file format g:/micaps/high/plot/500/16053020.000, elapsed 47 ms
+2016-05-31 Debug Start test file format g:/micaps/high/plot/500/16053014.000, MicapsDataBinding
+2016-05-31 Debug End test file format g:/micaps/high/plot/500/16053002.000, elapsed 47 ms
+2016-05-31 Debug End test file format g:/micaps/high/plot/500/16052914.000, elapsed 32 ms
+2016-05-31 Debug End test file format g:/micaps/high/plot/500/16052920.000, elapsed 31 ms
+2016-05-31 Debug Start test file format g:/micaps/high/plot/500/16053108.000, MicapsDataBinding
+2016-05-31 Debug End test file format g:/micaps/high/plot/500/16053102.000, elapsed 30 ms
+2016-05-31 Debug Start test file format g:/micaps/high/plot/500/16053008.000, EnsembleForecastDataBinding
+2016-05-31 Debug Start test file format g:/micaps/high/plot/500/16053020.000, EnsembleForecastDataBinding
+2016-05-31 Debug End test file format g:/micaps/high/plot/500/16053014.000, elapsed 46 ms
+2016-05-31 Debug Start test file format g:/micaps/high/plot/500/16053002.000, EnsembleForecastDataBinding
+2016-05-31 Debug Start test file format g:/micaps/high/plot/500/16052914.000, EnsembleForecastDataBinding
+2016-05-31 Debug Start test file format g:/micaps/high/plot/500/16052920.000, EnsembleForecastDataBinding
+2016-05-31 Debug Start create layer for file g:/micaps/high/plot/500/16053102.000
+2016-05-31 Debug End test file format g:/micaps/high/plot/500/16053108.000, elapsed 47 ms
+2016-05-31 Debug End test file format g:/micaps/high/plot/500/16053008.000, elapsed 47 ms
+2016-05-31 Debug End test file format g:/micaps/high/plot/500/16053020.000, elapsed 47 ms
+2016-05-31 Debug Start create layer for file g:/micaps/high/plot/500/16053014.000
+2016-05-31 Debug End test file format g:/micaps/high/plot/500/16053002.000, elapsed 46 ms
+2016-05-31 Debug End test file format g:/micaps/high/plot/500/16052914.000, elapsed 47 ms
+2016-05-31 Debug End test file format g:/micaps/high/plot/500/16052920.000, elapsed 32 ms
+2016-05-31 Debug Open layer 16年05月31日02时500百帕高空观测, with style key Station/Diamond2
+2016-05-31 Debug Start create layer for file g:/micaps/high/plot/500/16053108.000
+2016-05-31 Debug Start test file format g:/micaps/high/plot/500/16053008.000, MicapsDataBinding
+2016-05-31 Debug Start test file format g:/micaps/high/plot/500/16053020.000, MicapsDataBinding
+2016-05-31 Debug Open layer 16年05月30日14时500百帕高空观测, with style key Station/Diamond2
+2016-05-31 Debug Start test file format g:/micaps/high/plot/500/16053002.000, MicapsDataBinding
+2016-05-31 Debug Start test file format g:/micaps/high/plot/500/16052914.000, MicapsDataBinding
+2016-05-31 Debug Start test file format g:/micaps/high/plot/500/16052920.000, MicapsDataBinding
+2016-05-31 Debug End create layer for file g:/micaps/high/plot/500/16053102.000, elapsed 109 ms
+2016-05-31 Debug End test file format g:/micaps/high/plot/500/16053008.000, elapsed 47 ms
+2016-05-31 Debug Open layer 16年05月31日08时500百帕高空观测, with style key Station/Diamond2
+2016-05-31 Debug End test file format g:/micaps/high/plot/500/16053020.000, elapsed 61 ms
+2016-05-31 Debug End create layer for file g:/micaps/high/plot/500/16053014.000, elapsed 109 ms
+2016-05-31 Debug End test file format g:/micaps/high/plot/500/16053002.000, elapsed 31 ms
+2016-05-31 Debug End test file format g:/micaps/high/plot/500/16052920.000, elapsed 46 ms
+2016-05-31 Debug End test file format g:/micaps/high/plot/500/16052914.000, elapsed 46 ms
+2016-05-31 Debug Start test file format g:/micaps/high/plot/500/16052908.000, Diamond14DataBinding
+2016-05-31 Debug Start create layer for file g:/micaps/high/plot/500/16053008.000
+2016-05-31 Debug End create layer for file g:/micaps/high/plot/500/16053108.000, elapsed 109 ms
+2016-05-31 Debug Start create layer for file g:/micaps/high/plot/500/16053020.000
+2016-05-31 Debug Start create layer for file g:/micaps/high/plot/500/16053002.000
+2016-05-31 Debug Start create layer for file g:/micaps/high/plot/500/16052920.000
+2016-05-31 Debug Start create layer for file g:/micaps/high/plot/500/16052914.000
+2016-05-31 Debug Open layer 16年05月30日08时500百帕高空观测, with style key Station/Diamond2
+2016-05-31 Debug End test file format g:/micaps/high/plot/500/16052908.000, elapsed 39 ms
+2016-05-31 Debug Open layer 16年05月30日02时500百帕高空观测, with style key Station/Diamond2
+2016-05-31 Debug Open layer 16年05月29日14时500百帕高空观测, with style key Station/Diamond2
+2016-05-31 Debug Open layer 16年05月30日20时500百帕高空观测, with style key Station/Diamond2
+2016-05-31 Debug Open layer 16年05月29日20时500百帕高空观测, with style key Station/Diamond2
+2016-05-31 Debug End create layer for file g:/micaps/high/plot/500/16053008.000, elapsed 62 ms
+2016-05-31 Debug Start test file format g:/micaps/high/plot/500/16052908.000, RadarDataBinding
+2016-05-31 Debug End create layer for file g:/micaps/high/plot/500/16053002.000, elapsed 47 ms
+2016-05-31 Debug End create layer for file g:/micaps/high/plot/500/16052914.000, elapsed 32 ms
+2016-05-31 Debug End create layer for file g:/micaps/high/plot/500/16053020.000, elapsed 62 ms
+2016-05-31 Debug End create layer for file g:/micaps/high/plot/500/16052920.000, elapsed 62 ms
+2016-05-31 Debug End test file format g:/micaps/high/plot/500/16052908.000, elapsed 17 ms
+2016-05-31 Debug Start test file format g:/micaps/high/plot/500/16052908.000, EnsembleForecastDataBinding
+2016-05-31 Debug End test file format g:/micaps/high/plot/500/16052908.000, elapsed 0 ms
+2016-05-31 Debug Start test file format g:/micaps/high/plot/500/16052908.000, MicapsDataBinding
+2016-05-31 Debug End test file format g:/micaps/high/plot/500/16052908.000, elapsed 0 ms
+2016-05-31 Debug Start create layer for file g:/micaps/high/plot/500/16052908.000
+2016-05-31 Debug Open layer 16年05月29日08时500百帕高空观测, with style key Station/Diamond2
+2016-05-31 Debug End create layer for file g:/micaps/high/plot/500/16052908.000, elapsed 15 ms
+2016-05-31 Debug Start test file format g:/micaps/high/plot/500/16053108.000, Diamond14DataBinding
+2016-05-31 Debug Start test file format g:/micaps/high/plot/500/16053014.000, Diamond14DataBinding
+2016-05-31 Debug Start test file format g:/micaps/high/plot/500/16053102.000, Diamond14DataBinding
+2016-05-31 Debug Start test file format g:/micaps/high/plot/500/16053008.000, Diamond14DataBinding
+2016-05-31 Debug Start test file format g:/micaps/high/plot/500/16053020.000, Diamond14DataBinding
+2016-05-31 Debug Start test file format g:/micaps/high/plot/500/16053002.000, Diamond14DataBinding
+2016-05-31 Debug Start test file format g:/micaps/high/plot/500/16052920.000, Diamond14DataBinding
+2016-05-31 Debug Start test file format g:/micaps/high/plot/500/16052914.000, Diamond14DataBinding
+2016-05-31 Debug End test file format g:/micaps/high/plot/500/16053108.000, elapsed 11 ms
+2016-05-31 Debug End test file format g:/micaps/high/plot/500/16053102.000, elapsed 27 ms
+2016-05-31 Debug End test file format g:/micaps/high/plot/500/16053020.000, elapsed 28 ms
+2016-05-31 Debug End test file format g:/micaps/high/plot/500/16053014.000, elapsed 28 ms
+2016-05-31 Debug End test file format g:/micaps/high/plot/500/16052914.000, elapsed 27 ms
+2016-05-31 Debug End test file format g:/micaps/high/plot/500/16053002.000, elapsed 41 ms
+2016-05-31 Debug End test file format g:/micaps/high/plot/500/16052920.000, elapsed 42 ms
+2016-05-31 Debug Start test file format g:/micaps/high/plot/500/16053108.000, RadarDataBinding
+2016-05-31 Debug End test file format g:/micaps/high/plot/500/16053008.000, elapsed 44 ms
+2016-05-31 Debug Start test file format g:/micaps/high/plot/500/16053102.000, RadarDataBinding
+2016-05-31 Debug Start test file format g:/micaps/high/plot/500/16053020.000, RadarDataBinding
+2016-05-31 Debug Start test file format g:/micaps/high/plot/500/16053014.000, RadarDataBinding
+2016-05-31 Debug Start test file format g:/micaps/high/plot/500/16052914.000, RadarDataBinding
+2016-05-31 Debug Start test file format g:/micaps/high/plot/500/16053002.000, RadarDataBinding
+2016-05-31 Debug Start test file format g:/micaps/high/plot/500/16052920.000, RadarDataBinding
+2016-05-31 Debug End test file format g:/micaps/high/plot/500/16053108.000, elapsed 47 ms
+2016-05-31 Debug Start test file format g:/micaps/high/plot/500/16053008.000, RadarDataBinding
+2016-05-31 Debug End test file format g:/micaps/high/plot/500/16053102.000, elapsed 47 ms
+2016-05-31 Debug End test file format g:/micaps/high/plot/500/16053020.000, elapsed 47 ms
+2016-05-31 Debug End test file format g:/micaps/high/plot/500/16053014.000, elapsed 32 ms
+2016-05-31 Debug End test file format g:/micaps/high/plot/500/16053002.000, elapsed 46 ms
+2016-05-31 Debug End test file format g:/micaps/high/plot/500/16052914.000, elapsed 47 ms
+2016-05-31 Debug End test file format g:/micaps/high/plot/500/16052920.000, elapsed 32 ms
+2016-05-31 Debug Start test file format g:/micaps/high/plot/500/16053108.000, EnsembleForecastDataBinding
+2016-05-31 Debug End test file format g:/micaps/high/plot/500/16053008.000, elapsed 31 ms
+2016-05-31 Debug Start test file format g:/micaps/high/plot/500/16053102.000, EnsembleForecastDataBinding
+2016-05-31 Debug Start test file format g:/micaps/high/plot/500/16053020.000, EnsembleForecastDataBinding
+2016-05-31 Debug Start test file format g:/micaps/high/plot/500/16053014.000, EnsembleForecastDataBinding
+2016-05-31 Debug Start test file format g:/micaps/high/plot/500/16053002.000, EnsembleForecastDataBinding
+2016-05-31 Debug Start test file format g:/micaps/high/plot/500/16052914.000, EnsembleForecastDataBinding
+2016-05-31 Debug Start test file format g:/micaps/high/plot/500/16052920.000, EnsembleForecastDataBinding
+2016-05-31 Debug End test file format g:/micaps/high/plot/500/16053108.000, elapsed 46 ms
+2016-05-31 Debug Start test file format g:/micaps/high/plot/500/16053008.000, EnsembleForecastDataBinding
+2016-05-31 Debug End test file format g:/micaps/high/plot/500/16053102.000, elapsed 31 ms
+2016-05-31 Debug End test file format g:/micaps/high/plot/500/16053020.000, elapsed 46 ms
+2016-05-31 Debug End test file format g:/micaps/high/plot/500/16053014.000, elapsed 46 ms
+2016-05-31 Debug End test file format g:/micaps/high/plot/500/16053002.000, elapsed 31 ms
+2016-05-31 Debug End test file format g:/micaps/high/plot/500/16052914.000, elapsed 46 ms
+2016-05-31 Debug End test file format g:/micaps/high/plot/500/16052920.000, elapsed 46 ms
+2016-05-31 Debug Start test file format g:/micaps/high/plot/500/16053108.000, MicapsDataBinding
+2016-05-31 Debug End test file format g:/micaps/high/plot/500/16053008.000, elapsed 46 ms
+2016-05-31 Debug Start test file format g:/micaps/high/plot/500/16053102.000, MicapsDataBinding
+2016-05-31 Debug Start test file format g:/micaps/high/plot/500/16053020.000, MicapsDataBinding
+2016-05-31 Debug Start test file format g:/micaps/high/plot/500/16053014.000, MicapsDataBinding
+2016-05-31 Debug Start test file format g:/micaps/high/plot/500/16053002.000, MicapsDataBinding
+2016-05-31 Debug Start test file format g:/micaps/high/plot/500/16052914.000, MicapsDataBinding
+2016-05-31 Debug Start test file format g:/micaps/high/plot/500/16052920.000, MicapsDataBinding
+2016-05-31 Debug End test file format g:/micaps/high/plot/500/16053108.000, elapsed 47 ms
+2016-05-31 Debug Start test file format g:/micaps/high/plot/500/16053008.000, MicapsDataBinding
+2016-05-31 Debug End test file format g:/micaps/high/plot/500/16053102.000, elapsed 47 ms
+2016-05-31 Debug End test file format g:/micaps/high/plot/500/16053020.000, elapsed 31 ms
+2016-05-31 Debug End test file format g:/micaps/high/plot/500/16053014.000, elapsed 46 ms
+2016-05-31 Debug End test file format g:/micaps/high/plot/500/16053002.000, elapsed 46 ms
+2016-05-31 Debug End test file format g:/micaps/high/plot/500/16052914.000, elapsed 31 ms
+2016-05-31 Debug Start create layer for file g:/micaps/high/plot/500/16053108.000
+2016-05-31 Debug End test file format g:/micaps/high/plot/500/16052920.000, elapsed 47 ms
+2016-05-31 Debug End test file format g:/micaps/high/plot/500/16053008.000, elapsed 46 ms
+2016-05-31 Debug Start create layer for file g:/micaps/high/plot/500/16053102.000
+2016-05-31 Debug Start create layer for file g:/micaps/high/plot/500/16053020.000
+2016-05-31 Debug Start create layer for file g:/micaps/high/plot/500/16053014.000
+2016-05-31 Debug Start create layer for file g:/micaps/high/plot/500/16053002.000
+2016-05-31 Debug Start create layer for file g:/micaps/high/plot/500/16052914.000
+2016-05-31 Debug Start create layer for file g:/micaps/high/plot/500/16052920.000
+2016-05-31 Debug Start create layer for file g:/micaps/high/plot/500/16053008.000
+2016-05-31 Debug Open layer 16年05月31日08时500百帕高空观测, with style key Station/Diamond2
+2016-05-31 Debug Open layer 16年05月31日02时500百帕高空观测, with style key Station/Diamond2
+2016-05-31 Debug Open layer 16年05月30日14时500百帕高空观测, with style key Station/Diamond2
+2016-05-31 Debug Open layer 16年05月30日20时500百帕高空观测, with style key Station/Diamond2
+2016-05-31 Debug Open layer 16年05月30日02时500百帕高空观测, with style key Station/Diamond2
+2016-05-31 Debug Open layer 16年05月29日14时500百帕高空观测, with style key Station/Diamond2
+2016-05-31 Debug Open layer 16年05月30日08时500百帕高空观测, with style key Station/Diamond2
+2016-05-31 Debug End create layer for file g:/micaps/high/plot/500/16053108.000, elapsed 94 ms
+2016-05-31 Debug End create layer for file g:/micaps/high/plot/500/16053102.000, elapsed 78 ms
+2016-05-31 Debug Open layer 16年05月29日20时500百帕高空观测, with style key Station/Diamond2
+2016-05-31 Debug End create layer for file g:/micaps/high/plot/500/16053014.000, elapsed 77 ms
+2016-05-31 Debug End create layer for file g:/micaps/high/plot/500/16053020.000, elapsed 93 ms
+2016-05-31 Debug End create layer for file g:/micaps/high/plot/500/16053002.000, elapsed 78 ms
+2016-05-31 Debug End create layer for file g:/micaps/high/plot/500/16052914.000, elapsed 93 ms
+2016-05-31 Debug End create layer for file g:/micaps/high/plot/500/16053008.000, elapsed 77 ms
+2016-05-31 Debug Start test file format g:/micaps/high/plot/500/16052908.000, Diamond14DataBinding
+2016-05-31 Debug End create layer for file g:/micaps/high/plot/500/16052920.000, elapsed 93 ms
+2016-05-31 Debug End test file format g:/micaps/high/plot/500/16052908.000, elapsed 82 ms
+2016-05-31 Debug Start test file format g:/micaps/high/plot/500/16052908.000, RadarDataBinding
+2016-05-31 Debug End test file format g:/micaps/high/plot/500/16052908.000, elapsed 12 ms
+2016-05-31 Debug Start test file format g:/micaps/high/plot/500/16052908.000, EnsembleForecastDataBinding
+2016-05-31 Debug End test file format g:/micaps/high/plot/500/16052908.000, elapsed 0 ms
+2016-05-31 Debug Start test file format g:/micaps/high/plot/500/16052908.000, MicapsDataBinding
+2016-05-31 Debug End test file format g:/micaps/high/plot/500/16052908.000, elapsed 0 ms
+2016-05-31 Debug Start create layer for file g:/micaps/high/plot/500/16052908.000
+2016-05-31 Debug Open layer 16年05月29日08时500百帕高空观测, with style key Station/Diamond2
+2016-05-31 Debug End create layer for file g:/micaps/high/plot/500/16052908.000, elapsed 17 ms
+2016-05-31 Debug Start test file format g:/micaps/high/plot/500/16053108.000, Diamond14DataBinding
+2016-05-31 Debug Start test file format g:/micaps/high/plot/500/16053014.000, Diamond14DataBinding
+2016-05-31 Debug Start test file format g:/micaps/high/plot/500/16053020.000, Diamond14DataBinding
+2016-05-31 Debug Start test file format g:/micaps/high/plot/500/16053008.000, Diamond14DataBinding
+2016-05-31 Debug Start test file format g:/micaps/high/plot/500/16053102.000, Diamond14DataBinding
+2016-05-31 Debug Start test file format g:/micaps/high/plot/500/16053002.000, Diamond14DataBinding
+2016-05-31 Debug Start test file format g:/micaps/high/plot/500/16052920.000, Diamond14DataBinding
+2016-05-31 Debug Start test file format g:/micaps/high/plot/500/16052914.000, Diamond14DataBinding
+2016-05-31 Debug End test file format g:/micaps/high/plot/500/16053108.000, elapsed 7 ms
+2016-05-31 Debug End test file format g:/micaps/high/plot/500/16053014.000, elapsed 7 ms
+2016-05-31 Debug End test file format g:/micaps/high/plot/500/16053102.000, elapsed 22 ms
+2016-05-31 Debug End test file format g:/micaps/high/plot/500/16053020.000, elapsed 22 ms
+2016-05-31 Debug End test file format g:/micaps/high/plot/500/16052920.000, elapsed 20 ms
+2016-05-31 Debug Start test file format g:/micaps/high/plot/500/16053108.000, RadarDataBinding
+2016-05-31 Debug Start test file format g:/micaps/high/plot/500/16053014.000, RadarDataBinding
+2016-05-31 Debug End test file format g:/micaps/high/plot/500/16053002.000, elapsed 38 ms
+2016-05-31 Debug End test file format g:/micaps/high/plot/500/16053008.000, elapsed 54 ms
+2016-05-31 Debug End test file format g:/micaps/high/plot/500/16052914.000, elapsed 51 ms
+2016-05-31 Debug Start test file format g:/micaps/high/plot/500/16053102.000, RadarDataBinding
+2016-05-31 Debug Start test file format g:/micaps/high/plot/500/16053020.000, RadarDataBinding
+2016-05-31 Debug Start test file format g:/micaps/high/plot/500/16052920.000, RadarDataBinding
+2016-05-31 Debug End test file format g:/micaps/high/plot/500/16053108.000, elapsed 47 ms
+2016-05-31 Debug Start test file format g:/micaps/high/plot/500/16053002.000, RadarDataBinding
+2016-05-31 Debug End test file format g:/micaps/high/plot/500/16053014.000, elapsed 47 ms
+2016-05-31 Debug Start test file format g:/micaps/high/plot/500/16053008.000, RadarDataBinding
+2016-05-31 Debug Start test file format g:/micaps/high/plot/500/16052914.000, RadarDataBinding
+2016-05-31 Debug End test file format g:/micaps/high/plot/500/16053102.000, elapsed 32 ms
+2016-05-31 Debug End test file format g:/micaps/high/plot/500/16053020.000, elapsed 46 ms
+2016-05-31 Debug End test file format g:/micaps/high/plot/500/16052920.000, elapsed 46 ms
+2016-05-31 Debug Start test file format g:/micaps/high/plot/500/16053108.000, EnsembleForecastDataBinding
+2016-05-31 Debug Start test file format g:/micaps/high/plot/500/16053014.000, EnsembleForecastDataBinding
+2016-05-31 Debug End test file format g:/micaps/high/plot/500/16053002.000, elapsed 47 ms
+2016-05-31 Debug End test file format g:/micaps/high/plot/500/16053008.000, elapsed 33 ms
+2016-05-31 Debug Start test file format g:/micaps/high/plot/500/16053102.000, EnsembleForecastDataBinding
+2016-05-31 Debug End test file format g:/micaps/high/plot/500/16052914.000, elapsed 46 ms
+2016-05-31 Debug Start test file format g:/micaps/high/plot/500/16053020.000, EnsembleForecastDataBinding
+2016-05-31 Debug Start test file format g:/micaps/high/plot/500/16052920.000, EnsembleForecastDataBinding
+2016-05-31 Debug End test file format g:/micaps/high/plot/500/16053108.000, elapsed 31 ms
+2016-05-31 Debug End test file format g:/micaps/high/plot/500/16053014.000, elapsed 46 ms
+2016-05-31 Debug Start test file format g:/micaps/high/plot/500/16053002.000, EnsembleForecastDataBinding
+2016-05-31 Debug Start test file format g:/micaps/high/plot/500/16053008.000, EnsembleForecastDataBinding
+2016-05-31 Debug Start test file format g:/micaps/high/plot/500/16052914.000, EnsembleForecastDataBinding
+2016-05-31 Debug End test file format g:/micaps/high/plot/500/16053102.000, elapsed 47 ms
+2016-05-31 Debug End test file format g:/micaps/high/plot/500/16053020.000, elapsed 61 ms
+2016-05-31 Debug End test file format g:/micaps/high/plot/500/16052920.000, elapsed 47 ms
+2016-05-31 Debug Start test file format g:/micaps/high/plot/500/16053108.000, MicapsDataBinding
+2016-05-31 Debug Start test file format g:/micaps/high/plot/500/16053014.000, MicapsDataBinding
+2016-05-31 Debug End test file format g:/micaps/high/plot/500/16053002.000, elapsed 46 ms
+2016-05-31 Debug End test file format g:/micaps/high/plot/500/16053008.000, elapsed 46 ms
+2016-05-31 Debug End test file format g:/micaps/high/plot/500/16052914.000, elapsed 47 ms
+2016-05-31 Debug Start test file format g:/micaps/high/plot/500/16053102.000, MicapsDataBinding
+2016-05-31 Debug Start test file format g:/micaps/high/plot/500/16053020.000, MicapsDataBinding
+2016-05-31 Debug Start test file format g:/micaps/high/plot/500/16052920.000, MicapsDataBinding
+2016-05-31 Debug End test file format g:/micaps/high/plot/500/16053014.000, elapsed 31 ms
+2016-05-31 Debug End test file format g:/micaps/high/plot/500/16053108.000, elapsed 46 ms
+2016-05-31 Debug Start test file format g:/micaps/high/plot/500/16053002.000, MicapsDataBinding
+2016-05-31 Debug Start test file format g:/micaps/high/plot/500/16053008.000, MicapsDataBinding
+2016-05-31 Debug Start test file format g:/micaps/high/plot/500/16052914.000, MicapsDataBinding
+2016-05-31 Debug End test file format g:/micaps/high/plot/500/16053102.000, elapsed 46 ms
+2016-05-31 Debug End test file format g:/micaps/high/plot/500/16053020.000, elapsed 62 ms
+2016-05-31 Debug Start create layer for file g:/micaps/high/plot/500/16053014.000
+2016-05-31 Debug End test file format g:/micaps/high/plot/500/16052920.000, elapsed 47 ms
+2016-05-31 Debug Start create layer for file g:/micaps/high/plot/500/16053108.000
+2016-05-31 Debug End test file format g:/micaps/high/plot/500/16053002.000, elapsed 47 ms
+2016-05-31 Debug End test file format g:/micaps/high/plot/500/16053008.000, elapsed 47 ms
+2016-05-31 Debug End test file format g:/micaps/high/plot/500/16052914.000, elapsed 46 ms
+2016-05-31 Debug Start create layer for file g:/micaps/high/plot/500/16053102.000
+2016-05-31 Debug Start create layer for file g:/micaps/high/plot/500/16053020.000
+2016-05-31 Debug Open layer 16年05月30日14时500百帕高空观测, with style key Station/Diamond2
+2016-05-31 Debug Start create layer for file g:/micaps/high/plot/500/16052920.000
+2016-05-31 Debug Open layer 16年05月31日08时500百帕高空观测, with style key Station/Diamond2
+2016-05-31 Debug Start create layer for file g:/micaps/high/plot/500/16053002.000
+2016-05-31 Debug Start create layer for file g:/micaps/high/plot/500/16053008.000
+2016-05-31 Debug Start create layer for file g:/micaps/high/plot/500/16052914.000
+2016-05-31 Debug Open layer 16年05月31日02时500百帕高空观测, with style key Station/Diamond2
+2016-05-31 Debug End create layer for file g:/micaps/high/plot/500/16053014.000, elapsed 77 ms
+2016-05-31 Debug Open layer 16年05月30日20时500百帕高空观测, with style key Station/Diamond2
+2016-05-31 Debug End create layer for file g:/micaps/high/plot/500/16053108.000, elapsed 78 ms
+2016-05-31 Debug Open layer 16年05月30日02时500百帕高空观测, with style key Station/Diamond2
+2016-05-31 Debug Open layer 16年05月29日20时500百帕高空观测, with style key Station/Diamond2
+2016-05-31 Debug End create layer for file g:/micaps/high/plot/500/16053102.000, elapsed 78 ms
+2016-05-31 Debug Open layer 16年05月29日14时500百帕高空观测, with style key Station/Diamond2
+2016-05-31 Debug Open layer 16年05月30日08时500百帕高空观测, with style key Station/Diamond2
+2016-05-31 Debug Start test file format g:/micaps/high/plot/500/16052908.000, Diamond14DataBinding
+2016-05-31 Debug End create layer for file g:/micaps/high/plot/500/16053020.000, elapsed 93 ms
+2016-05-31 Debug End create layer for file g:/micaps/high/plot/500/16053002.000, elapsed 73 ms
+2016-05-31 Debug End create layer for file g:/micaps/high/plot/500/16052920.000, elapsed 88 ms
+2016-05-31 Debug End create layer for file g:/micaps/high/plot/500/16052914.000, elapsed 78 ms
+2016-05-31 Debug End create layer for file g:/micaps/high/plot/500/16053008.000, elapsed 88 ms
+2016-05-31 Debug End test file format g:/micaps/high/plot/500/16052908.000, elapsed 36 ms
+2016-05-31 Debug Start test file format g:/micaps/high/plot/500/16052908.000, RadarDataBinding
+2016-05-31 Debug End test file format g:/micaps/high/plot/500/16052908.000, elapsed 12 ms
+2016-05-31 Debug Start test file format g:/micaps/high/plot/500/16052908.000, EnsembleForecastDataBinding
+2016-05-31 Debug End test file format g:/micaps/high/plot/500/16052908.000, elapsed 0 ms
+2016-05-31 Debug Start test file format g:/micaps/high/plot/500/16052908.000, MicapsDataBinding
+2016-05-31 Debug End test file format g:/micaps/high/plot/500/16052908.000, elapsed 2 ms
+2016-05-31 Debug Start create layer for file g:/micaps/high/plot/500/16052908.000
+2016-05-31 Debug Open layer 16年05月29日08时500百帕高空观测, with style key Station/Diamond2
+2016-05-31 Debug End create layer for file g:/micaps/high/plot/500/16052908.000, elapsed 15 ms
+2016-05-31 Debug Start test file format g:/micaps/high/plot/500/16053102.000, Diamond14DataBinding
+2016-05-31 Debug Start test file format g:/micaps/high/plot/500/16053108.000, Diamond14DataBinding
+2016-05-31 Debug Start test file format g:/micaps/high/plot/500/16053008.000, Diamond14DataBinding
+2016-05-31 Debug Start test file format g:/micaps/high/plot/500/16053020.000, Diamond14DataBinding
+2016-05-31 Debug Start test file format g:/micaps/high/plot/500/16053014.000, Diamond14DataBinding
+2016-05-31 Debug Start test file format g:/micaps/high/plot/500/16053002.000, Diamond14DataBinding
+2016-05-31 Debug Start test file format g:/micaps/high/plot/500/16052920.000, Diamond14DataBinding
+2016-05-31 Debug Start test file format g:/micaps/high/plot/500/16052914.000, Diamond14DataBinding
+2016-05-31 Debug End test file format g:/micaps/high/plot/500/16053102.000, elapsed 15 ms
+2016-05-31 Debug End test file format g:/micaps/high/plot/500/16053008.000, elapsed 15 ms
+2016-05-31 Debug End test file format g:/micaps/high/plot/500/16053020.000, elapsed 16 ms
+2016-05-31 Debug End test file format g:/micaps/high/plot/500/16053108.000, elapsed 31 ms
+2016-05-31 Debug End test file format g:/micaps/high/plot/500/16053002.000, elapsed 30 ms
+2016-05-31 Debug End test file format g:/micaps/high/plot/500/16052914.000, elapsed 28 ms
+2016-05-31 Debug End test file format g:/micaps/high/plot/500/16053014.000, elapsed 46 ms
+2016-05-31 Debug Start test file format g:/micaps/high/plot/500/16053102.000, RadarDataBinding
+2016-05-31 Debug End test file format g:/micaps/high/plot/500/16052920.000, elapsed 45 ms
+2016-05-31 Debug Start test file format g:/micaps/high/plot/500/16053008.000, RadarDataBinding
+2016-05-31 Debug Start test file format g:/micaps/high/plot/500/16053020.000, RadarDataBinding
+2016-05-31 Debug Start test file format g:/micaps/high/plot/500/16053108.000, RadarDataBinding
+2016-05-31 Debug Start test file format g:/micaps/high/plot/500/16053002.000, RadarDataBinding
+2016-05-31 Debug Start test file format g:/micaps/high/plot/500/16052914.000, RadarDataBinding
+2016-05-31 Debug Start test file format g:/micaps/high/plot/500/16053014.000, RadarDataBinding
+2016-05-31 Debug Start test file format g:/micaps/high/plot/500/16052920.000, RadarDataBinding
+2016-05-31 Debug End test file format g:/micaps/high/plot/500/16053102.000, elapsed 46 ms
+2016-05-31 Debug End test file format g:/micaps/high/plot/500/16053008.000, elapsed 32 ms
+2016-05-31 Debug End test file format g:/micaps/high/plot/500/16053020.000, elapsed 47 ms
+2016-05-31 Debug End test file format g:/micaps/high/plot/500/16053108.000, elapsed 47 ms
+2016-05-31 Debug End test file format g:/micaps/high/plot/500/16053002.000, elapsed 32 ms
+2016-05-31 Debug End test file format g:/micaps/high/plot/500/16052914.000, elapsed 46 ms
+2016-05-31 Debug End test file format g:/micaps/high/plot/500/16053014.000, elapsed 46 ms
+2016-05-31 Debug End test file format g:/micaps/high/plot/500/16052920.000, elapsed 31 ms
+2016-05-31 Debug Start test file format g:/micaps/high/plot/500/16053102.000, EnsembleForecastDataBinding
+2016-05-31 Debug Start test file format g:/micaps/high/plot/500/16053008.000, EnsembleForecastDataBinding
+2016-05-31 Debug Start test file format g:/micaps/high/plot/500/16053020.000, EnsembleForecastDataBinding
+2016-05-31 Debug Start test file format g:/micaps/high/plot/500/16053108.000, EnsembleForecastDataBinding
+2016-05-31 Debug Start test file format g:/micaps/high/plot/500/16053002.000, EnsembleForecastDataBinding
+2016-05-31 Debug Start test file format g:/micaps/high/plot/500/16052914.000, EnsembleForecastDataBinding
+2016-05-31 Debug Start test file format g:/micaps/high/plot/500/16053014.000, EnsembleForecastDataBinding
+2016-05-31 Debug Start test file format g:/micaps/high/plot/500/16052920.000, EnsembleForecastDataBinding
+2016-05-31 Debug End test file format g:/micaps/high/plot/500/16053102.000, elapsed 46 ms
+2016-05-31 Debug End test file format g:/micaps/high/plot/500/16053008.000, elapsed 46 ms
+2016-05-31 Debug End test file format g:/micaps/high/plot/500/16053020.000, elapsed 61 ms
+2016-05-31 Debug End test file format g:/micaps/high/plot/500/16053108.000, elapsed 47 ms
+2016-05-31 Debug End test file format g:/micaps/high/plot/500/16053002.000, elapsed 62 ms
+2016-05-31 Debug End test file format g:/micaps/high/plot/500/16052914.000, elapsed 47 ms
+2016-05-31 Debug End test file format g:/micaps/high/plot/500/16053014.000, elapsed 46 ms
+2016-05-31 Debug End test file format g:/micaps/high/plot/500/16052920.000, elapsed 61 ms
+2016-05-31 Debug Start test file format g:/micaps/high/plot/500/16053102.000, MicapsDataBinding
+2016-05-31 Debug Start test file format g:/micaps/high/plot/500/16053008.000, MicapsDataBinding
+2016-05-31 Debug Start test file format g:/micaps/high/plot/500/16053020.000, MicapsDataBinding
+2016-05-31 Debug Start test file format g:/micaps/high/plot/500/16053108.000, MicapsDataBinding
+2016-05-31 Debug Start test file format g:/micaps/high/plot/500/16053002.000, MicapsDataBinding
+2016-05-31 Debug Start test file format g:/micaps/high/plot/500/16052914.000, MicapsDataBinding
+2016-05-31 Debug Start test file format g:/micaps/high/plot/500/16053014.000, MicapsDataBinding
+2016-05-31 Debug Start test file format g:/micaps/high/plot/500/16052920.000, MicapsDataBinding
+2016-05-31 Debug End test file format g:/micaps/high/plot/500/16053102.000, elapsed 46 ms
+2016-05-31 Debug End test file format g:/micaps/high/plot/500/16053008.000, elapsed 47 ms
+2016-05-31 Debug End test file format g:/micaps/high/plot/500/16053020.000, elapsed 32 ms
+2016-05-31 Debug End test file format g:/micaps/high/plot/500/16053108.000, elapsed 46 ms
+2016-05-31 Debug End test file format g:/micaps/high/plot/500/16053002.000, elapsed 46 ms
+2016-05-31 Debug End test file format g:/micaps/high/plot/500/16052914.000, elapsed 46 ms
+2016-05-31 Debug End test file format g:/micaps/high/plot/500/16053014.000, elapsed 46 ms
+2016-05-31 Debug End test file format g:/micaps/high/plot/500/16052920.000, elapsed 62 ms
+2016-05-31 Debug Start create layer for file g:/micaps/high/plot/500/16053102.000
+2016-05-31 Debug Start create layer for file g:/micaps/high/plot/500/16053008.000
+2016-05-31 Debug Start create layer for file g:/micaps/high/plot/500/16053020.000
+2016-05-31 Debug Start create layer for file g:/micaps/high/plot/500/16053108.000
+2016-05-31 Debug Start create layer for file g:/micaps/high/plot/500/16053002.000
+2016-05-31 Debug Start create layer for file g:/micaps/high/plot/500/16052914.000
+2016-05-31 Debug Start create layer for file g:/micaps/high/plot/500/16053014.000
+2016-05-31 Debug Start create layer for file g:/micaps/high/plot/500/16052920.000
+2016-05-31 Debug Open layer 16年05月31日02时500百帕高空观测, with style key Station/Diamond2
+2016-05-31 Debug Open layer 16年05月30日08时500百帕高空观测, with style key Station/Diamond2
+2016-05-31 Debug Open layer 16年05月30日20时500百帕高空观测, with style key Station/Diamond2
+2016-05-31 Debug Open layer 16年05月30日02时500百帕高空观测, with style key Station/Diamond2
+2016-05-31 Debug Open layer 16年05月31日08时500百帕高空观测, with style key Station/Diamond2
+2016-05-31 Debug Open layer 16年05月29日14时500百帕高空观测, with style key Station/Diamond2
+2016-05-31 Debug Open layer 16年05月30日14时500百帕高空观测, with style key Station/Diamond2
+2016-05-31 Debug Open layer 16年05月29日20时500百帕高空观测, with style key Station/Diamond2
+2016-05-31 Debug End create layer for file g:/micaps/high/plot/500/16053102.000, elapsed 93 ms
+2016-05-31 Debug End create layer for file g:/micaps/high/plot/500/16053008.000, elapsed 93 ms
+2016-05-31 Debug End create layer for file g:/micaps/high/plot/500/16053020.000, elapsed 93 ms
+2016-05-31 Debug End create layer for file g:/micaps/high/plot/500/16053002.000, elapsed 93 ms
+2016-05-31 Debug End create layer for file g:/micaps/high/plot/500/16053108.000, elapsed 108 ms
+2016-05-31 Debug End create layer for file g:/micaps/high/plot/500/16052914.000, elapsed 93 ms
+2016-05-31 Debug End create layer for file g:/micaps/high/plot/500/16053014.000, elapsed 93 ms
+2016-05-31 Debug End create layer for file g:/micaps/high/plot/500/16052920.000, elapsed 93 ms
+2016-05-31 Debug Start test file format g:/micaps/high/plot/500/16052908.000, Diamond14DataBinding
+2016-05-31 Debug End test file format g:/micaps/high/plot/500/16052908.000, elapsed 64 ms
+2016-05-31 Debug Start test file format g:/micaps/high/plot/500/16052908.000, RadarDataBinding
+2016-05-31 Debug End test file format g:/micaps/high/plot/500/16052908.000, elapsed 0 ms
+2016-05-31 Debug Start test file format g:/micaps/high/plot/500/16052908.000, EnsembleForecastDataBinding
+2016-05-31 Debug End test file format g:/micaps/high/plot/500/16052908.000, elapsed 2 ms
+2016-05-31 Debug Start test file format g:/micaps/high/plot/500/16052908.000, MicapsDataBinding
+2016-05-31 Debug End test file format g:/micaps/high/plot/500/16052908.000, elapsed 4 ms
+2016-05-31 Debug Start create layer for file g:/micaps/high/plot/500/16052908.000
+2016-05-31 Debug Open layer 16年05月29日08时500百帕高空观测, with style key Station/Diamond2
+2016-05-31 Debug End create layer for file g:/micaps/high/plot/500/16052908.000, elapsed 31 ms
+2016-05-31 Debug Start test file format g:/micaps/high/plot/500/16053108.000, Diamond14DataBinding
+2016-05-31 Debug Start test file format g:/micaps/high/plot/500/16053014.000, Diamond14DataBinding
+2016-05-31 Debug Start test file format g:/micaps/high/plot/500/16053020.000, Diamond14DataBinding
+2016-05-31 Debug Start test file format g:/micaps/high/plot/500/16053008.000, Diamond14DataBinding
+2016-05-31 Debug Start test file format g:/micaps/high/plot/500/16053102.000, Diamond14DataBinding
+2016-05-31 Debug Start test file format g:/micaps/high/plot/500/16053002.000, Diamond14DataBinding
+2016-05-31 Debug Start test file format g:/micaps/high/plot/500/16052920.000, Diamond14DataBinding
+2016-05-31 Debug Start test file format g:/micaps/high/plot/500/16052914.000, Diamond14DataBinding
+2016-05-31 Debug End test file format g:/micaps/high/plot/500/16053108.000, elapsed 6 ms
+2016-05-31 Debug End test file format g:/micaps/high/plot/500/16053008.000, elapsed 19 ms
+2016-05-31 Debug End test file format g:/micaps/high/plot/500/16053020.000, elapsed 19 ms
+2016-05-31 Debug End test file format g:/micaps/high/plot/500/16053102.000, elapsed 19 ms
+2016-05-31 Debug End test file format g:/micaps/high/plot/500/16053014.000, elapsed 34 ms
+2016-05-31 Debug Start test file format g:/micaps/high/plot/500/16053108.000, RadarDataBinding
+2016-05-31 Debug End test file format g:/micaps/high/plot/500/16053002.000, elapsed 33 ms
+2016-05-31 Debug End test file format g:/micaps/high/plot/500/16052920.000, elapsed 47 ms
+2016-05-31 Debug Start test file format g:/micaps/high/plot/500/16053008.000, RadarDataBinding
+2016-05-31 Debug End test file format g:/micaps/high/plot/500/16052914.000, elapsed 46 ms
+2016-05-31 Debug Start test file format g:/micaps/high/plot/500/16053020.000, RadarDataBinding
+2016-05-31 Debug Start test file format g:/micaps/high/plot/500/16053102.000, RadarDataBinding
+2016-05-31 Debug Start test file format g:/micaps/high/plot/500/16053014.000, RadarDataBinding
+2016-05-31 Debug End test file format g:/micaps/high/plot/500/16053108.000, elapsed 47 ms
+2016-05-31 Debug Start test file format g:/micaps/high/plot/500/16053002.000, RadarDataBinding
+2016-05-31 Debug Start test file format g:/micaps/high/plot/500/16052920.000, RadarDataBinding
+2016-05-31 Debug Start test file format g:/micaps/high/plot/500/16052914.000, RadarDataBinding
+2016-05-31 Debug End test file format g:/micaps/high/plot/500/16053008.000, elapsed 47 ms
+2016-05-31 Debug End test file format g:/micaps/high/plot/500/16053020.000, elapsed 32 ms
+2016-05-31 Debug End test file format g:/micaps/high/plot/500/16053102.000, elapsed 46 ms
+2016-05-31 Debug Start test file format g:/micaps/high/plot/500/16053108.000, EnsembleForecastDataBinding
+2016-05-31 Debug End test file format g:/micaps/high/plot/500/16053014.000, elapsed 46 ms
+2016-05-31 Debug End test file format g:/micaps/high/plot/500/16053002.000, elapsed 32 ms
+2016-05-31 Debug End test file format g:/micaps/high/plot/500/16052920.000, elapsed 31 ms
+2016-05-31 Debug Start test file format g:/micaps/high/plot/500/16053008.000, EnsembleForecastDataBinding
+2016-05-31 Debug Start test file format g:/micaps/high/plot/500/16053020.000, EnsembleForecastDataBinding
+2016-05-31 Debug End test file format g:/micaps/high/plot/500/16052914.000, elapsed 32 ms
+2016-05-31 Debug Start test file format g:/micaps/high/plot/500/16053102.000, EnsembleForecastDataBinding
+2016-05-31 Debug End test file format g:/micaps/high/plot/500/16053108.000, elapsed 31 ms
+2016-05-31 Debug Start test file format g:/micaps/high/plot/500/16053014.000, EnsembleForecastDataBinding
+2016-05-31 Debug Start test file format g:/micaps/high/plot/500/16053002.000, EnsembleForecastDataBinding
+2016-05-31 Debug End test file format g:/micaps/high/plot/500/16053008.000, elapsed 30 ms
+2016-05-31 Debug Start test file format g:/micaps/high/plot/500/16052920.000, EnsembleForecastDataBinding
+2016-05-31 Debug End test file format g:/micaps/high/plot/500/16053020.000, elapsed 46 ms
+2016-05-31 Debug Start test file format g:/micaps/high/plot/500/16052914.000, EnsembleForecastDataBinding
+2016-05-31 Debug End test file format g:/micaps/high/plot/500/16053102.000, elapsed 46 ms
+2016-05-31 Debug End test file format g:/micaps/high/plot/500/16053014.000, elapsed 46 ms
+2016-05-31 Debug Start test file format g:/micaps/high/plot/500/16053108.000, MicapsDataBinding
+2016-05-31 Debug End test file format g:/micaps/high/plot/500/16053002.000, elapsed 47 ms
+2016-05-31 Debug Start test file format g:/micaps/high/plot/500/16053008.000, MicapsDataBinding
+2016-05-31 Debug End test file format g:/micaps/high/plot/500/16052920.000, elapsed 46 ms
+2016-05-31 Debug Start test file format g:/micaps/high/plot/500/16053020.000, MicapsDataBinding
+2016-05-31 Debug End test file format g:/micaps/high/plot/500/16052914.000, elapsed 31 ms
+2016-05-31 Debug Start test file format g:/micaps/high/plot/500/16053102.000, MicapsDataBinding
+2016-05-31 Debug Start test file format g:/micaps/high/plot/500/16053014.000, MicapsDataBinding
+2016-05-31 Debug End test file format g:/micaps/high/plot/500/16053108.000, elapsed 32 ms
+2016-05-31 Debug Start test file format g:/micaps/high/plot/500/16053002.000, MicapsDataBinding
+2016-05-31 Debug Start test file format g:/micaps/high/plot/500/16052920.000, MicapsDataBinding
+2016-05-31 Debug End test file format g:/micaps/high/plot/500/16053008.000, elapsed 46 ms
+2016-05-31 Debug End test file format g:/micaps/high/plot/500/16053020.000, elapsed 47 ms
+2016-05-31 Debug Start test file format g:/micaps/high/plot/500/16052914.000, MicapsDataBinding
+2016-05-31 Debug End test file format g:/micaps/high/plot/500/16053102.000, elapsed 31 ms
+2016-05-31 Debug End test file format g:/micaps/high/plot/500/16053014.000, elapsed 46 ms
+2016-05-31 Debug Start create layer for file g:/micaps/high/plot/500/16053108.000
+2016-05-31 Debug End test file format g:/micaps/high/plot/500/16053002.000, elapsed 47 ms
+2016-05-31 Debug Start create layer for file g:/micaps/high/plot/500/16053008.000
+2016-05-31 Debug End test file format g:/micaps/high/plot/500/16052920.000, elapsed 47 ms
+2016-05-31 Debug Start create layer for file g:/micaps/high/plot/500/16053020.000
+2016-05-31 Debug End test file format g:/micaps/high/plot/500/16052914.000, elapsed 46 ms
+2016-05-31 Debug Start create layer for file g:/micaps/high/plot/500/16053102.000
+2016-05-31 Debug Start create layer for file g:/micaps/high/plot/500/16053014.000
+2016-05-31 Debug Open layer 16年05月31日08时500百帕高空观测, with style key Station/Diamond2
+2016-05-31 Debug Start create layer for file g:/micaps/high/plot/500/16053002.000
+2016-05-31 Debug Start create layer for file g:/micaps/high/plot/500/16052920.000
+2016-05-31 Debug Open layer 16年05月30日08时500百帕高空观测, with style key Station/Diamond2
+2016-05-31 Debug Start create layer for file g:/micaps/high/plot/500/16052914.000
+2016-05-31 Debug Open layer 16年05月31日02时500百帕高空观测, with style key Station/Diamond2
+2016-05-31 Debug Open layer 16年05月30日20时500百帕高空观测, with style key Station/Diamond2
+2016-05-31 Debug Open layer 16年05月30日14时500百帕高空观测, with style key Station/Diamond2
+2016-05-31 Debug End create layer for file g:/micaps/high/plot/500/16053108.000, elapsed 93 ms
+2016-05-31 Debug Open layer 16年05月30日02时500百帕高空观测, with style key Station/Diamond2
+2016-05-31 Debug End create layer for file g:/micaps/high/plot/500/16053008.000, elapsed 93 ms
+2016-05-31 Debug End create layer for file g:/micaps/high/plot/500/16053102.000, elapsed 77 ms
+2016-05-31 Debug Open layer 16年05月29日20时500百帕高空观测, with style key Station/Diamond2
+2016-05-31 Debug Open layer 16年05月29日14时500百帕高空观测, with style key Station/Diamond2
+2016-05-31 Debug End create layer for file g:/micaps/high/plot/500/16053020.000, elapsed 94 ms
+2016-05-31 Debug End create layer for file g:/micaps/high/plot/500/16053014.000, elapsed 79 ms
+2016-05-31 Debug End create layer for file g:/micaps/high/plot/500/16053002.000, elapsed 78 ms
+2016-05-31 Debug Start test file format g:/micaps/high/plot/500/16052908.000, Diamond14DataBinding
+2016-05-31 Debug End create layer for file g:/micaps/high/plot/500/16052920.000, elapsed 103 ms
+2016-05-31 Debug End create layer for file g:/micaps/high/plot/500/16052914.000, elapsed 97 ms
+2016-05-31 Debug End test file format g:/micaps/high/plot/500/16052908.000, elapsed 43 ms
+2016-05-31 Debug Start test file format g:/micaps/high/plot/500/16052908.000, RadarDataBinding
+2016-05-31 Debug End test file format g:/micaps/high/plot/500/16052908.000, elapsed 11 ms
+2016-05-31 Debug Start test file format g:/micaps/high/plot/500/16052908.000, EnsembleForecastDataBinding
+2016-05-31 Debug End test file format g:/micaps/high/plot/500/16052908.000, elapsed 1 ms
+2016-05-31 Debug Start test file format g:/micaps/high/plot/500/16052908.000, MicapsDataBinding
+2016-05-31 Debug End test file format g:/micaps/high/plot/500/16052908.000, elapsed 0 ms
+2016-05-31 Debug Start create layer for file g:/micaps/high/plot/500/16052908.000
+2016-05-31 Debug Open layer 16年05月29日08时500百帕高空观测, with style key Station/Diamond2
+2016-05-31 Debug End create layer for file g:/micaps/high/plot/500/16052908.000, elapsed 31 ms
+2016-05-31 Debug Start test file format D:/MICAPS4.0/zht/高空观测/500hpa天气图.txt, Diamond14DataBinding
+2016-05-31 Debug End test file format D:/MICAPS4.0/zht/高空观测/500hpa天气图.txt, elapsed 1 ms
+2016-05-31 Debug Start test file format D:/MICAPS4.0/zht/高空观测/500hpa天气图.txt, RadarDataBinding
+2016-05-31 Debug End test file format D:/MICAPS4.0/zht/高空观测/500hpa天气图.txt, elapsed 0 ms
+2016-05-31 Debug Start test file format D:/MICAPS4.0/zht/高空观测/500hpa天气图.txt, EnsembleForecastDataBinding
+2016-05-31 Debug End test file format D:/MICAPS4.0/zht/高空观测/500hpa天气图.txt, elapsed 0 ms
+2016-05-31 Debug Start test file format D:/MICAPS4.0/zht/高空观测/500hpa天气图.txt, MicapsDataBinding
+2016-05-31 Debug End test file format D:/MICAPS4.0/zht/高空观测/500hpa天气图.txt, elapsed 0 ms
+2016-05-31 Debug Start create layer for file D:/MICAPS4.0/zht/高空观测/500hpa天气图.txt
+2016-05-31 Debug Start test file format g:/micaps/high/plot/500/16053114.000, Diamond14DataBinding
+2016-05-31 Debug End test file format g:/micaps/high/plot/500/16053114.000, elapsed 2 ms
+2016-05-31 Debug Start test file format g:/micaps/high/plot/500/16053114.000, RadarDataBinding
+2016-05-31 Debug End test file format g:/micaps/high/plot/500/16053114.000, elapsed 0 ms
+2016-05-31 Debug Start test file format g:/micaps/high/plot/500/16053114.000, EnsembleForecastDataBinding
+2016-05-31 Debug End test file format g:/micaps/high/plot/500/16053114.000, elapsed 0 ms
+2016-05-31 Debug Start test file format g:/micaps/high/plot/500/16053114.000, MicapsDataBinding
+2016-05-31 Debug End test file format g:/micaps/high/plot/500/16053114.000, elapsed 0 ms
+2016-05-31 Debug Start create layer for file g:/micaps/high/plot/500/16053114.000
+2016-05-31 Debug Open layer 16年05月31日14时500百帕高空观测, with style key Station/Diamond2
+2016-05-31 Debug End create layer for file g:/micaps/high/plot/500/16053114.000, elapsed 0 ms
+2016-05-31 Debug User opened file:g:/micaps/high/plot/500/16053114.000, through zht file: D:/MICAPS4.0/zht/高空观测/500hpa天气图.txt
+2016-05-31 Debug Find configuration node high/height/500/ failed, rollback using raw file system api
+2016-05-31 Debug Start test file format g:/micaps/high/height/500/16053114.000, Diamond14DataBinding
+2016-05-31 Debug End test file format g:/micaps/high/height/500/16053114.000, elapsed 3 ms
+2016-05-31 Debug Start test file format g:/micaps/high/height/500/16053114.000, RadarDataBinding
+2016-05-31 Debug End test file format g:/micaps/high/height/500/16053114.000, elapsed 0 ms
+2016-05-31 Debug Start test file format g:/micaps/high/height/500/16053114.000, EnsembleForecastDataBinding
+2016-05-31 Debug End test file format g:/micaps/high/height/500/16053114.000, elapsed 0 ms
+2016-05-31 Debug Start test file format g:/micaps/high/height/500/16053114.000, MicapsDataBinding
+2016-05-31 Debug End test file format g:/micaps/high/height/500/16053114.000, elapsed 0 ms
+2016-05-31 Debug Start create layer for file g:/micaps/high/height/500/16053114.000
+2016-05-31 Debug Find configuration node high/height/500 failed, rollback using raw file system api
+2016-05-31 Debug Open layer 16年05月31日14时500百帕高度场, with style key Grid/Grid
+2016-05-31 Debug End create layer for file g:/micaps/high/height/500/16053114.000, elapsed 4 ms
+2016-05-31 Debug User opened file:g:/micaps/high/height/500/16053114.000, through zht file: D:/MICAPS4.0/zht/高空观测/500hpa天气图.txt
+2016-05-31 Debug Find configuration node high/temper/500/ failed, rollback using raw file system api
+2016-05-31 Debug Start test file format g:/micaps/high/temper/500/16053114.000, Diamond14DataBinding
+2016-05-31 Debug End test file format g:/micaps/high/temper/500/16053114.000, elapsed 3 ms
+2016-05-31 Debug Start test file format g:/micaps/high/temper/500/16053114.000, RadarDataBinding
+2016-05-31 Debug End test file format g:/micaps/high/temper/500/16053114.000, elapsed 0 ms
+2016-05-31 Debug Start test file format g:/micaps/high/temper/500/16053114.000, EnsembleForecastDataBinding
+2016-05-31 Debug End test file format g:/micaps/high/temper/500/16053114.000, elapsed 0 ms
+2016-05-31 Debug Start test file format g:/micaps/high/temper/500/16053114.000, MicapsDataBinding
+2016-05-31 Debug End test file format g:/micaps/high/temper/500/16053114.000, elapsed 0 ms
+2016-05-31 Debug Start create layer for file g:/micaps/high/temper/500/16053114.000
+2016-05-31 Debug Find configuration node high/temper/500 failed, rollback using raw file system api
+2016-05-31 Debug Open layer 16年05月31日14时500百帕温度场, with style key Grid/Grid
+2016-05-31 Debug End create layer for file g:/micaps/high/temper/500/16053114.000, elapsed 4 ms
+2016-05-31 Debug User opened file:g:/micaps/high/temper/500/16053114.000, through zht file: D:/MICAPS4.0/zht/高空观测/500hpa天气图.txt
+2016-05-31 Debug End create layer for file D:/MICAPS4.0/zht/高空观测/500hpa天气图.txt, elapsed 494 ms
+2016-05-31 Debug Begin loading file and rendering layer 16年05月31日14时500百帕高空观测
+2016-05-31 Debug End loading and rendering layer 16年05月31日14时500百帕高空观测, elapsed 4 ms
+2016-05-31 Debug Begin loading file and rendering layer 16年05月31日14时500百帕高度场
+2016-05-31 Debug End loading and rendering layer 16年05月31日14时500百帕高度场, elapsed 3 ms
+2016-05-31 Debug Begin loading file and rendering layer 16年05月31日14时500百帕温度场
+2016-05-31 Debug End loading and rendering layer 16年05月31日14时500百帕温度场, elapsed 3 ms
+2016-05-31 Debug Begin loading file and rendering layer 16年05月31日14时500百帕高空观测
+2016-05-31 Debug End loading and rendering layer 16年05月31日08时500百帕高空观测, elapsed 51 ms
+2016-05-31 Debug Find configuration node high/height/500 failed, rollback using raw file system api
+2016-05-31 Debug Begin loading file and rendering layer 16053108.000
+2016-05-31 Debug End loading and rendering layer 16年05月31日08时500百帕高度场, elapsed 19 ms
+2016-05-31 Debug Find configuration node high/temper/500 failed, rollback using raw file system api
+2016-05-31 Debug Begin loading file and rendering layer 16053108.000
+2016-05-31 Debug End loading and rendering layer 16年05月31日08时500百帕温度场, elapsed 13 ms
+2016-05-31 Debug Begin loading file and rendering layer 16年05月31日08时500百帕高空观测
+2016-05-31 Debug End loading and rendering layer 16年05月31日08时500百帕高空观测, elapsed 55 ms
+2016-05-31 Debug map 地图0 closed

@@ -1,0 +1,2 @@
+diamond 10  1
+/high/plot/400/ .000 2

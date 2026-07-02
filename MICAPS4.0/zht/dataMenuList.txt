@@ -1,0 +1,10 @@
+互联网资料InternetData
+;internet资料菜单列表
+;注意地址要完整，开始必须为HTTP或FTP
+;数据类型：0 网页 1 图片 2 其他文件
+;  菜单项  类型 地址
+    NMC         0     http://www.nmc.gov.cn
+    CMA         1     http://www.cma.gov.cn
+    中央气象台  1 http://www.weather.gov.cn/
+    预警信号    1     http://10.10.34.51/dzsp/
+    灾情直报    1     http://10.10.34.51/dzsp/index.php?action=DisasterInfo_listbak

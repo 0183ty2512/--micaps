@@ -1,0 +1,5 @@
+ <Config>
+    <Menu>.\config\menus.txt</Menu>
+    <ZHT>.\zht\</ZHT>
+    <DataSource>.\config\datasources.ini</DataSource>
+  </Config>

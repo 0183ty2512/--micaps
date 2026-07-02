@@ -1,0 +1,6 @@
+micaps 10  5
+/disk2/data/ecnbq/h500/ .024 4
+/disk2/data/ecnbq/h1000/ .024 4
+/disk2/data/surface/gwk-p0/ .000 1
+/disk2/data/ecnbq/w850/ .024 2
+/disk2/data/edzwrr_all/ .048 3

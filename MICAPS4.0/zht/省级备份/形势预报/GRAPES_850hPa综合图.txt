@@ -1,0 +1,4 @@
+diamond 10  3
+/meso/grapes/height/850/ .012 4
+/meso/grapes/temper/850/ .012 4
+/meso/grapes/uv/850/ .012 11

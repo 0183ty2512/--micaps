@@ -1,0 +1,9 @@
+<GridStyle minvisible="" maxvisible="">
+  <Band value="0"/>
+  <!--Bitmap MultiPoints FillMesh Contour-->
+  <RenderStyle value="MultiPoints"/>
+  <Interval value=""/>
+  <ForeColor value="180,220,240,255"/>
+  <BackColor value="0,0,0,255"/>
+  <PaletteShadingKey value="test"/>
+</GridStyle>

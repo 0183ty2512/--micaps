@@ -1,0 +1,89 @@
+2026-07-02 Debug ------------Booting start!--------------------
+2026-07-02 Debug configure container.
+2026-07-02 Debug Initialize shell...
+2026-07-02 Debug Initialize modules...
+2026-07-02 Debug Loading module GISMap...
+2026-07-02 Debug Module GISMap loaded, elapsed 373 ms
+2026-07-02 Debug Loading module ToolBox...
+2026-07-02 Debug Module ToolBox loaded, elapsed 16 ms
+2026-07-02 Debug Loading module RadarS...
+2026-07-02 Debug Module RadarS loaded, elapsed 8 ms
+2026-07-02 Debug Loading module EnsembleForecast...
+2026-07-02 Debug Module EnsembleForecast loaded, elapsed 938 ms
+2026-07-02 Debug Loading module DataProperty...
+2026-07-02 Debug Module DataProperty loaded, elapsed 4 ms
+2026-07-02 Debug Loading module EarthDistance...
+2026-07-02 Debug Module EarthDistance loaded, elapsed 7 ms
+2026-07-02 Debug Loading module ModeSection...
+2026-07-02 Debug Module ModeSection loaded, elapsed 7 ms
+2026-07-02 Debug Loading module Tlogp...
+2026-07-02 Debug Module Tlogp loaded, elapsed 10 ms
+2026-07-02 Debug Loading module MICAPSDataChart...
+2026-07-02 Debug Module MICAPSDataChart loaded, elapsed 89 ms
+2026-07-02 Debug Loading module ModeDataProcessor...
+2026-07-02 Debug Module ModeDataProcessor loaded, elapsed 8 ms
+2026-07-02 Debug Loading module CumulativeRainfall...
+2026-07-02 Debug Module CumulativeRainfall loaded, elapsed 7 ms
+2026-07-02 Debug Loading module Diamond8ToolBox...
+2026-07-02 Debug Module Diamond8ToolBox loaded, elapsed 4 ms
+2026-07-02 Debug Loading module ImageGenerator...
+2026-07-02 Debug Module ImageGenerator loaded, elapsed 6 ms
+2026-07-02 Debug Loading module DataRetrieval...
+2026-07-02 Debug Module DataRetrieval loaded, elapsed 7 ms
+2026-07-02 Debug Loading module Timeline...
+2026-07-02 Debug Module Timeline loaded, elapsed 7 ms
+2026-07-02 Debug Loading module WeatherBriefing...
+2026-07-02 Debug Module WeatherBriefing loaded, elapsed 7 ms
+2026-07-02 Debug ------------Booting finished!--------------------
+2026-07-02 Debug loading map layers...
+2026-07-02 Debug Begin loading file and rendering layer 大陆边界
+2026-07-02 Debug End loading and rendering layer 大陆边界, elapsed 23 ms
+2026-07-02 Debug Begin loading file and rendering layer 省界
+2026-07-02 Debug End loading and rendering layer 省界, elapsed 5 ms
+2026-07-02 Debug Begin loading file and rendering layer 亚洲
+2026-07-02 Debug End loading and rendering layer 亚洲, elapsed 1 ms
+2026-07-02 Debug Begin loading file and rendering layer 国际湖泊
+2026-07-02 Debug End loading and rendering layer 国际湖泊, elapsed 0 ms
+2026-07-02 Debug Begin loading file and rendering layer 湖泊
+2026-07-02 Debug End loading and rendering layer 湖泊, elapsed 0 ms
+2026-07-02 Debug Begin loading file and rendering layer 黄河
+2026-07-02 Debug End loading and rendering layer 黄河, elapsed 0 ms
+2026-07-02 Debug Begin loading file and rendering layer 长江
+2026-07-02 Debug End loading and rendering layer 长江, elapsed 0 ms
+2026-07-02 Debug Begin loading file and rendering layer 金沙江
+2026-07-02 Debug End loading and rendering layer 金沙江, elapsed 0 ms
+2026-07-02 Debug Begin loading file and rendering layer 通天河沱沱河(玛曲)
+2026-07-02 Debug End loading and rendering layer 通天河沱沱河(玛曲), elapsed 0 ms
+2026-07-02 Debug Begin loading file and rendering layer 淮河
+2026-07-02 Debug End loading and rendering layer 淮河, elapsed 0 ms
+2026-07-02 Debug Begin loading file and rendering layer 中国国界
+2026-07-02 Debug End loading and rendering layer 中国国界, elapsed 1 ms
+2026-07-02 Debug load map layers completed!
+2026-07-02 Debug Begin loading file and rendering layer 交互图层
+2026-07-02 Debug End loading and rendering layer 交互图层, elapsed 9 ms
+2026-07-02 Debug Begin loading file and rendering layer 交互图层
+2026-07-02 Debug End loading and rendering layer 交互图层, elapsed 0 ms
+2026-07-02 Info  all shaders compiled successfully!
+2026-07-02 Info  shader program linked successfully!
+2026-07-02 Debug Loading module MicapsDataBinding...
+2026-07-02 Debug Module MicapsDataBinding loaded, elapsed 5 ms
+2026-07-02 Debug Loading module Typhoon...
+2026-07-02 Debug Module Typhoon loaded, elapsed 4 ms
+2026-07-02 Debug Start test file format D:/桌面文件存放/天气学分析/MICAPS4.0/micaps分析/指导报-202606（到6.29）/202606/SFER/EGH/100/26060200.000, Diamond14DataBinding
+2026-07-02 Debug End test file format D:/桌面文件存放/天气学分析/MICAPS4.0/micaps分析/指导报-202606（到6.29）/202606/SFER/EGH/100/26060200.000, elapsed 1 ms
+2026-07-02 Debug Start create layer for file D:/桌面文件存放/天气学分析/MICAPS4.0/micaps分析/指导报-202606（到6.29）/202606/SFER/EGH/100/26060200.000
+2026-07-02 Debug End create layer for file D:/桌面文件存放/天气学分析/MICAPS4.0/micaps分析/指导报-202606（到6.29）/202606/SFER/EGH/100/26060200.000, elapsed 6 ms
+2026-07-02 Debug Begin loading file and rendering layer 
+2026-07-02 Debug End loading and rendering layer 26年06月02日08时100百帕高度场.000, elapsed 26 ms
+2026-07-02 Debug Start Save diamond 14 D:\桌面文件存放\天气学分析\micaps4.0\micaps4.0\\data\tmp\m14_21112.dat
+2026-07-02 Debug Save LINES 0
+2026-07-02 Debug Save LINES_SYMBOL 1
+2026-07-02 Debug Save SYMBOLS 0
+2026-07-02 Debug Save CLOSED_CONTOURS 0
+2026-07-02 Debug Save STATION_SITUATION
+2026-07-02 Debug Save FILLAREA 0
+2026-07-02 Debug Save NOTES_SYMBOL 0
+2026-07-02 Debug Save WithProp_LINESYMBOLS 0
+2026-07-02 Debug End Save diamond 14 D:\桌面文件存放\天气学分析\micaps4.0\micaps4.0\data\tmp\m14_21112.dat
+2026-07-02 Debug LengFeng_1MapTool action complete:{116.2886 47.51394 115.7835 47.201 115.2413 46.87301 114.6633 46.52944 114.0505 46.1697 113.4041 45.79321 112.7253 45.39932 112.0155 44.98742 111.2758 44.55685 110.5078 44.10695 109.9157 43.75923 109.3177 43.41557 108.7223 43.09143 108.1372 42.80242 107.5694 42.56433 107.0252 42.39309 106.5104 42.30472 106.0305 42.31542 105.5906 42.44146 105.0432 42.82719 104.5643 43.40799 104.1355 44.11752 103.7402 44.88893 103.3634 45.65497 102.9911 46.34816 102.6104 46.90091 102.2097 47.24558 101.7798 47.31442 101.5394 47.22048 101.2931 47.04513 101.0449 46.80278 100.7985 46.50788 100.5571 46.17493 100.3238 45.81845 100.1011 45.45301 99.89153 45.09318 99.69704 44.75356 99.60423 44.59283 99.51369 44.43929 99.42339 44.29116 99.33128 44.14663 99.23537 44.00388 99.13371 43.86112 99.02435 43.71651 98.9054 43.56822 98.77499 43.41441 98.59972 43.2175 98.41518 43.01382 98.23177 42.80765 98.05967 42.60336 97.90888 42.40536 97.78925 42.21813 97.71045 42.04613 97.68213 41.89385 97.71387 41.76569 97.91562 41.60938 98.27338 41.51369 98.74548 41.45809 99.29041 41.4223 99.86626 41.38668 100.4306 41.33246 100.9404 41.24176 101.3525 41.09746 101.6241 40.88295 101.7049 40.71483 101.7263 40.52298 101.6952 40.31505 101.6184 40.09859 101.5026 39.8811 101.3545 39.67008 101.1807 39.47297 100.9872 39.29725 100.7802 39.15043 100.4419 38.98998 100.0849 38.90196 99.70918 38.87085 99.31507 38.88114 98.90308 38.91733 98.47412 38.96394 98.02946 39.00549 97.57087 39.0265 97.10055 39.01155 96.77553 38.97557 96.45149 38.92697 96.13341 38.87704 95.826 38.8371 95.53374 38.81855 95.26095 38.83282 95.01176 38.89138 94.79025 39.00576 94.6005 39.18751 94.56037 39.24186 94.52268 39.29887 94.48783 39.35669 94.45622 39.41345 94.42826 39.46732 94.40437 39.51644 94.38494 39.55895 94.37041 39.593 94.36118 39.61673 94.36053 39.62714 94.38369 39.58118 94.4231 39.48903 94.47118 39.36089 94.5204 39.20696 94.56334 39.03744 94.59267 38.86255 94.6012 38.69249 94.58178 38.53744 94.56419 38.48016 94.54137 38.42692 94.51402 38.37751 94.48285 38.33171 94.44855 38.2893 94.41183 38.25005 94.37338 38.21375 94.33389 38.18018 94.29407 38.14912 93.58591 37.97352 93.0113 38.49292 92.58577 39.53464 92.33908 40.92585 92.31362 42.49168 92.56151 44.05428 93.13876 45.43268 94.09499 46.44278 95.45833 46.89691 95.85741 46.90373 96.26962 46.87602 96.68374 46.82538 97.08889 46.76355 97.47462 46.70241 97.83086 46.65399 98.14783 46.63041 98.41599 46.64388 98.62585 46.70662 98.78421 46.84615 98.86658 47.05008 98.88235 47.3049 98.84068 47.59692 98.75062 47.91241 98.62142 48.23759 98.46259 48.55867 98.28404 48.86195 98.09612 49.13377 97.62739 49.62335 97.17542 49.82978 96.7478 49.75354 96.35137 49.39482 95.99184 48.75354 95.67355 47.82948 95.39932 46.62246 95.17043 45.13271 94.9867 43.36129 } line ID:1717100217
+2026-07-02 Debug map 地图0 closed

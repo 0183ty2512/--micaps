@@ -1,0 +1,5 @@
+diamond 10  1
+/surface/r12-p/ .000 3
+        
+
+

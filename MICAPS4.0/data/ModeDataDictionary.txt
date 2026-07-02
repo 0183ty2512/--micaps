@@ -1,0 +1,111 @@
+缩写                中文名称                            英文名称                                          单位
+ECMWF_LR            EC粗网格
+ECMWF_HR            EC细网格
+T639                T639
+APCP                累积降水                       Total precipitation                                     mm
+APCP_LARGE_SCALE    大尺度降水                                                                             mm
+ACPCP               对流性降水                     Convective precipitation                                mm
+ASNOW               降雪量                         Frozen precipitation(e.g. snowfall)                     mm
+BLFTX               最有利抬升指数                                                                         K
+CAPE                对流有效位能                   Convective Available Potential Energy                   J/kg
+CICE                云冰量                         Cloud Ice 
+CIN                 对流抑制能                     Convective inhibition                                   J/kg
+CWAT                云液态水含量                   Cloud wate 
+DCAPE               下沉对流有效位能               Downdraft CAPE                                          J/kg
+DEPR                温度露点差                     Dew point depression (or deficit)                       10e-01*℃ or ℃ ？
+DIV                 散度                           Divergence                                              10e-05*s-1
+DHGT                变高						                                   10gpm
+DPRE                变压                                                                                   hpa
+DPRE01              1小时变压                                                                              hpa
+DPRE03              3小时变压                                                                              hpa
+DPRE24              24小时变压                                                                             hpa
+DPRE_SURFACE        地面变压                                                                               hpa
+DPT                 露点温度                       Dew Point Temperature                                   ℃
+DTMP                变温                                                                                   ℃
+DTMP01              1小时变温                                                                              ℃
+DTMP03              3小时变温                                                                              ℃
+DTMP24              24小时变温                                                                             ℃
+DTMP24_850          850hpa24小时变温                                                                       ℃
+DTMP48_850          850hpa48小时变温                                                                       ℃
+EPOT                假相当位温                     Pseudo-equivalent potential temperature                 ℃ or K ？
+GUST                全风速/地面全风速              Wind Speed (Gust) or Surface wind gus GUST              m/s
+HCDC                高云量                         High cloud cover		                   	   %
+HGT                 高度                           Geopotential Height                                     10gpm
+HGT0                0度层高度                                                                              gpm or km ？
+HGTM20              -20度层高度                                                                            gpm or km ？
+ICETK               覆冰厚度                       Ice thickness                                           mm 
+KX                  K指数                          K index                                                 ℃
+LCDC                低云覆盖/低云量                Low cloud cover                                         %
+LCL                 抬升凝结高度                   lifting condensation level                              hPa
+LFTX                抬升指数                       Surface lifted index                                    ℃ or K
+MCDC                中云量                         Medium cloud cover		                   	   %
+MPV                 湿位涡                         moist potential vorticity                               10^(-6)m^2·K·S^(-1)·kg^(-1)
+MUCAPE              最不稳定层对流有效位能                                                                 J/kg
+MUCIN               最不稳定层对流抑制能量                                                                 J/kg
+NCPCP               大尺度降水                     Large scale precipitation(non-conv.)                    mm
+POP                 大气可降水量                   Probability of precipitation                   	   mm
+PRES                地面气压/气压                  Pressure                                                hpa
+PRMSL               海平面气压                     Pressure Reduced to MSL                                 hpa
+PVORT               位涡                           Potential vorticity                                     *10^6
+PWAT                可降水量                       Precipitable water                                      mm
+RH                  相对湿度                       Relative Humidity                                       %
+RH_2M               2米相对湿度                    Relative Humidity                                       %
+RAIN03              3小时降水                      Rain                                                    mm
+RAIN06              6小时降水                      Rain                                                    mm
+RAIN12              12小时降水                     Rain                                                    mm
+RAIN24              24小时降水                     Rain                                                    mm
+RAINC03             3小时对流性降水                                                                        mm
+RAINC06             6小时对流性降水                                                                        mm
+RAINC12             12小时对流性降水                                                                       mm
+RAINC24             24小时对流性降水                                                                       mm
+SFCT                地表温度                       Surface Temperature                                     ℃
+SNOD                积雪深度                       Snow depth                                              cm
+SNOW                降雪                           Snow                                                    mm
+SNOW03              3小时降雪                      Snow                                                    mm
+SNOW06              6小时降雪                      Snow                                                    mm
+SNOW12              12小时降雪                     Snow                                                    mm
+SNOW24              24小时降雪                     Snow                                                    mm
+SPFH                比湿                           Specific humidity                                       g*kg-1
+SPFH_2M             2米比湿                        Specific humidity                                       g*kg-1
+SST                 海表温度                       Sea Surface Temperature                                 ℃  
+STRM                流场                           Stream Function 
+STRM_10M            10米流场                                               
+SX                  强天气威胁指数(无量纲)         Sweat index                                                   
+TCDC                总云覆盖/总云量                Total cloud cover		                   	   %
+TLOGP               温度对数压力图
+TMAX                最高温度                       Maximum Temperature                                     ℃
+TMIN                最低温度                       Minimum Temperature                                     ℃
+TMP                 温度                           Temperature                                             ℃
+TMP_2M              2米温度                        Temperature                                             ℃
+TMPADV              温度平流                       Temperature advection                                   10e-06*K*s-1 or
+                                                                                                           10^(-5)℃·S^(-1) or ℃.s^(-1)？
+TSNOW               累积总降雪                     Total Snow                                              mm
+UGRD                U风量                          u-component of wind                                     m/s
+VGRD                V风量                          v-component of wind                                     m/s
+VIS                 能见度                         Visibility                                              km or m ？
+                                                                                                           
+VOR                 涡度                           Vorticity                                               10^-5*s-1
+VORADV              涡度平流                       Vorticity advection                                     10^(-9)S^(-2) or
+                                                                                                           10^(-5).s^(-2) or 10e-11*s-2 ？
+VPOT                速度势                         Velocity potential
+
+VVEL                P坐标垂直速度                  Vertical velocity (pressure)                            10e-01xpa/s or 10^-2*m*s-1
+                                                                                                           or 10^(-2)Pa.s^(-1) ？
+VWSH                垂直风切变                     Vertical speed shear                                    10^(-3)S^(-1)
+WIND                风场                           Wind                                                    m/s
+WIND_10M            10米风场                       Wind                                                    m/s
+WSPE                风速                           Wind Speed                                              m/s
+WVFDIV              水汽通量散度                   Water vapor flux divergence
+WVFL                水汽通量                       water vapor flux                                        g(cm*hpa*s)-1 or
+                                                                                                           10^-5*kg*m-2*s-1 or
+                                                                                                           10e-01*g(cm*hpa*s)-1 ？
+
+
+
+
+TCWV		    水汽总量 			   _Total_column_water_vapour
+SPFCLWC                                           _Specific_cloud_liquid_water_content  
+SPFCIWC                                           _Specific_cloud_ice_water_content
+MSLP                海平面气压                     Mean Sea Level
+FRCCDC                                             _Fraction_of_cloud_cover
+NTRLP                                              _Natural_logarithm_of_pressure_in_Pa

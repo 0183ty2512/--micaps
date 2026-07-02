@@ -1,0 +1,6 @@
+micaps3 10 4
+z:/data/chdp/chd/height/500/ .024 4
+z:/data/chdp/chd/temper/850/ .024 4
+z:/data/chdp/chd/wind/850/ .024 2
+Z:\data\chdp\chd\rh/850/ *.024 4
+z:/data/chdp/chd/rain_24_4 *.024 4

@@ -1,0 +1,2 @@
+diamond 10  1
+\cloud\snow .000 4
